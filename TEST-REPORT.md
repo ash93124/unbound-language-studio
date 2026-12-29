@@ -1,53 +1,42 @@
-# Test report — Unbound Language Studio v0.2
+# Test report — Scriptorium & Language Studio v0.3
 
-29 December 2026
+## Passed checks
 
-## Executed checks
+36 named checks passed in Node.js:
 
-`checks/logic-check.cjs` passed 16 checks using Node.js, a deliberately small DOM fixture and native canvas (`@napi-rs/canvas`). This tests application logic and drawing functions without claiming real browser behavior:
+- `checks/logic-check.cjs`: 16 practice regressions covering initialization, flashcard and builder XP, incomplete quiz handling, best-score accounting, resource filtering, backup validation and idempotent merge, safe text rendering, pointer ownership, pen filtering, cancellation, dot strokes, resize/undo data, guide-mask behavior, saved review times, scripted conversation and storage failure warnings.
+- `checks/integration-check.cjs`: 14 integration checks covering original dataset counts; Coptic course/reader initialization; original Coptic storage key; dictionary lemma filtering and practice links; 121-path Atlas/sign/lesson initialization and DTD rejection; 155-entry directory filtering; dictionary global search; safe notebook saving; whole-site backup validation/preview/restore; unsafe module/field rejection; corrupt notebook protection; 543 unique inherited card IDs with no synthesized historical voices; stopping safely if a rollback snapshot cannot be created; and restoring prior values after a failed multi-room write.
+- `checks/cache-check.cjs`: six mocked cache-lifecycle checks covering existing precache files, scoped cache cleanup, no interception of external/unrelated requests, shell responses without network, directory/query-string cache lookup and ignoring non-GET requests.
 
-1. Initialization of all eight stations without syntax/runtime exceptions.
-2. Flashcard progress and deterministic XP when toggled.
-3. Sentence-builder completion awarded once.
-4. Incomplete quiz rejection and best-score XP accounting.
-5. Resource filters and hiding six follow-up leads by default.
-6. Invalid versions, quiz/trace score ranges, locale tags and unsafe IDs rejected.
-7. State round-trip and repeat merge import do not inflate XP.
-8. Invalid file import leaves state unchanged.
-9. Custom RTL fields and markup-like notes remain plain text.
-10. Conflicting custom-card IDs reject imports without mutation.
-11. Pen filtering, pointer ownership, cancellation and visible dot strokes.
-12. Normalized drawing data survives resize and undo.
-13. Guide mask excludes ruled guidelines; empty ink produces zero overlap.
-14. Writing attempts save review times and avoid claims of stroke-order assessment.
-15. Scripted roleplay responds without interpreting learner markup as HTML.
-16. Storage write failure retains usable session state and shows a warning.
+Additional structural validation passed on 61 HTML pages: 1,409 local link/asset references resolved; no duplicate HTML IDs; 22 application script syntax checks passed; JSON files parsed successfully. The original core language datasets, font files and licensing notices were compared byte for byte against the selected source archive files. Release archives were checked for corruption and exact reassembly.
 
-`checks/cache-check.cjs` passed four checks with mocked Service Worker lifecycle and cache APIs:
+The C4335 search deliberately returns both its own entry and the contrasting C4334 entry because the source collection cross-references them. These are two different grammatical records, not an erroneous duplicate.
 
-17. Installation enumerates the expected five cache entries (directory URL, index, manifest and two icons).
-18. Activation removes only the current app path's older caches.
-19. External and unrelated requests are not intercepted.
-20. A cached shell response is returned without a network request.
+## Test method and limits
 
-Additional structural checks passed: unique DOM IDs; literal element-ID references resolve; resource URLs are HTTPS; manifest icons exist; zoom remains enabled; no unresolved source placeholder; application and service worker pass `node --check`.
+The logic fixtures use a small DOM substitute and `@napi-rs/canvas`. They do not emulate real layout, fonts, screen readers, storage policies, XML parsing or service-worker execution. The cache tests use mocked APIs, not a browser cache. Passing these checks does not prove mobile installability or browser offline behavior.
 
-## Browser and device limitations
+The workspace previously had a Chromium launcher with no working binary. A browser download was unavailable and the cloud browser could not access workspace localhost. No successful real-browser test is claimed for this release. `checks/browser-check.cjs` is included as a reproducible practice-browser suite but was not executed here.
 
-The included `checks/studio-check.cjs` browser suite was attempted but did not execute: `/usr/bin/chromium` points to a missing executable. Installing Playwright Chromium failed with a network HTTP 403. The separate cloud browser could not reach the workspace's localhost preview. No browser test results, screenshots, real installability result or offline-browser result are claimed.
+Still unverified: actual phone/PWA installation, portrait/landscape visual layout and overflow, physical pen pressure/palm behavior, browser font shaping for Coptic/cuneiform/RTL, keyboard and assistive technology behavior, browser speech permissions/services, successful TEI preview/alignment through DOMParser, print output, real airplane-mode reopening, Cloudflare deployment and live external source/map availability.
 
-Still unverified: real responsive visual layout and mobile overflow; keyboard and screen-reader behavior in a browser; print layout; actual persistent storage across browser restarts; speech voice availability and dictation permission/error handling; real pen pressure/palm behavior; browser canvas font differences and RTL shaping; browser cache lifecycle and airplane-mode reopen; Android/iOS install UI; integration or regression against production Unbound.
+## Reproduction
 
-The core should be reviewed on a phone using an HTTPS preview before production use. External providers were researched through web search and page extraction; not every linked course was completed or tested interactively. Follow-up records remain labelled.
-
-## Reproduce
-
-No test tools are needed to run the app itself. For the logic suite install `@napi-rs/canvas` in a development environment, then run `node checks/logic-check.cjs`. Run `node checks/cache-check.cjs` for cache logic.
-
-For the browser suite install Playwright and a working Chromium, serve the app's parent folder on port 8765, and run:
+The website itself has no development dependencies. For the logic checks, install `@napi-rs/canvas` in a separate development environment, then run:
 
 ```sh
-STUDIO_URL=http://127.0.0.1:8765/unbound-language-studio/ CHROMIUM_PATH=/path/to/chromium node checks/studio-check.cjs
+node checks/logic-check.cjs
+node checks/integration-check.cjs
+node checks/cache-check.cjs
+python checks/static-check.py
 ```
 
-If serving the extracted folder directly, set STUDIO_URL to its root URL instead. The browser suite creates isolated test-only progress, exercises UI and imports, checks mobile width, then tests an offline reload and recovery states.
+For browser checks, install Playwright and a working Chromium. Serve the assembled site root on port 8765 and run:
+
+```sh
+STUDIO_URL=http://127.0.0.1:8765/practice/ CHROMIUM_PATH=/path/to/chromium node checks/browser-check.cjs
+```
+
+The browser suite uses a temporary test context and test-only data. Review the restored Coptic/Atlas/Nile/Northern rooms manually in addition to that practice suite before publishing.
+
+Source access and rights notes are inherited unless the modern directory explicitly records a prior check. This integration did not re-audit every external resource or reproduce any external course.

@@ -1,0 +1,3067 @@
+[
+  {
+    "id": "atlas-lang-001",
+    "name": "Sumerian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Ancient language",
+    "level": "Interactive starter",
+    "note": "Learn signs and read annotated literary editions. ",
+    "url": "scriptorium/atlas/#sumerian",
+    "sources": [
+      {
+        "title": "Electronic Text Corpus of Sumerian Literature",
+        "url": "https://etcsl.orinst.ox.ac.uk/",
+        "note": "Oxford corpus of 394 compositions; transliterations, English translations and bibliography.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "ETCSL encoding manual",
+        "url": "https://etcsl.orinst.ox.ac.uk/edition2/etcslmanual.php",
+        "note": "TEI.2, text alignment, annotation, entities; supplied by Ashley May.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Electronic Pennsylvania Sumerian Dictionary",
+        "url": "https://oracc.museum.upenn.edu/epsd2/",
+        "note": "Lexical and corpus research.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Oracc Sign List",
+        "url": "https://oracc.museum.upenn.edu/osl/",
+        "note": "Sign forms, values and compounds.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-002",
+    "name": "Akkadian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare syllabic spelling, logograms and dialects. ",
+    "url": "scriptorium/atlas/?term=Akkadian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Richly Annotated Cuneiform Corpus",
+        "url": "https://oracc.museum.upenn.edu/",
+        "note": "Project-specific annotated texts; default CC BY-SA 3.0, exceptions apply.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Oracc Sign List",
+        "url": "https://oracc.museum.upenn.edu/osl/",
+        "note": "Sign forms, values and compounds.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-003",
+    "name": "Old Babylonian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Historical variety",
+    "level": "Guided research",
+    "note": "Study early Akkadian letters and legal records. ",
+    "url": "scriptorium/atlas/?term=Old%20Babylonian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Richly Annotated Cuneiform Corpus",
+        "url": "https://oracc.museum.upenn.edu/",
+        "note": "Project-specific annotated texts; default CC BY-SA 3.0, exceptions apply.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-004",
+    "name": "Neo-Assyrian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Historical variety",
+    "level": "Guided research",
+    "note": "Read royal and administrative texts with editions. ",
+    "url": "scriptorium/atlas/?term=Neo-Assyrian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Richly Annotated Cuneiform Corpus",
+        "url": "https://oracc.museum.upenn.edu/",
+        "note": "Project-specific annotated texts; default CC BY-SA 3.0, exceptions apply.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-005",
+    "name": "Neo-Babylonian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Historical variety",
+    "level": "Guided research",
+    "note": "Explore first-millennium records and letters. ",
+    "url": "scriptorium/atlas/?term=Neo-Babylonian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Richly Annotated Cuneiform Corpus",
+        "url": "https://oracc.museum.upenn.edu/",
+        "note": "Project-specific annotated texts; default CC BY-SA 3.0, exceptions apply.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-006",
+    "name": "Eblaite",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Explore early Semitic archival language. ",
+    "url": "scriptorium/atlas/?term=Eblaite&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-007",
+    "name": "Elamite",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform; other scripts with debated status",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare Elamite texts with multilingual inscriptions. ",
+    "url": "scriptorium/atlas/?term=Elamite&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-008",
+    "name": "Old Persian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Old Persian cuneiform",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare Achaemenid royal inscriptions. ",
+    "url": "scriptorium/atlas/?term=Old%20Persian&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-009",
+    "name": "Avestan",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Avestan alphabet in later manuscripts",
+    "kind": "Ancient text tradition",
+    "level": "Guided research",
+    "note": "Distinguish Old and Younger Avestan. ",
+    "url": "scriptorium/atlas/?term=Avestan&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-010",
+    "name": "Middle Persian (Pahlavi)",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Pahlavi and Manichaean scripts",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Compare religious manuscript traditions. ",
+    "url": "scriptorium/atlas/?term=Middle%20Persian%20%28Pahlavi%29&field=search#atlas",
+    "sources": [
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Open Islamicate Texts Initiative",
+        "url": "https://openiti.org/projects/OpenITI%20Corpus.html",
+        "note": "Historical Arabic and Persian text corpus; edition fidelity varies.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-011",
+    "name": "Parthian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Inscriptional and Manichaean scripts",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Study Middle Iranian records. ",
+    "url": "scriptorium/atlas/?term=Parthian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-012",
+    "name": "Sogdian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Sogdian and other scripts",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore Silk Road manuscripts. ",
+    "url": "scriptorium/atlas/?term=Sogdian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "International Dunhuang Programme",
+        "url": "https://idp.bl.uk/",
+        "note": "Silk Road manuscript catalogues.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-013",
+    "name": "Bactrian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Greek-derived alphabet",
+    "kind": "Historical language",
+    "level": "Research lead",
+    "note": "Find inscriptions and documents in scholarly editions. ",
+    "url": "scriptorium/atlas/?term=Bactrian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-014",
+    "name": "Khotanese Saka",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Brahmi-derived script",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore Iranian Buddhist manuscripts. ",
+    "url": "scriptorium/atlas/?term=Khotanese%20Saka&field=search#atlas",
+    "sources": [
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "International Dunhuang Programme",
+        "url": "https://idp.bl.uk/",
+        "note": "Silk Road manuscript catalogues.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-015",
+    "name": "Hurrian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare grammatical structure with Urartian. ",
+    "url": "scriptorium/atlas/?term=Hurrian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-016",
+    "name": "Urartian",
+    "region": "Mesopotamia & Iranian plateau",
+    "script": "Cuneiform",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Study royal inscriptions and Hurrian relationship. ",
+    "url": "scriptorium/atlas/?term=Urartian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Richly Annotated Cuneiform Corpus",
+        "url": "https://oracc.museum.upenn.edu/",
+        "note": "Project-specific annotated texts; default CC BY-SA 3.0, exceptions apply.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-017",
+    "name": "Old Egyptian",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Hieroglyphic and hieratic",
+    "kind": "Ancient language stage",
+    "level": "Guided research",
+    "note": "Explore Pyramid Texts and Old Kingdom sources. ",
+    "url": "scriptorium/atlas/?term=Old%20Egyptian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Thesaurus Linguae Aegyptiae",
+        "url": "https://thesaurus-linguae-aegyptiae.de/",
+        "note": "Egyptian text corpus and lexicon.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-018",
+    "name": "Middle Egyptian",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Hieroglyphic and hieratic",
+    "kind": "Ancient language stage",
+    "level": "Guided research",
+    "note": "Study literary language and sign values. ",
+    "url": "scriptorium/atlas/?term=Middle%20Egyptian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Thesaurus Linguae Aegyptiae",
+        "url": "https://thesaurus-linguae-aegyptiae.de/",
+        "note": "Egyptian text corpus and lexicon.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-019",
+    "name": "Late Egyptian",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Hieroglyphic and hieratic",
+    "kind": "Ancient language stage",
+    "level": "Guided research",
+    "note": "Compare New Kingdom writing with earlier language. ",
+    "url": "scriptorium/atlas/?term=Late%20Egyptian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Thesaurus Linguae Aegyptiae",
+        "url": "https://thesaurus-linguae-aegyptiae.de/",
+        "note": "Egyptian text corpus and lexicon.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-020",
+    "name": "Demotic Egyptian",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Demotic",
+    "kind": "Ancient language stage and script",
+    "level": "Guided research",
+    "note": "Study late Egyptian language, not simply an alphabet. ",
+    "url": "scriptorium/atlas/?term=Demotic%20Egyptian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Thesaurus Linguae Aegyptiae",
+        "url": "https://thesaurus-linguae-aegyptiae.de/",
+        "note": "Egyptian text corpus and lexicon.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-021",
+    "name": "Hieratic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Cursive Egyptian",
+    "kind": "Writing system",
+    "level": "Guided research",
+    "note": "Compare scribal hieratic with hieroglyphic signs. ",
+    "url": "scriptorium/atlas/?term=Hieratic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Thesaurus Linguae Aegyptiae",
+        "url": "https://thesaurus-linguae-aegyptiae.de/",
+        "note": "Egyptian text corpus and lexicon.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-022",
+    "name": "Egyptian hieroglyphs",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Hieroglyphs",
+    "kind": "Writing system",
+    "level": "Guided research",
+    "note": "Learn phonograms, logograms and determinatives. ",
+    "url": "scriptorium/atlas/?term=Egyptian%20hieroglyphs&field=search#atlas",
+    "sources": [
+      {
+        "title": "Thesaurus Linguae Aegyptiae",
+        "url": "https://thesaurus-linguae-aegyptiae.de/",
+        "note": "Egyptian text corpus and lexicon.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-023",
+    "name": "Sahidic Coptic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Coptic",
+    "kind": "Historical dialect",
+    "level": "Interactive course",
+    "note": "Continue the existing academy and dictionary. ",
+    "url": "scriptorium/#academy",
+    "sources": [
+      {
+        "title": "Coptic Dictionary Online",
+        "url": "https://coptic-dictionary.org/",
+        "note": "Lexical database.",
+        "rights": "CC BY-SA 4.0 lexical data; interface Apache 2.0"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-024",
+    "name": "Bohairic Coptic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Coptic",
+    "kind": "Historical and liturgical dialect",
+    "level": "Guided research",
+    "note": "Compare dialects and living liturgical practice. ",
+    "url": "scriptorium/atlas/?term=Bohairic%20Coptic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Coptic Dictionary Online",
+        "url": "https://coptic-dictionary.org/",
+        "note": "Lexical database.",
+        "rights": "CC BY-SA 4.0 lexical data; interface Apache 2.0"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-025",
+    "name": "Fayumic Coptic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Coptic",
+    "kind": "Historical dialect",
+    "level": "Guided research",
+    "note": "Study characteristic spelling variation. ",
+    "url": "scriptorium/atlas/?term=Fayumic%20Coptic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Coptic Dictionary Online",
+        "url": "https://coptic-dictionary.org/",
+        "note": "Lexical database.",
+        "rights": "CC BY-SA 4.0 lexical data; interface Apache 2.0"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-026",
+    "name": "Akhmimic Coptic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Coptic",
+    "kind": "Historical dialect",
+    "level": "Guided research",
+    "note": "Compare literary and manuscript evidence. ",
+    "url": "scriptorium/atlas/?term=Akhmimic%20Coptic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Coptic Dictionary Online",
+        "url": "https://coptic-dictionary.org/",
+        "note": "Lexical database.",
+        "rights": "CC BY-SA 4.0 lexical data; interface Apache 2.0"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-027",
+    "name": "Lycopolitan Coptic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Coptic",
+    "kind": "Historical dialect",
+    "level": "Guided research",
+    "note": "Study variant literary forms. ",
+    "url": "scriptorium/atlas/?term=Lycopolitan%20Coptic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Coptic Dictionary Online",
+        "url": "https://coptic-dictionary.org/",
+        "note": "Lexical database.",
+        "rights": "CC BY-SA 4.0 lexical data; interface Apache 2.0"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-028",
+    "name": "Mesokemic Coptic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Coptic",
+    "kind": "Historical dialect",
+    "level": "Guided research",
+    "note": "Explore Middle Egyptian Coptic dialect evidence. ",
+    "url": "scriptorium/atlas/?term=Mesokemic%20Coptic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Coptic Dictionary Online",
+        "url": "https://coptic-dictionary.org/",
+        "note": "Lexical database.",
+        "rights": "CC BY-SA 4.0 lexical data; interface Apache 2.0"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-029",
+    "name": "Geʽez",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Ethiopic",
+    "kind": "Classical and liturgical language",
+    "level": "Guided research",
+    "note": "Explore Ethiopian and Eritrean manuscripts. ",
+    "url": "scriptorium/atlas/?term=Ge%CA%BDez&field=search#atlas",
+    "sources": [
+      {
+        "title": "Beta maṣāḥǝft",
+        "url": "https://betamasaheft.awhamburg.de/newSearch.html",
+        "note": "Ethiopian and Eritrean manuscript catalogue.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-030",
+    "name": "Meroitic",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Meroitic cursive and hieroglyphic",
+    "kind": "Partially understood language",
+    "level": "Partial understanding",
+    "note": "Sign reading is substantially known; much grammar and vocabulary remain uncertain. ",
+    "url": "scriptorium/atlas/?term=Meroitic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-031",
+    "name": "Old Nubian",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Greek/Coptic-derived alphabet",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore medieval Nubian documentary traditions. ",
+    "url": "scriptorium/atlas/?term=Old%20Nubian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-032",
+    "name": "Libyco-Berber",
+    "region": "Egypt, Nubia & Africa",
+    "script": "Libyco-Berber scripts",
+    "kind": "Ancient inscription tradition",
+    "level": "Research lead",
+    "note": "Study inscriptions; distinguish historical records from living Amazigh languages. ",
+    "url": "scriptorium/atlas/?term=Libyco-Berber&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-033",
+    "name": "Biblical Hebrew",
+    "region": "Levant & Arabia",
+    "script": "Hebrew scripts",
+    "kind": "Ancient text tradition",
+    "level": "Guided research",
+    "note": "Study morphology and historical textual variants. ",
+    "url": "scriptorium/atlas/?term=Biblical%20Hebrew&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Scriptures Hebrew Bible",
+        "url": "https://hb.openscriptures.org/",
+        "note": "Hebrew word morphology.",
+        "rights": "CC BY 4.0 morphological data"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-034",
+    "name": "Epigraphic Hebrew",
+    "region": "Levant & Arabia",
+    "script": "Paleo-Hebrew",
+    "kind": "Ancient written variety",
+    "level": "Guided research",
+    "note": "Compare inscriptions and script styles. ",
+    "url": "scriptorium/atlas/?term=Epigraphic%20Hebrew&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-035",
+    "name": "Phoenician",
+    "region": "Levant & Arabia",
+    "script": "Phoenician",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Explore abjad and maritime inscriptions. ",
+    "url": "scriptorium/atlas/?term=Phoenician&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-036",
+    "name": "Punic",
+    "region": "Levant & Arabia",
+    "script": "Punic and Neo-Punic",
+    "kind": "Ancient language variety",
+    "level": "Guided research",
+    "note": "Study western Mediterranean inscriptions. ",
+    "url": "scriptorium/atlas/?term=Punic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-037",
+    "name": "Ugaritic",
+    "region": "Levant & Arabia",
+    "script": "Alphabetic cuneiform",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare alphabetic writing with syllabic cuneiform. ",
+    "url": "scriptorium/atlas/?term=Ugaritic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Richly Annotated Cuneiform Corpus",
+        "url": "https://oracc.museum.upenn.edu/",
+        "note": "Project-specific annotated texts; default CC BY-SA 3.0, exceptions apply.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-038",
+    "name": "Moabite",
+    "region": "Levant & Arabia",
+    "script": "Northwest Semitic alphabet",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Find early Iron Age inscriptions. ",
+    "url": "scriptorium/atlas/?term=Moabite&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-039",
+    "name": "Ammonite",
+    "region": "Levant & Arabia",
+    "script": "Northwest Semitic alphabet",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Find inscriptions and distinguish language identifications. ",
+    "url": "scriptorium/atlas/?term=Ammonite&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-040",
+    "name": "Edomite",
+    "region": "Levant & Arabia",
+    "script": "Northwest Semitic alphabet",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Study limited epigraphic evidence. ",
+    "url": "scriptorium/atlas/?term=Edomite&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-041",
+    "name": "Biblical Aramaic",
+    "region": "Levant & Arabia",
+    "script": "Aramaic / square Hebrew",
+    "kind": "Ancient text tradition",
+    "level": "Guided research",
+    "note": "Read Daniel and Ezra with lexical analysis. ",
+    "url": "scriptorium/atlas/?term=Biblical%20Aramaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Comprehensive Aramaic Lexicon",
+        "url": "https://cal.huc.edu/",
+        "note": "Aramaic dialects and text search.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-042",
+    "name": "Imperial Aramaic",
+    "region": "Levant & Arabia",
+    "script": "Aramaic",
+    "kind": "Ancient administrative variety",
+    "level": "Guided research",
+    "note": "Explore imperial documents and inscriptions. ",
+    "url": "scriptorium/atlas/?term=Imperial%20Aramaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Comprehensive Aramaic Lexicon",
+        "url": "https://cal.huc.edu/",
+        "note": "Aramaic dialects and text search.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-043",
+    "name": "Jewish Babylonian Aramaic",
+    "region": "Levant & Arabia",
+    "script": "Square Hebrew",
+    "kind": "Historical language variety",
+    "level": "Guided research",
+    "note": "Explore Jewish literary and documentary evidence. ",
+    "url": "scriptorium/atlas/?term=Jewish%20Babylonian%20Aramaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Comprehensive Aramaic Lexicon",
+        "url": "https://cal.huc.edu/",
+        "note": "Aramaic dialects and text search.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-044",
+    "name": "Nabataean Aramaic",
+    "region": "Levant & Arabia",
+    "script": "Nabataean",
+    "kind": "Ancient written variety",
+    "level": "Guided research",
+    "note": "Study inscriptions and letter forms. ",
+    "url": "scriptorium/atlas/?term=Nabataean%20Aramaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Comprehensive Aramaic Lexicon",
+        "url": "https://cal.huc.edu/",
+        "note": "Aramaic dialects and text search.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-045",
+    "name": "Palmyrene Aramaic",
+    "region": "Levant & Arabia",
+    "script": "Palmyrene",
+    "kind": "Ancient written variety",
+    "level": "Guided research",
+    "note": "Compare inscriptional writing. ",
+    "url": "scriptorium/atlas/?term=Palmyrene%20Aramaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Comprehensive Aramaic Lexicon",
+        "url": "https://cal.huc.edu/",
+        "note": "Aramaic dialects and text search.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-046",
+    "name": "Classical Syriac",
+    "region": "Levant & Arabia",
+    "script": "Syriac",
+    "kind": "Classical and liturgical language",
+    "level": "Guided research",
+    "note": "Study annotated text and manuscript styles. ",
+    "url": "scriptorium/atlas/?term=Classical%20Syriac&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Syriac Corpus",
+        "url": "https://syriaccorpus.org/",
+        "note": "Classical Syriac editions.",
+        "rights": "TEI CC BY 4.0 per project, check record"
+      },
+      {
+        "title": "Comprehensive Aramaic Lexicon",
+        "url": "https://cal.huc.edu/",
+        "note": "Aramaic dialects and text search.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-047",
+    "name": "Classical Mandaic",
+    "region": "Levant & Arabia",
+    "script": "Mandaic",
+    "kind": "Classical and liturgical language",
+    "level": "Guided research",
+    "note": "Use scholarly lexical resources with respect for religious context. ",
+    "url": "scriptorium/atlas/?term=Classical%20Mandaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Comprehensive Aramaic Lexicon",
+        "url": "https://cal.huc.edu/",
+        "note": "Aramaic dialects and text search.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-048",
+    "name": "Sabaic",
+    "region": "Levant & Arabia",
+    "script": "Ancient South Arabian",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Study inscriptions and timespans. ",
+    "url": "scriptorium/atlas/?term=Sabaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Archive for the Study of Pre-Islamic Arabian Inscriptions",
+        "url": "https://dasi.cnr.it/",
+        "note": "Ancient Arabian inscriptions; EpiDoc records.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-049",
+    "name": "Minaic",
+    "region": "Levant & Arabia",
+    "script": "Ancient South Arabian",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare epigraphic records. ",
+    "url": "scriptorium/atlas/?term=Minaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Archive for the Study of Pre-Islamic Arabian Inscriptions",
+        "url": "https://dasi.cnr.it/",
+        "note": "Ancient Arabian inscriptions; EpiDoc records.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-050",
+    "name": "Qatabanic",
+    "region": "Levant & Arabia",
+    "script": "Ancient South Arabian",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Explore inscriptions. ",
+    "url": "scriptorium/atlas/?term=Qatabanic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Archive for the Study of Pre-Islamic Arabian Inscriptions",
+        "url": "https://dasi.cnr.it/",
+        "note": "Ancient Arabian inscriptions; EpiDoc records.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-051",
+    "name": "Hadramitic",
+    "region": "Levant & Arabia",
+    "script": "Ancient South Arabian",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Explore inscriptions. ",
+    "url": "scriptorium/atlas/?term=Hadramitic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Archive for the Study of Pre-Islamic Arabian Inscriptions",
+        "url": "https://dasi.cnr.it/",
+        "note": "Ancient Arabian inscriptions; EpiDoc records.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-052",
+    "name": "Safaitic",
+    "region": "Levant & Arabia",
+    "script": "Safaitic",
+    "kind": "Ancient inscriptional variety",
+    "level": "Guided research",
+    "note": "Study inscriptions and language classification. ",
+    "url": "scriptorium/atlas/?term=Safaitic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Archive for the Study of Pre-Islamic Arabian Inscriptions",
+        "url": "https://dasi.cnr.it/",
+        "note": "Ancient Arabian inscriptions; EpiDoc records.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "OCIANA",
+        "url": "https://ociana.osu.edu/",
+        "note": "Ancient North Arabian epigraphy; endpoint requires further review.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-053",
+    "name": "Hismaic",
+    "region": "Levant & Arabia",
+    "script": "Hismaic",
+    "kind": "Ancient inscriptional variety",
+    "level": "Guided research",
+    "note": "Explore inscriptions; avoid equating script with one ethnicity. ",
+    "url": "scriptorium/atlas/?term=Hismaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Archive for the Study of Pre-Islamic Arabian Inscriptions",
+        "url": "https://dasi.cnr.it/",
+        "note": "Ancient Arabian inscriptions; EpiDoc records.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "OCIANA",
+        "url": "https://ociana.osu.edu/",
+        "note": "Ancient North Arabian epigraphy; endpoint requires further review.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-054",
+    "name": "Dadanitic",
+    "region": "Levant & Arabia",
+    "script": "Dadanitic",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Study corpus evidence. ",
+    "url": "scriptorium/atlas/?term=Dadanitic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Archive for the Study of Pre-Islamic Arabian Inscriptions",
+        "url": "https://dasi.cnr.it/",
+        "note": "Ancient Arabian inscriptions; EpiDoc records.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "OCIANA",
+        "url": "https://ociana.osu.edu/",
+        "note": "Ancient North Arabian epigraphy; endpoint requires further review.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-055",
+    "name": "Classical Arabic",
+    "region": "Levant & Arabia",
+    "script": "Arabic",
+    "kind": "Classical language",
+    "level": "Guided research",
+    "note": "Explore early and classical literary texts. ",
+    "url": "scriptorium/atlas/?term=Classical%20Arabic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Open Islamicate Texts Initiative",
+        "url": "https://openiti.org/projects/OpenITI%20Corpus.html",
+        "note": "Historical Arabic and Persian text corpus; edition fidelity varies.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-056",
+    "name": "Hittite",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Cuneiform",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Follow UT Austin lessons and inscriptions. ",
+    "url": "scriptorium/atlas/?term=Hittite&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-057",
+    "name": "Luwian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Cuneiform and Anatolian hieroglyphs",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare the two writing traditions. ",
+    "url": "scriptorium/atlas/?term=Luwian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-058",
+    "name": "Hattic",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Cuneiform via Hittite texts",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Study limited evidence in ritual texts. ",
+    "url": "scriptorium/atlas/?term=Hattic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-059",
+    "name": "Palaic",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Cuneiform",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Explore limited Anatolian evidence. ",
+    "url": "scriptorium/atlas/?term=Palaic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-060",
+    "name": "Lycian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Lycian alphabet",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Study bilingual and funerary inscriptions. ",
+    "url": "scriptorium/atlas/?term=Lycian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-061",
+    "name": "Lydian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Lydian alphabet",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Explore western Anatolian inscriptions. ",
+    "url": "scriptorium/atlas/?term=Lydian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-062",
+    "name": "Carian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Carian alphabet",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Explore deciphered letters and inscriptions. ",
+    "url": "scriptorium/atlas/?term=Carian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-063",
+    "name": "Phrygian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Phrygian alphabets",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Compare early and later inscriptions. ",
+    "url": "scriptorium/atlas/?term=Phrygian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-064",
+    "name": "Mycenaean Greek",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Linear B",
+    "kind": "Ancient language stage",
+    "level": "Guided research",
+    "note": "Study syllabic writing and administrative tablets. ",
+    "url": "scriptorium/atlas/?term=Mycenaean%20Greek&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-065",
+    "name": "Classical Greek",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Greek alphabets",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Read classical sources with guided lessons. ",
+    "url": "scriptorium/atlas/?term=Classical%20Greek&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Perseus under PhiloLogic",
+        "url": "https://perseus.uchicago.edu/",
+        "note": "Greek and Latin reading collections.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-066",
+    "name": "Koine Greek",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Greek",
+    "kind": "Historical language variety",
+    "level": "Guided research",
+    "note": "Study Hellenistic and early Christian texts. ",
+    "url": "scriptorium/atlas/?term=Koine%20Greek&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Perseus under PhiloLogic",
+        "url": "https://perseus.uchicago.edu/",
+        "note": "Greek and Latin reading collections.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-067",
+    "name": "Classical Latin",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Latin",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Read texts, learn cases and verbs. ",
+    "url": "scriptorium/atlas/?term=Classical%20Latin&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Perseus under PhiloLogic",
+        "url": "https://perseus.uchicago.edu/",
+        "note": "Greek and Latin reading collections.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-068",
+    "name": "Etruscan",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Etruscan alphabet",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Study inscriptions; interpretation varies. ",
+    "url": "scriptorium/atlas/?term=Etruscan&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-069",
+    "name": "Oscan",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Oscan and other alphabets",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Explore Italic inscriptions. ",
+    "url": "scriptorium/atlas/?term=Oscan&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-070",
+    "name": "Umbrian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Umbrian and Latin alphabets",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Study the Iguvine Tables. ",
+    "url": "scriptorium/atlas/?term=Umbrian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-071",
+    "name": "Faliscan",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Faliscan alphabet",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Explore early Italic inscriptions. ",
+    "url": "scriptorium/atlas/?term=Faliscan&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-072",
+    "name": "Venetic",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Venetic alphabet",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Research northeastern Italian inscriptions. ",
+    "url": "scriptorium/atlas/?term=Venetic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-073",
+    "name": "Lepontic",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Lugano alphabet",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Compare early Celtic inscriptions. ",
+    "url": "scriptorium/atlas/?term=Lepontic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-074",
+    "name": "Gaulish",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Greek and Latin alphabets",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Explore Continental Celtic epigraphy. ",
+    "url": "scriptorium/atlas/?term=Gaulish&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-075",
+    "name": "Celtiberian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Paleohispanic scripts",
+    "kind": "Ancient language",
+    "level": "Guided research",
+    "note": "Study inscriptions and sign systems. ",
+    "url": "scriptorium/atlas/?term=Celtiberian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-076",
+    "name": "Iberian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Paleohispanic scripts",
+    "kind": "Partially understood ancient language",
+    "level": "Partial understanding",
+    "note": "Reading many signs is possible; language remains incompletely understood. ",
+    "url": "scriptorium/atlas/?term=Iberian&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-077",
+    "name": "Gothic",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Gothic alphabet",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore early Germanic biblical texts. ",
+    "url": "scriptorium/atlas/?term=Gothic&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-078",
+    "name": "Old Norse",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Runic and Latin scripts",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Read medieval texts; distinguish runes from language. ",
+    "url": "scriptorium/atlas/?term=Old%20Norse&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-079",
+    "name": "Old English",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Latin and runes",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore historical literature and morphology. ",
+    "url": "scriptorium/atlas/?term=Old%20English&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-080",
+    "name": "Old Irish",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Latin and Ogham antecedents",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Study early medieval language. ",
+    "url": "scriptorium/atlas/?term=Old%20Irish&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-081",
+    "name": "Old Church Slavonic",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Glagolitic and Cyrillic",
+    "kind": "Classical literary language",
+    "level": "Guided research",
+    "note": "Explore early Slavic textual tradition. ",
+    "url": "scriptorium/atlas/?term=Old%20Church%20Slavonic&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-082",
+    "name": "Classical Armenian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Armenian",
+    "kind": "Classical language",
+    "level": "Guided research",
+    "note": "Study early Armenian literature. ",
+    "url": "scriptorium/atlas/?term=Classical%20Armenian&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-083",
+    "name": "Old French",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Latin",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Read medieval historical texts. ",
+    "url": "scriptorium/atlas/?term=Old%20French&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-084",
+    "name": "Old Russian",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Cyrillic",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore medieval East Slavic texts. ",
+    "url": "scriptorium/atlas/?term=Old%20Russian&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-085",
+    "name": "Ogham",
+    "region": "Anatolia, Aegean & Europe",
+    "script": "Ogham",
+    "kind": "Writing system",
+    "level": "Research lead",
+    "note": "Study inscriptions without equating script and language. ",
+    "url": "scriptorium/atlas/?term=Ogham&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-086",
+    "name": "Vedic Sanskrit",
+    "region": "South, Central & East Asia",
+    "script": "Oral tradition, later manuscripts",
+    "kind": "Ancient language stage",
+    "level": "Guided research",
+    "note": "Read Vedic texts; distinguish text transmission from script age. ",
+    "url": "scriptorium/atlas/?term=Vedic%20Sanskrit&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Digital Corpus of Sanskrit",
+        "url": "https://sanskrit-linguistics.org/dcs/index.php",
+        "note": "Morphologically analyzed Sanskrit.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-087",
+    "name": "Classical Sanskrit",
+    "region": "South, Central & East Asia",
+    "script": "Multiple scripts",
+    "kind": "Classical language",
+    "level": "Guided research",
+    "note": "Study grammar and annotated textual sources. ",
+    "url": "scriptorium/atlas/?term=Classical%20Sanskrit&field=search#atlas",
+    "sources": [
+      {
+        "title": "Digital Corpus of Sanskrit",
+        "url": "https://sanskrit-linguistics.org/dcs/index.php",
+        "note": "Morphologically analyzed Sanskrit.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-088",
+    "name": "Pali",
+    "region": "South, Central & East Asia",
+    "script": "Multiple scripts",
+    "kind": "Classical language",
+    "level": "Guided research",
+    "note": "Explore Buddhist textual traditions. ",
+    "url": "scriptorium/atlas/?term=Pali&field=search#atlas",
+    "sources": [
+      {
+        "title": "SuttaCentral",
+        "url": "https://suttacentral.net/",
+        "note": "Pali and parallel Buddhist texts; check each edition.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-089",
+    "name": "Ardhamagadhi Prakrit",
+    "region": "South, Central & East Asia",
+    "script": "Multiple scripts",
+    "kind": "Classical language",
+    "level": "Guided research",
+    "note": "Research Jain textual tradition. ",
+    "url": "scriptorium/atlas/?term=Ardhamagadhi%20Prakrit&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-090",
+    "name": "Maharashtri Prakrit",
+    "region": "South, Central & East Asia",
+    "script": "Multiple scripts",
+    "kind": "Classical language",
+    "level": "Research lead",
+    "note": "Explore literary Prakrit. ",
+    "url": "scriptorium/atlas/?term=Maharashtri%20Prakrit&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-091",
+    "name": "Shauraseni Prakrit",
+    "region": "South, Central & East Asia",
+    "script": "Multiple scripts",
+    "kind": "Classical language",
+    "level": "Research lead",
+    "note": "Explore language in drama and Jain texts. ",
+    "url": "scriptorium/atlas/?term=Shauraseni%20Prakrit&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-092",
+    "name": "Gandhari",
+    "region": "South, Central & East Asia",
+    "script": "Kharoshthi",
+    "kind": "Ancient language",
+    "level": "Research lead",
+    "note": "Explore Buddhist manuscripts and inscriptions. ",
+    "url": "scriptorium/atlas/?term=Gandhari&field=search#atlas",
+    "sources": [
+      {
+        "title": "International Dunhuang Programme",
+        "url": "https://idp.bl.uk/",
+        "note": "Silk Road manuscript catalogues.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-093",
+    "name": "Old Tamil",
+    "region": "South, Central & East Asia",
+    "script": "Tamil-Brahmi and later Tamil",
+    "kind": "Ancient language stage",
+    "level": "Guided research",
+    "note": "Explore Sangam-era material and language history. ",
+    "url": "scriptorium/atlas/?term=Old%20Tamil&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-094",
+    "name": "Old Kannada",
+    "region": "South, Central & East Asia",
+    "script": "Kannada and predecessors",
+    "kind": "Historical language stage",
+    "level": "Research lead",
+    "note": "Research early inscriptions and literature. ",
+    "url": "scriptorium/atlas/?term=Old%20Kannada&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-095",
+    "name": "Old Telugu",
+    "region": "South, Central & East Asia",
+    "script": "Telugu-Kannada antecedents",
+    "kind": "Historical language stage",
+    "level": "Research lead",
+    "note": "Research historical inscriptions. ",
+    "url": "scriptorium/atlas/?term=Old%20Telugu&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-096",
+    "name": "Tocharian A",
+    "region": "South, Central & East Asia",
+    "script": "Brahmi-derived script",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Compare Central Asian manuscript grammar. ",
+    "url": "scriptorium/atlas/?term=Tocharian%20A&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-097",
+    "name": "Tocharian B",
+    "region": "South, Central & East Asia",
+    "script": "Brahmi-derived script",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Follow Tocharian lessons and manuscripts. ",
+    "url": "scriptorium/atlas/?term=Tocharian%20B&field=search#atlas",
+    "sources": [
+      {
+        "title": "UT Austin Early Indo-European Online",
+        "url": "https://lrc.la.utexas.edu/eieol",
+        "note": "Free externally hosted historical language lessons.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-098",
+    "name": "Old Tibetan",
+    "region": "South, Central & East Asia",
+    "script": "Tibetan",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore Dunhuang documents. ",
+    "url": "scriptorium/atlas/?term=Old%20Tibetan&field=search#atlas",
+    "sources": [
+      {
+        "title": "International Dunhuang Programme",
+        "url": "https://idp.bl.uk/",
+        "note": "Silk Road manuscript catalogues.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-099",
+    "name": "Old Uyghur",
+    "region": "South, Central & East Asia",
+    "script": "Old Uyghur and other scripts",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Study Silk Road texts. ",
+    "url": "scriptorium/atlas/?term=Old%20Uyghur&field=search#atlas",
+    "sources": [
+      {
+        "title": "International Dunhuang Programme",
+        "url": "https://idp.bl.uk/",
+        "note": "Silk Road manuscript catalogues.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-100",
+    "name": "Old Turkic",
+    "region": "South, Central & East Asia",
+    "script": "Old Turkic runiform and other scripts",
+    "kind": "Historical language",
+    "level": "Research lead",
+    "note": "Research inscriptions and manuscript traditions. ",
+    "url": "scriptorium/atlas/?term=Old%20Turkic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Berlin Turfan Studies",
+        "url": "https://turfan.bbaw.de/projekt-en.html",
+        "note": "Central Asian manuscript languages; Iranian and other text research.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "International Dunhuang Programme",
+        "url": "https://idp.bl.uk/",
+        "note": "Silk Road manuscript catalogues.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-101",
+    "name": "Classical Chinese",
+    "region": "South, Central & East Asia",
+    "script": "Chinese characters",
+    "kind": "Classical language",
+    "level": "Guided research",
+    "note": "Explore pre-Qin, Han and later premodern texts. ",
+    "url": "scriptorium/atlas/?term=Classical%20Chinese&field=search#atlas",
+    "sources": [
+      {
+        "title": "Chinese Text Project",
+        "url": "https://ctext.org/",
+        "note": "Premodern Chinese texts; check individual reuse terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-102",
+    "name": "Old Chinese",
+    "region": "South, Central & East Asia",
+    "script": "Oracle-bone and bronze inscriptions",
+    "kind": "Ancient reconstructed language stage",
+    "level": "Research lead",
+    "note": "Separate reconstruction from written evidence. ",
+    "url": "scriptorium/atlas/?term=Old%20Chinese&field=search#atlas",
+    "sources": [
+      {
+        "title": "Chinese Text Project",
+        "url": "https://ctext.org/",
+        "note": "Premodern Chinese texts; check individual reuse terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-103",
+    "name": "Middle Chinese",
+    "region": "South, Central & East Asia",
+    "script": "Chinese characters",
+    "kind": "Historical reconstructed language stage",
+    "level": "Research lead",
+    "note": "Study historical phonology and rime traditions. ",
+    "url": "scriptorium/atlas/?term=Middle%20Chinese&field=search#atlas",
+    "sources": [
+      {
+        "title": "Chinese Text Project",
+        "url": "https://ctext.org/",
+        "note": "Premodern Chinese texts; check individual reuse terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-104",
+    "name": "Old Japanese",
+    "region": "South, Central & East Asia",
+    "script": "Man'yōgana and Chinese characters",
+    "kind": "Historical language stage",
+    "level": "Guided research",
+    "note": "Read annotated early Japanese texts. ",
+    "url": "scriptorium/atlas/?term=Old%20Japanese&field=search#atlas",
+    "sources": [
+      {
+        "title": "Oxford NINJAL Corpus of Old Japanese",
+        "url": "https://oncoj.ninjal.ac.jp/",
+        "note": "Historical Japanese texts and annotation.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-105",
+    "name": "Old Korean",
+    "region": "South, Central & East Asia",
+    "script": "Chinese-derived notation",
+    "kind": "Historical language stage",
+    "level": "Research lead",
+    "note": "Research scarce historical evidence and scripts. ",
+    "url": "scriptorium/atlas/?term=Old%20Korean&field=search#atlas",
+    "sources": [
+      {
+        "title": "Chinese Text Project",
+        "url": "https://ctext.org/",
+        "note": "Premodern Chinese texts; check individual reuse terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-106",
+    "name": "Old Khmer",
+    "region": "South, Central & East Asia",
+    "script": "Early Khmer script",
+    "kind": "Historical language stage",
+    "level": "Guided research",
+    "note": "Explore inscriptional texts and Sanskrit bilingual context. ",
+    "url": "scriptorium/atlas/?term=Old%20Khmer&field=search#atlas",
+    "sources": [
+      {
+        "title": "Old Khmer inscriptions resource guide",
+        "url": "https://angkordatabase.asia/links/corpus-of-khmer-inscriptions-online-sealang",
+        "note": "Guide to corpus of Khmer inscriptions.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-107",
+    "name": "Old Javanese (Kawi)",
+    "region": "South, Central & East Asia",
+    "script": "Kawi script",
+    "kind": "Historical language",
+    "level": "Guided research",
+    "note": "Explore historical literary texts. ",
+    "url": "scriptorium/atlas/?term=Old%20Javanese%20%28Kawi%29&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-108",
+    "name": "Old Malay",
+    "region": "South, Central & East Asia",
+    "script": "Pallava-derived and other scripts",
+    "kind": "Historical language stage",
+    "level": "Research lead",
+    "note": "Research early inscriptions. ",
+    "url": "scriptorium/atlas/?term=Old%20Malay&field=search#atlas",
+    "sources": [
+      {
+        "title": "GRETIL",
+        "url": "https://gretil.sub.uni-goettingen.de/",
+        "note": "Machine-readable South and Southeast Asian textual resources; heterogeneous terms.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Ancient epigraphy gateway",
+        "url": "https://open-epihub.cnr.it/",
+        "note": "Research directory for inscription resources; individual entries not all checked.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-109",
+    "name": "Classic Mayan",
+    "region": "Americas & living heritage",
+    "script": "Maya logosyllabic writing",
+    "kind": "Ancient writing/language tradition",
+    "level": "Guided research",
+    "note": "Study glyph readings and linguistic variation; living Maya languages continue. ",
+    "url": "scriptorium/atlas/?term=Classic%20Mayan&field=search#atlas",
+    "sources": [
+      {
+        "title": "FAMSI Maya hieroglyph dictionaries",
+        "url": "https://research.famsi.org/mayawriting/dictionary.htm",
+        "note": "Maya glyph dictionaries and readings.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-110",
+    "name": "Classical Nahuatl",
+    "region": "Americas & living heritage",
+    "script": "Indigenous pictorial and colonial alphabetic texts",
+    "kind": "Historical language variety",
+    "level": "Guided research",
+    "note": "Explore early documents, dictionaries and living community links. ",
+    "url": "scriptorium/atlas/?term=Classical%20Nahuatl&field=search#atlas",
+    "sources": [
+      {
+        "title": "Wired Humanities Projects",
+        "url": "https://wired-humanities.org/",
+        "note": "Historical Nahuatl dictionary and manuscript resources.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Mesoamerican Languages Collection",
+        "url": "https://mlc.lib.uchicago.edu/",
+        "note": "Living and historic Indigenous-language materials; follow community protocols and item access.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-111",
+    "name": "Historical Quechua",
+    "region": "Americas & living heritage",
+    "script": "Colonial alphabetic sources; Andean recording systems",
+    "kind": "Historical language variety",
+    "level": "Guided research",
+    "note": "Read historical dictionary with colonial context; living Quechua varieties continue. ",
+    "url": "scriptorium/atlas/?term=Historical%20Quechua&field=search#atlas",
+    "sources": [
+      {
+        "title": "Library of Congress Quechua dictionary (1604)",
+        "url": "https://www.loc.gov/item/2021666927/",
+        "note": "Early colonial Quechua and Spanish dictionary; historical context, not an ancient written corpus.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-112",
+    "name": "Historical Aymara",
+    "region": "Americas & living heritage",
+    "script": "Colonial alphabetic sources",
+    "kind": "Historical language variety",
+    "level": "Research lead",
+    "note": "Research early grammars with living-community context. ",
+    "url": "scriptorium/atlas/?term=Historical%20Aymara&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mesoamerican Languages Collection",
+        "url": "https://mlc.lib.uchicago.edu/",
+        "note": "Living and historic Indigenous-language materials; follow community protocols and item access.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-113",
+    "name": "Historical Kʼicheʼ",
+    "region": "Americas & living heritage",
+    "script": "Colonial alphabetic sources",
+    "kind": "Historical language variety",
+    "level": "Research lead",
+    "note": "Research historical texts and living traditions. ",
+    "url": "scriptorium/atlas/?term=Historical%20K%CA%BCiche%CA%BC&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mesoamerican Languages Collection",
+        "url": "https://mlc.lib.uchicago.edu/",
+        "note": "Living and historic Indigenous-language materials; follow community protocols and item access.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-114",
+    "name": "Historical Mixtec",
+    "region": "Americas & living heritage",
+    "script": "Pictorial codices and colonial documents",
+    "kind": "Historical language/recording tradition",
+    "level": "Research lead",
+    "note": "Research Indigenous-authored records; avoid equating pictorial signs with a single language. ",
+    "url": "scriptorium/atlas/?term=Historical%20Mixtec&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mesoamerican Languages Collection",
+        "url": "https://mlc.lib.uchicago.edu/",
+        "note": "Living and historic Indigenous-language materials; follow community protocols and item access.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Wired Humanities Projects",
+        "url": "https://wired-humanities.org/",
+        "note": "Historical Nahuatl dictionary and manuscript resources.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-115",
+    "name": "Historical Zapotec",
+    "region": "Americas & living heritage",
+    "script": "Ancient inscriptions and colonial sources",
+    "kind": "Historical language/recording tradition",
+    "level": "Research lead",
+    "note": "Distinguish partial decipherment from living languages. ",
+    "url": "scriptorium/atlas/?term=Historical%20Zapotec&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mesoamerican Languages Collection",
+        "url": "https://mlc.lib.uchicago.edu/",
+        "note": "Living and historic Indigenous-language materials; follow community protocols and item access.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-116",
+    "name": "Linear A",
+    "region": "Undeciphered & debated systems",
+    "script": "Aegean syllabic signs",
+    "kind": "Undeciphered writing system",
+    "level": "Undeciphered",
+    "note": "Study sign structure; no accepted complete decipherment. ",
+    "url": "scriptorium/atlas/?term=Linear%20A&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon Linear A",
+        "url": "https://mnamon.sns.it/index.php?id=19&lang=en&page=Scrittura",
+        "note": "Undeciphered script; no established full translation.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-117",
+    "name": "Cretan hieroglyphic",
+    "region": "Undeciphered & debated systems",
+    "script": "Cretan signs",
+    "kind": "Undeciphered writing system",
+    "level": "Undeciphered",
+    "note": "Study seals and tablets without speculative translation. ",
+    "url": "scriptorium/atlas/?term=Cretan%20hieroglyphic&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-118",
+    "name": "Cypro-Minoan",
+    "region": "Undeciphered & debated systems",
+    "script": "Cypriot syllabic signs",
+    "kind": "Undeciphered writing system",
+    "level": "Undeciphered",
+    "note": "Explore a limited corpus and competing classifications. ",
+    "url": "scriptorium/atlas/?term=Cypro-Minoan&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon Cypro-Minoan",
+        "url": "https://mnamon.sns.it/index.php?id=34&lang=en&page=Scrittura",
+        "note": "Limited corpus and uncertain interpretation.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-119",
+    "name": "Indus signs",
+    "region": "Undeciphered & debated systems",
+    "script": "Indus signs",
+    "kind": "Undeciphered sign system",
+    "level": "Undeciphered",
+    "note": "Study competing hypotheses; linguistic status debated. ",
+    "url": "scriptorium/atlas/?term=Indus%20signs&field=search#atlas",
+    "sources": [
+      {
+        "title": "Indus script research",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19389998/",
+        "note": "Study of sign patterns; no accepted decipherment.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-120",
+    "name": "Proto-Elamite",
+    "region": "Undeciphered & debated systems",
+    "script": "Proto-Elamite signs",
+    "kind": "Undeciphered writing system",
+    "level": "Partial understanding",
+    "note": "Study numerical and administrative structure; text not fully deciphered. ",
+    "url": "scriptorium/atlas/?term=Proto-Elamite&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      },
+      {
+        "title": "Cuneiform Digital Library Initiative",
+        "url": "https://cdli.earth/",
+        "note": "Catalogue and tablet research; photos have item-specific rights.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "atlas-lang-121",
+    "name": "Phaistos Disc",
+    "region": "Undeciphered & debated systems",
+    "script": "Stamped signs",
+    "kind": "Undeciphered artifact",
+    "level": "Undeciphered",
+    "note": "Study artifact context, not a claimed translation. ",
+    "url": "scriptorium/atlas/?term=Phaistos%20Disc&field=search#atlas",
+    "sources": [
+      {
+        "title": "Mnamon ancient scripts index",
+        "url": "https://mnamon.sns.it/index.php?id=1&lang=en&page=IndiceGeografico",
+        "note": "Scholarly geographical guide to Mediterranean and adjacent writing.",
+        "rights": "Link only; verify item-specific rights"
+      }
+    ],
+    "group": "Ancient Language Atlas"
+  },
+  {
+    "id": "nile-egyptian-arabic",
+    "name": "Egyptian Arabic",
+    "region": "Egypt and neighbouring traditions",
+    "script": "arabic",
+    "kind": "Living languages",
+    "level": "Vocabulary starter",
+    "note": "Everyday Egyptian speech. Spellings vary; pronunciation guides are approximate and reflect common Cairene forms.",
+    "url": "nile-archive/classrooms/egyptian-arabic.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-msa",
+    "name": "Modern Standard Arabic",
+    "region": "Egypt and neighbouring traditions",
+    "script": "arabic",
+    "kind": "Living languages",
+    "level": "Vocabulary starter",
+    "note": "Formal written and spoken Arabic; separate from Egyptian colloquial usage.",
+    "url": "nile-archive/classrooms/msa.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-ancient-egyptian",
+    "name": "Ancient Egyptian",
+    "region": "Egypt and neighbouring traditions",
+    "script": "egyptian",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Middle Egyptian starter. Hieroglyphic signs are not a simple alphabet; transliterations are not recovered speech. Hieratic and Demotic are distinct scripts.",
+    "url": "nile-archive/classrooms/ancient-egyptian.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-sahidic",
+    "name": "Sahidic Coptic",
+    "region": "Egypt and neighbouring traditions",
+    "script": "coptic",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Sahidic is a major literary dialect. Transliteration here is a reading aid, not a claim of ancient pronunciation.",
+    "url": "nile-archive/classrooms/sahidic.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-bohairic",
+    "name": "Bohairic Coptic",
+    "region": "Egypt and neighbouring traditions",
+    "script": "bohairic",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Bohairic is a historical dialect and is used in Coptic liturgy. Pronunciation differs across living traditions.",
+    "url": "nile-archive/classrooms/bohairic.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-attic",
+    "name": "Ancient Greek · Attic",
+    "region": "Egypt and neighbouring traditions",
+    "script": "greek",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Classical Attic reading track; transliteration is not reconstructed audio.",
+    "url": "nile-archive/classrooms/attic.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-koine",
+    "name": "Ancient Greek · Koine",
+    "region": "Egypt and neighbouring traditions",
+    "script": "greek",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Hellenistic and Roman-era common Greek; distinct reading track from Attic and modern speech.",
+    "url": "nile-archive/classrooms/koine.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-modern-greek",
+    "name": "Modern Greek",
+    "region": "Egypt and neighbouring traditions",
+    "script": "greek",
+    "kind": "Living languages",
+    "level": "Vocabulary starter",
+    "note": "Modern everyday Greek, not ancient Greek. Approximate modern pronunciation aids.",
+    "url": "nile-archive/classrooms/modern-greek.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-latin",
+    "name": "Classical Latin",
+    "region": "Egypt and neighbouring traditions",
+    "script": "latin",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Classical reading track. Restored Classical pronunciation differs from Ecclesiastical and other traditions.",
+    "url": "nile-archive/classrooms/latin.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-hebrew",
+    "name": "Biblical Hebrew",
+    "region": "Egypt and neighbouring traditions",
+    "script": "hebrew",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Biblical Hebrew reading track; square script and vocalization reflect later manuscript traditions.",
+    "url": "nile-archive/classrooms/hebrew.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-aramaic",
+    "name": "Biblical Aramaic",
+    "region": "Egypt and neighbouring traditions",
+    "script": "hebrew",
+    "kind": "Historical languages",
+    "level": "Vocabulary starter",
+    "note": "Introductory Biblical Aramaic in square script; Elephantine Imperial Aramaic is a different historical variety.",
+    "url": "nile-archive/classrooms/aramaic.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-nobiin",
+    "name": "Nobiin",
+    "region": "Egypt and neighbouring traditions",
+    "script": "Community-specific; consult sources",
+    "kind": "Regional and community studies",
+    "level": "Orientation only",
+    "note": "Nubian language with communities in Egypt and Sudan. Explore oral heritage and contemporary language documentation.",
+    "url": "nile-archive/classrooms/nobiin.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-kenzi",
+    "name": "Kenzi / Kenuzi",
+    "region": "Egypt and neighbouring traditions",
+    "script": "Community-specific; consult sources",
+    "kind": "Regional and community studies",
+    "level": "Orientation only",
+    "note": "A Nubian variety associated with southern Egypt; compare related Dongolawi documentation carefully.",
+    "url": "nile-archive/classrooms/kenzi.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-siwi",
+    "name": "Siwi",
+    "region": "Egypt and neighbouring traditions",
+    "script": "Community-specific; consult sources",
+    "kind": "Regional and community studies",
+    "level": "Orientation only",
+    "note": "An Amazigh language of the Siwa Oasis in western Egypt.",
+    "url": "nile-archive/classrooms/siwi.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-beja",
+    "name": "Beja",
+    "region": "Egypt and neighbouring traditions",
+    "script": "Community-specific; consult sources",
+    "kind": "Regional and community studies",
+    "level": "Orientation only",
+    "note": "A Cushitic language of communities in the eastern desert region and beyond.",
+    "url": "nile-archive/classrooms/beja.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-saidi",
+    "name": "Sa'idi Arabic",
+    "region": "Egypt and neighbouring traditions",
+    "script": "Community-specific; consult sources",
+    "kind": "Regional and community studies",
+    "level": "Orientation only",
+    "note": "Arabic varieties associated with Upper Egypt; not identical to Cairene Egyptian Arabic.",
+    "url": "nile-archive/classrooms/saidi.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-sign",
+    "name": "Egyptian Sign Language",
+    "region": "Egypt and neighbouring traditions",
+    "script": "Community-specific; consult sources",
+    "kind": "Regional and community studies",
+    "level": "Orientation only",
+    "note": "A living signed language; learn from Deaf-led and community-approved materials.",
+    "url": "nile-archive/classrooms/sign.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "nile-old-nubian",
+    "name": "Old Nubian",
+    "region": "Egypt and neighbouring traditions",
+    "script": "Community-specific; consult sources",
+    "kind": "Regional and community studies",
+    "level": "Orientation only",
+    "note": "Historical written Nubian associated with medieval Nubia.",
+    "url": "nile-archive/classrooms/old-nubian.html",
+    "sources": [],
+    "group": "Nile Academy"
+  },
+  {
+    "id": "north-da",
+    "name": "Danish",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-da"
+  },
+  {
+    "id": "north-sv",
+    "name": "Swedish",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-sv"
+  },
+  {
+    "id": "north-nb",
+    "name": "Norwegian Bokmål",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-nb"
+  },
+  {
+    "id": "north-nn",
+    "name": "Norwegian Nynorsk",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-nn"
+  },
+  {
+    "id": "north-is",
+    "name": "Icelandic",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-is"
+  },
+  {
+    "id": "north-fo",
+    "name": "Faroese",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-fo"
+  },
+  {
+    "id": "north-fi",
+    "name": "Finnish",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-fi"
+  },
+  {
+    "id": "north-se",
+    "name": "Northern Sámi",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Living language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-se"
+  },
+  {
+    "id": "north-non",
+    "name": "Old Norse",
+    "region": "Northern Europe and North Atlantic",
+    "script": "Latin script; historical writing varies",
+    "kind": "Historical language",
+    "level": "Twelve-word starter",
+    "note": "Open the language academy for vocabulary, comparative study and source notes.",
+    "url": "northern-archives/academy/",
+    "sources": [],
+    "group": "Northern Academy",
+    "practice": "north-non"
+  },
+  {
+    "id": "modern-es",
+    "name": "Spanish",
+    "region": "Modern practice",
+    "script": "Language-specific script",
+    "kind": "Living language",
+    "level": "Sample practice",
+    "note": "Small starter deck. Spanish, French and Japanese also include sample quizzes, builders and scripted roleplay.",
+    "url": "practice/?deck=es",
+    "sources": [],
+    "group": "Language Studio",
+    "practice": "es"
+  },
+  {
+    "id": "modern-fr",
+    "name": "French",
+    "region": "Modern practice",
+    "script": "Language-specific script",
+    "kind": "Living language",
+    "level": "Sample practice",
+    "note": "Small starter deck. Spanish, French and Japanese also include sample quizzes, builders and scripted roleplay.",
+    "url": "practice/?deck=fr",
+    "sources": [],
+    "group": "Language Studio",
+    "practice": "fr"
+  },
+  {
+    "id": "modern-ja",
+    "name": "Japanese",
+    "region": "Modern practice",
+    "script": "Language-specific script",
+    "kind": "Living language",
+    "level": "Sample practice",
+    "note": "Small starter deck. Spanish, French and Japanese also include sample quizzes, builders and scripted roleplay.",
+    "url": "practice/?deck=ja",
+    "sources": [],
+    "group": "Language Studio",
+    "practice": "ja"
+  },
+  {
+    "id": "modern-zh",
+    "name": "Mandarin Chinese",
+    "region": "Modern practice",
+    "script": "Language-specific script",
+    "kind": "Living language",
+    "level": "Sample practice",
+    "note": "Small starter deck. Spanish, French and Japanese also include sample quizzes, builders and scripted roleplay.",
+    "url": "practice/?deck=zh",
+    "sources": [],
+    "group": "Language Studio",
+    "practice": "zh"
+  },
+  {
+    "id": "modern-ko",
+    "name": "Korean",
+    "region": "Modern practice",
+    "script": "Language-specific script",
+    "kind": "Living language",
+    "level": "Sample practice",
+    "note": "Small starter deck. Spanish, French and Japanese also include sample quizzes, builders and scripted roleplay.",
+    "url": "practice/?deck=ko",
+    "sources": [],
+    "group": "Language Studio",
+    "practice": "ko"
+  },
+  {
+    "id": "modern-ar",
+    "name": "Arabic",
+    "region": "Modern practice",
+    "script": "Language-specific script",
+    "kind": "Living language",
+    "level": "Sample practice",
+    "note": "Small starter deck. Spanish, French and Japanese also include sample quizzes, builders and scripted roleplay.",
+    "url": "practice/?deck=ar",
+    "sources": [],
+    "group": "Language Studio",
+    "practice": "ar"
+  },
+  {
+    "id": "modern-he",
+    "name": "Hebrew",
+    "region": "Modern practice",
+    "script": "Language-specific script",
+    "kind": "Living language",
+    "level": "Sample practice",
+    "note": "Small starter deck. Spanish, French and Japanese also include sample quizzes, builders and scripted roleplay.",
+    "url": "practice/?deck=he",
+    "sources": [],
+    "group": "Language Studio",
+    "practice": "he"
+  }
+]

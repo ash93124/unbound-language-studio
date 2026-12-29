@@ -1,74 +1,782 @@
 {
-  "name": "Unbound Language Studio",
-  "version": "0.2",
-  "date": "2026-12-29",
+  "name": "The Scriptorium & Language Studio",
+  "version": "0.3",
   "deployed": false,
-  "resourceRecords": 36,
+  "htmlPages": 61,
+  "languageDirectoryEntries": 155,
+  "archivePracticePacks": 28,
+  "allPracticeDecks": 35,
+  "allPracticeCards": 568,
+  "searchRecords": 731,
+  "distinctSourceUrls": 159,
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 1255,
-      "sha256": "7f1c839bb27904f6d7c0948466751a1c10e854ea97f24ec853a046d9b2ef121c"
+      "bytes": 1595,
+      "sha256": "79067eec59d8a68af921a4b7f6c2f385ab500d62f945d771c5d07c759561317b",
+      "batch": 1
+    },
+    {
+      "path": "LINK-MIGRATION.json",
+      "bytes": 18247,
+      "sha256": "623306a9fd7d3c57f0abbf298925f7e2d785a8cdd115479312f188b90cce5a71",
+      "batch": 1
     },
     {
       "path": "README.md",
-      "bytes": 9917,
-      "sha256": "3e6aa0290f9c7c94726bd21b1c5049a67796413f1a88bbe3f6fcad5dbc72f54d"
+      "bytes": 9601,
+      "sha256": "f94fbe17b55894185157033dfa536fb920486824bcf555031b8c2b764087509d",
+      "batch": 1
+    },
+    {
+      "path": "SOURCE-PRESERVATION.json",
+      "bytes": 35581,
+      "sha256": "a7c7271960330ed9776784d746d2b90563aca2bcc8843e87ded3628c41100411",
+      "batch": 1
     },
     {
       "path": "TEST-REPORT.md",
-      "bytes": 3867,
-      "sha256": "e116d96d88a8e1a766981f882d23b55f99d7baba1e4e5e94516f19aab1108345"
+      "bytes": 4069,
+      "sha256": "9c29186cfdbdf329b7f16f270c1086880cc838d78eaa7503400b7d418b0692cd",
+      "batch": 1
+    },
+    {
+      "path": "UPLOAD-GUIDE.md",
+      "bytes": 2876,
+      "sha256": "433f7a68e4306c04ccda899fe7abd8961d2d6e2d148e3629ada7086421ae7849",
+      "batch": 1
+    },
+    {
+      "path": "assets/directory.js",
+      "bytes": 2999,
+      "sha256": "7c5029fcd24f45307865e2de72aa48ba13a77200f5de3df359b20c86e3d2c7ae",
+      "batch": 1
+    },
+    {
+      "path": "assets/languages.js",
+      "bytes": 94412,
+      "sha256": "8c5871788cd25b5f8a5471ae2243e5c1d107aba02f5c8041e3762c3eb5f80fc5",
+      "batch": 1
+    },
+    {
+      "path": "assets/languages.json",
+      "bytes": 110498,
+      "sha256": "b948705e4a39c5210fe3cee2aa45734ab89cac3591ce802f0c1011178880ffc6",
+      "batch": 1
+    },
+    {
+      "path": "assets/save-schema.js",
+      "bytes": 21746,
+      "sha256": "1e4192b6c034549f6243e78c5abc4bf715017ae1a447252b921af67ba7795a39",
+      "batch": 1
+    },
+    {
+      "path": "assets/search-data.js",
+      "bytes": 221696,
+      "sha256": "b66b5b7ded4db903df6e5de8ef0637704b192aaefb4f749ad5829c5a6a8ace3d",
+      "batch": 1
+    },
+    {
+      "path": "assets/search-data.json",
+      "bytes": 237759,
+      "sha256": "ea7019222f4de5476948b30cdfb0e4c9192f8af3bd66b7f2ada859c9d3692909",
+      "batch": 1
+    },
+    {
+      "path": "assets/shell.css",
+      "bytes": 2710,
+      "sha256": "7607afe76ae35c249f05eb0124e40c25c3f7af05ab12fb781f1d8d235ad05661",
+      "batch": 1
+    },
+    {
+      "path": "assets/shell.js",
+      "bytes": 5152,
+      "sha256": "7d71c9fbf2ca4b6e6d4b9d80cd5a1844aaf62747eddce0455fd59fab5f6a3bd9",
+      "batch": 1
+    },
+    {
+      "path": "assets/sources.js",
+      "bytes": 49310,
+      "sha256": "6a27f558eb980191a993e8a3331119c8e2c3b4dcdb0155fa090a3b3a833affde",
+      "batch": 1
+    },
+    {
+      "path": "assets/sources.json",
+      "bytes": 54060,
+      "sha256": "2f28cb668cd70ceab1d5e9d7882d74f33c0331faa879424d3c96a18b8e2eb469",
+      "batch": 1
+    },
+    {
+      "path": "assets/studio-theme.css",
+      "bytes": 1370,
+      "sha256": "ac804997d04eef4dd4cd5942264f8a2963f82e6c66b67c0501e686c4056f7db4",
+      "batch": 1
+    },
+    {
+      "path": "assets/study-desk.js",
+      "bytes": 10365,
+      "sha256": "d605cac46ae21a46379538cc1a3798f94d9a82824245afdcee3da7091254cd02",
+      "batch": 1
+    },
+    {
+      "path": "checks/browser-check.cjs",
+      "bytes": 9053,
+      "sha256": "e4f92fce51ebe27b7c5eb2b924890a73341075ebd388139dfb44b2531bb0ac40",
+      "batch": 1
     },
     {
       "path": "checks/cache-check.cjs",
-      "bytes": 2219,
-      "sha256": "8683f2aa306220ee03ecd8ecf99e69bfb8e2e8736f74635dea63ff07860d7a56"
+      "bytes": 2879,
+      "sha256": "ae4875a82e2b4f0a6d239ee08b5c950f22635716bcf71a48e35a8e5558e28446",
+      "batch": 1
+    },
+    {
+      "path": "checks/dom-fixture.cjs",
+      "bytes": 5695,
+      "sha256": "3200aab78f0cd2a57fabb3edb7efff40cc8cae7f2866f37f1b2232d1189650f2",
+      "batch": 1
+    },
+    {
+      "path": "checks/integration-check.cjs",
+      "bytes": 8307,
+      "sha256": "8185fb374af4c74d8466c2e620b22ee555582099f87b2c3c880f5947edaec2ca",
+      "batch": 1
     },
     {
       "path": "checks/logic-check.cjs",
-      "bytes": 9212,
-      "sha256": "3fdc13c5f7670cc4db35bd28ddda7362af2515e61071b2389e36aad3a61f7410"
+      "bytes": 9297,
+      "sha256": "d9e7845327bfa34d531456491c0b7e15f4abad0b1e72ad24d7ee1dec3be5b90e",
+      "batch": 1
     },
     {
-      "path": "checks/studio-check.cjs",
-      "bytes": 9068,
-      "sha256": "178918ffeeacdf631e2770605ea92ae4bc9700a6fa98347646c2d72dbdac39c0"
+      "path": "checks/static-check.py",
+      "bytes": 1817,
+      "sha256": "e8e6c466c93844b411c257f2e9d16eec58280cb543ccf2eceeeb67d6ddd199f6",
+      "batch": 1
     },
     {
       "path": "icons/icon-192.png",
       "bytes": 678,
-      "sha256": "389b544bc3d64981ba0319c077068da06ef7ca211d44accc6fe4b46b4ce8002a"
+      "sha256": "389b544bc3d64981ba0319c077068da06ef7ca211d44accc6fe4b46b4ce8002a",
+      "batch": 1
     },
     {
       "path": "icons/icon-512.png",
       "bytes": 2108,
-      "sha256": "d6bcd6d47a4596ea0574123e514ada163702a8c7fea5ad1a382735e0373d1b20"
+      "sha256": "d6bcd6d47a4596ea0574123e514ada163702a8c7fea5ad1a382735e0373d1b20",
+      "batch": 1
     },
     {
       "path": "index.html",
-      "bytes": 58672,
-      "sha256": "70e7fd9e4ebdd1197d5c8ab1dca76b03e0f4819a316313d1b283a70eb082ac33"
+      "bytes": 12426,
+      "sha256": "1788925e0b067357c099783472a88905b8ca58946a9c5cecae5bfc2abd12918a",
+      "batch": 1
+    },
+    {
+      "path": "languages.html",
+      "bytes": 1882,
+      "sha256": "d9437912f5bf2566958034936f203e59bd8e67b68c4c06cd32785ca75d6ca5bf",
+      "batch": 1
+    },
+    {
+      "path": "library/ancient-languages-scripts-and-ciphers/index.html",
+      "bytes": 3132,
+      "sha256": "0d1a07100dc46404d7c02291ee52c7a4dd379f190fb79b004d5614f21ac162f7",
+      "batch": 1
+    },
+    {
+      "path": "library/languages/index.html",
+      "bytes": 3141,
+      "sha256": "49928062fd0775d85b722583add81bbc5215c5eee6c06b4c3801ecdd7abf53d8",
+      "batch": 1
+    },
+    {
+      "path": "library/manuscripts/index.html",
+      "bytes": 4129,
+      "sha256": "833188e18db090abc100bf59d904ee47a8d24e7ea838619b5bdc875aa027fc06",
+      "batch": 1
+    },
+    {
+      "path": "library/symbolic-languages/index.html",
+      "bytes": 2341,
+      "sha256": "ea33a1946e0d3505f3e389e074155c2c249f01171954742a198f3006740288d7",
+      "batch": 1
+    },
+    {
+      "path": "library-repair.css",
+      "bytes": 635,
+      "sha256": "12276d757496bcee11dcc63ad14f07bd3b007ee14fc95b9d63d5c74b6d4875a7",
+      "batch": 1
     },
     {
       "path": "manifest.json",
-      "bytes": 389,
-      "sha256": "551eac66eb41f2b4bad637865658dbbb53776182570bd840c11d78807acbe32e"
+      "bytes": 520,
+      "sha256": "2cd63e0a5092920454f93807fe9e6bfe9639c7918e2a1acc3a2c269acb82f3a3",
+      "batch": 1
+    },
+    {
+      "path": "nile-archive/academy.html",
+      "bytes": 2522,
+      "sha256": "6714e6048daf6f5570f4165afce3a466074c15cd0d389c59a38ed96b7b0a810f",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/assets/app.js",
+      "bytes": 21912,
+      "sha256": "2c6985b092695181f952e698683cf25c6ea57823d0a14ea456b2d6b8d3ece62b",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/assets/data.js",
+      "bytes": 35970,
+      "sha256": "1a12519ef201b287e07603be61a5eaa231e89a31b01aff130177374986154f2b",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/assets/historical-map-core.js",
+      "bytes": 3229,
+      "sha256": "12b0210e27d571306b8c17f663217738d340a9afc75c9bf8dde5c1c5e0884a8c",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/assets/historical-map.css",
+      "bytes": 2705,
+      "sha256": "8faf8948b85369bad6c8958aada6af28416e1f609503e0eb583ffab5603ede49",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/assets/historical-map.js",
+      "bytes": 9621,
+      "sha256": "738203a690cff668ed21199af885e01ab7e78ba766a3295b8efec4be2a8e9a83",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/assets/style.css",
+      "bytes": 5533,
+      "sha256": "97a76bc698ac02b0e574a0719e6f49144eff567b1df4482ff607843c800ec5ae",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/ancient-egyptian.html",
+      "bytes": 4734,
+      "sha256": "f2adc40c22b307aecd4aaad433471265a67bd731d0cef4441073a567c4d8c9aa",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/aramaic.html",
+      "bytes": 4716,
+      "sha256": "e2cb2cc4e42faf2ccc57c2e8ee00abd5772b94fa2d630fd1037a7ea036034bbc",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/attic.html",
+      "bytes": 4712,
+      "sha256": "0cdcc64fbdd06b69a74bfc95a018556580afab4e0ef63d44ba42824d7843a547",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/beja.html",
+      "bytes": 4710,
+      "sha256": "a94d2f040cf3f1ce640ec9a59021f81c6d24c26e12ebcef331bf48d7b501d05a",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/bohairic.html",
+      "bytes": 4718,
+      "sha256": "c1987cbd541d74d4ef99c29753fa43ced4d7c66adaa6fdf7e9aea3366896a8d0",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/egyptian-arabic.html",
+      "bytes": 4732,
+      "sha256": "0e6adf3c84b69801d2895cec1c405de2c0b0dd0fdb057d74bac26efb867e4a5d",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/hebrew.html",
+      "bytes": 4714,
+      "sha256": "4fac578af492640843e82675882b9e6629a7c4c71bd93b08ca9ea38246ac6a7c",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/kenzi.html",
+      "bytes": 4712,
+      "sha256": "8bf1e4c4765f3902bd58bf939cff5b19bab5e26e6a06107d214c41a0104186d8",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/koine.html",
+      "bytes": 4712,
+      "sha256": "7cf561594f4602b54337408de8512e2523a0064839cd9ad1194a41b431d2a2bf",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/latin.html",
+      "bytes": 4712,
+      "sha256": "3ed235ecdc7c6d22cc782e00f04ba5f8d29bbb1d17c976ff2001018a810af188",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/modern-greek.html",
+      "bytes": 4726,
+      "sha256": "cc59c0f11e86d338310807a64b3f2975a175471b7185fe8af8709a522e875af4",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/msa.html",
+      "bytes": 4708,
+      "sha256": "6dc5733d4deb47bb83ac409602b7e50d8f2fbda35da6d1560e41b69f3356aefb",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/nobiin.html",
+      "bytes": 4714,
+      "sha256": "6b3c0465920352b19f7542536c32819831512a9f67311f43bea535e25b316c15",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/old-nubian.html",
+      "bytes": 4722,
+      "sha256": "ec5222103914461fd2acfe9d7d6561d326d5eb004e050b01ba889623e3cb0308",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/sahidic.html",
+      "bytes": 4716,
+      "sha256": "8dc823dd4e7d7433c060eb0a059bd6d0f048460bfbe182e07c39a7d2604e799c",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/saidi.html",
+      "bytes": 4712,
+      "sha256": "227d19954c9e6f8057b6933b1113122c26ae68abbc6622e49558dd40115a568f",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/sign.html",
+      "bytes": 4710,
+      "sha256": "09e53b6f65baab8baa86f660154dad2fabc9a7e082efa40169adc598970bac35",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/classrooms/siwi.html",
+      "bytes": 4710,
+      "sha256": "4200b8f9a3a9b701b790591b1f1b77be0fd53af90be24236f83f588d830e1e45",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/compare.html",
+      "bytes": 2439,
+      "sha256": "5e2ef94cda79a99a0503d323e6d92fde3e53344eb53eb18f4cfc78f5cda80bd8",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/historical-map.html",
+      "bytes": 10089,
+      "sha256": "be6d9921909f6e3955d6a46998694d8728e06634c335c0768e64ba53d8942193",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/index.html",
+      "bytes": 3827,
+      "sha256": "4b845589ca1b25b027066931e24218f3a429c99dc034cd06dd8a1190eb9154a5",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/journey.html",
+      "bytes": 2988,
+      "sha256": "7707c5d45cec5717d6c78e1668d59223e7d8a1315e8d8b001135cf5a1457c903",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/manuscripts.html",
+      "bytes": 2391,
+      "sha256": "08b2f0a629fcac67bbcd222fa08936f0e9f6967b02d8d33e318fbc609ee251ab",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/maps.html",
+      "bytes": 4298,
+      "sha256": "7da65963ca3c93fd2b3f9f4ff9215c51e26f0bf5d291607a772fe9d2369696da",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/motion.html",
+      "bytes": 3797,
+      "sha256": "fb14cf3ce08eba847cd6295cdd90badb6e1e40659e02285679e0b3c62350ce0f",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/resources.html",
+      "bytes": 2685,
+      "sha256": "d38d959f99f44d53b2c324f92a12d6240688bcca32dc47c28d899f6943a949c5",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/timeline.html",
+      "bytes": 2703,
+      "sha256": "dd9fc4f6be040d2585e69ebb57c8c02949802cc9f5ba92dcf07379188c74e627",
+      "batch": 2
+    },
+    {
+      "path": "nile-archive/topics.html",
+      "bytes": 2326,
+      "sha256": "ba22e74d4175d4eeb9469064d8d97da35fb00a79d876d77038468ad176c33142",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/academy/index.html",
+      "bytes": 8595,
+      "sha256": "cd17d079eb885c411dbfb456056b9acffac20f17ff4a357fedcca8b9d7c48e56",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/archaeology/index.html",
+      "bytes": 4488,
+      "sha256": "555a3218ff3a6fa0a5351d935c2415dcc4d23cd042c6dd6b8375a1b6fd76af77",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/assets/FONT-LICENSE.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/assets/NotoSansRunic-Regular.ttf",
+      "bytes": 9044,
+      "sha256": "49e540798dedccf24301437fb5ea5c8a3f42143b1b6c108c1d48c78a41c4ce0f",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/assets/north.css",
+      "bytes": 3521,
+      "sha256": "2043fb436267ce636a622789f60c4acd5bb0eaddd6bf6f4ec763c503b2ac6cef",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/assets/north.js",
+      "bytes": 15247,
+      "sha256": "0629b2af9349c487b1ac6e52bbc423a746ade095b560ee1734aaf7c2e2b6addb",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/assets/words.js",
+      "bytes": 1220,
+      "sha256": "dbd589f0376b980698ca41f1a9709d679e0b1078c6a3570ce7e8348f582a65fa",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/calendars/index.html",
+      "bytes": 4079,
+      "sha256": "9de62d2acb0c8857d6807cafc18f5e2bb444eb03ead978b515c7177085dc7396",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/catalogue.json",
+      "bytes": 80859,
+      "sha256": "0d829f7043a2f1893b68566cd14f3a79ed04e10586f2be31abec105426883c61",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/comparative/index.html",
+      "bytes": 8529,
+      "sha256": "8cd3a95e8e7cd8342bf0330aa848a83ac24d4aada6e4d43de73f2378c1ea7005",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/cosmology/index.html",
+      "bytes": 7163,
+      "sha256": "52a0002c437ba5b4d534a9459849ecfd11405c9f7e13250848b3bbc229a3be5c",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/folklore/index.html",
+      "bytes": 4838,
+      "sha256": "b434bfeed089f7304ad40f7c0e1b175b3679f804c44216ec20741cd47ef37c60",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/genealogy/index.html",
+      "bytes": 3767,
+      "sha256": "73a730172b5fb6b1b033549e9127ae35bc5114889aeaf7ea4c98bd5944bddd87",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/historical-magic/index.html",
+      "bytes": 4386,
+      "sha256": "1e0df6402490f7c95faad6a86cb914924da191efa5f702913601cc3c8bcebb51",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/index.html",
+      "bytes": 5752,
+      "sha256": "7f9a764895d7a17a4e8fe8fec90d9b3a4456e3dfd954bb809caca4f30c771f14",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/indigenous/index.html",
+      "bytes": 4436,
+      "sha256": "c7f483f99aff022fa4b62ed3c0cba7de663af692182d7d932f7c689e4b6aab6e",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/languages/index.html",
+      "bytes": 6361,
+      "sha256": "3eddf319a49a0868f57bdbcc5edb2185f9d149a4eefd3a3f827316ab655be1ac",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/manuscripts/index.html",
+      "bytes": 24470,
+      "sha256": "c9c06f9c693c361674fc0f66c6c9b833ec53abd721478309346a35c8f8d1b0b2",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/mythology/index.html",
+      "bytes": 24595,
+      "sha256": "f1ad76710954d1404a6b83885223c9408b72d85865adfbbd8dae1cea3c31a1c5",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/religion/index.html",
+      "bytes": 5337,
+      "sha256": "508b64389e5058b8885b5d8c47979a7387794b8edea4ff28cb05d2c668c47c2d",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/resources/index.html",
+      "bytes": 12484,
+      "sha256": "df57c67e20d5978429be3dfbe737652e13b31fded4c5d04dd763fe638e77fc2c",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/runes/index.html",
+      "bytes": 4453,
+      "sha256": "277ac71ad0a7885f0f0e4b8f41eead917834391f267ec092d48a6893200f7847",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/student-scriptorium/index.html",
+      "bytes": 1972,
+      "sha256": "87290e794c34dc69229aa4f01260ab520d933517eba8d0c62db2372a52e990dd",
+      "batch": 2
+    },
+    {
+      "path": "northern-archives/symbols/index.html",
+      "bytes": 4330,
+      "sha256": "35825b936635e915a371f2ec2aa622bd54c6cd400ee665b370a134707a1ca8da",
+      "batch": 2
+    },
+    {
+      "path": "practice/archive-packs.json",
+      "bytes": 332413,
+      "sha256": "4d6ed38d046e8822b9f0758ae36d34070073495e0d3c698e5ef50ced531e35ce",
+      "batch": 1
+    },
+    {
+      "path": "practice/index.html",
+      "bytes": 340014,
+      "sha256": "77bf24178d8a115dbcd578d77135dcfb7e220deaa69286c34537192e04b684fe",
+      "batch": 1
     },
     {
       "path": "resources.csv",
       "bytes": 9715,
-      "sha256": "8080d6ed26b999c37b8b4216130c8dc636a7d110110ce32c4b4f94c1f759c11c"
+      "sha256": "8080d6ed26b999c37b8b4216130c8dc636a7d110110ce32c4b4f94c1f759c11c",
+      "batch": 1
+    },
+    {
+      "path": "resources.html",
+      "bytes": 1791,
+      "sha256": "aebd0305769ffedde652a2e88afe8cea9107c813722b5a75cae000a2e1da3d26",
+      "batch": 1
     },
     {
       "path": "resources.json",
       "bytes": 16302,
-      "sha256": "57c80c9989bc857e24bc0a8b3150f737e58fae1a563eaf1b487c17c442070c25"
+      "sha256": "57c80c9989bc857e24bc0a8b3150f737e58fae1a563eaf1b487c17c442070c25",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/RESEARCH.md",
+      "bytes": 7326,
+      "sha256": "e23baf2e87210354e9ea5588e866541fbdae17d1468cab46b1f399746e99082a",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/app.js",
+      "bytes": 11779,
+      "sha256": "f808c3fcf5cc75d2c66b2cebbea6106511318ae503baff024d73f0f0ef944a55",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/RESEARCH.md",
+      "bytes": 3757,
+      "sha256": "ac4a78282f9aa8403ba595625cffea76ba4d24e5e311a1a9f87502d8f631ef0a",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/atlas.css",
+      "bytes": 2106,
+      "sha256": "6d7adfb445d41d4a3f4ce3e3004e55c558c32ceaaec19db3234257c0e9455161",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/atlas.js",
+      "bytes": 12032,
+      "sha256": "020c7548dbb5ca526bbc8e6885019dd5b379e73911f08447c3f7158988028fe1",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/atlas.json",
+      "bytes": 54319,
+      "sha256": "62a4e4080c80c6b78326acf3e28f82da0e66dec7fbf3f4bba82b3e83d822327d",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/data.js",
+      "bytes": 39663,
+      "sha256": "6cb3ea4ddcab6729dcd040481eb673aa8ff40820ad00e7c38b5a48d169fa2f18",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/fonts/LICENSE.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/fonts/NotoSansCuneiform-Regular.ttf",
+      "bytes": 820248,
+      "sha256": "1138815fabc470753e09876c6deeb4a006219b756e6b2d9bfe0e91aa4bcc21e1",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/index.html",
+      "bytes": 7942,
+      "sha256": "b89688d6dfc00b45e38b0dab71be97bee33177b1a1d12d069bf88afed6b6d93f",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/atlas/research-trail.html",
+      "bytes": 18544,
+      "sha256": "c1fc7c692c97072980eba029ab00dacdd789512bcc45a8456b58282480e79a53",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/data.js",
+      "bytes": 19535,
+      "sha256": "de938ca0fe8815871c6f6b4b727b41c1fe046ec5253dbf6a3753c97c32165462",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/fonts/LICENSE.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/fonts/NotoSansCoptic-Regular.ttf",
+      "bytes": 45048,
+      "sha256": "9681bb92c70f4ff74a6a004a139719b6778dfabfcad17cec978a9601d9c69d29",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/index.html",
+      "bytes": 10505,
+      "sha256": "baec70583338f3b1eae96d67a043188d7334618957d87cb4c6cdfc31935229d6",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/lexicon/LICENSE-AND-RESEARCH.md",
+      "bytes": 3788,
+      "sha256": "9d78c226d55e0b4066f5b2e588e41288f4303e5609ed96278ba4c22231d11157",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/lexicon/collection.js",
+      "bytes": 220228,
+      "sha256": "8cee60a3c0d5306e7cc8d9d00f8e358f365931bec44b141867daf89a7a1127db",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/lexicon/collection.json",
+      "bytes": 334180,
+      "sha256": "d9d9a45bd2322c1f6739a1864e40cca5e7dc9f08aeb05cc434b7340ba7e66ce1",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/lexicon/index.html",
+      "bytes": 5954,
+      "sha256": "21861f0e00a8dd0b21fdf58ba90a40d6d56458db8a11e56788e3d6d5da923dda",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/lexicon/lexicon.css",
+      "bytes": 2600,
+      "sha256": "357ca71bc8fa12f7cbbe31b61e3f723cd2d44b6fd24e507cfb51c6dfe3b698e1",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/lexicon/lexicon.js",
+      "bytes": 8991,
+      "sha256": "e1a5907c1dcacf66d73a888ab53fcfc19716977903581489507897783bc17cb5",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/lexicon/source-extract.txt",
+      "bytes": 64297,
+      "sha256": "b31acc130026d457292070aef80d8b27c5ddc64b897135def22acf14299211df",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/research-register.json",
+      "bytes": 25013,
+      "sha256": "1211bd19cdc2e83ab087da9ffbfb8dd940c2d8cceaa0d4e5914ab439198bcbc3",
+      "batch": 1
+    },
+    {
+      "path": "scriptorium/style.css",
+      "bytes": 6623,
+      "sha256": "aaa8bae150f77a4871f95bf3da8f1406422d665038286a76357e8fe4588b6884",
+      "batch": 1
+    },
+    {
+      "path": "search.html",
+      "bytes": 1433,
+      "sha256": "b11a6e2f20c09ad41b7151100372d034a5876a56c84c43eddd3b424838456fca",
+      "batch": 1
+    },
+    {
+      "path": "study.html",
+      "bytes": 3024,
+      "sha256": "21763c51619c6383d228b79622a6ea4601e926a1766dee135f19f18664543462",
+      "batch": 1
+    },
+    {
+      "path": "style.css",
+      "bytes": 2602,
+      "sha256": "aa0ea96440a3a6a70d692fc9790266418aa99987efc0e4579fbcc2f8c713ecce",
+      "batch": 1
     },
     {
       "path": "sw.js",
-      "bytes": 1016,
-      "sha256": "73b5557f2c914e0c5a853fb999e7a7b078154fa929d293dae14df759409249ec"
+      "bytes": 5143,
+      "sha256": "a10b8240f0e88c1ebe7890b6b5c6232af569e6f5c3f1393314eca141f9988985",
+      "batch": 1
+    },
+    {
+      "path": "wayfinder.css",
+      "bytes": 5549,
+      "sha256": "b454929538ba5cbd9664cec024ed44a8b45c53b599c0cc1789a1cb1560031fb1",
+      "batch": 1
+    },
+    {
+      "path": "wayfinder.js",
+      "bytes": 2188,
+      "sha256": "38ec0aae9844c65e88cedd613172d6796ded6d7b58a278a86865b1c6aaaceed9",
+      "batch": 1
     }
   ]
 }

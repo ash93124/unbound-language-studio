@@ -1,0 +1,552 @@
+[
+  {
+    "file": "index.html",
+    "from": "library",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library"
+  },
+  {
+    "file": "library/ancient-languages-scripts-and-ciphers/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/ancient-languages-scripts-and-ciphers/index.html",
+    "from": "../../classic/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/classic/"
+  },
+  {
+    "file": "library/ancient-languages-scripts-and-ciphers/index.html",
+    "from": "../",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/ancient-languages-scripts-and-ciphers/index.html",
+    "from": "../?category=Ancient%20languages%2C%20scripts%20and%20ciphers#collections",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/?category=Ancient%20languages%2C%20scripts%20and%20ciphers#collections"
+  },
+  {
+    "file": "library/languages/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/languages/index.html",
+    "from": "../../classic/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/classic/"
+  },
+  {
+    "file": "library/languages/index.html",
+    "from": "../",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/languages/index.html",
+    "from": "../?category=Languages#collections",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/?category=Languages#collections"
+  },
+  {
+    "file": "library/manuscripts/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/manuscripts/index.html",
+    "from": "../../classic/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/classic/"
+  },
+  {
+    "file": "library/manuscripts/index.html",
+    "from": "../",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/manuscripts/index.html",
+    "from": "../?category=Manuscripts#collections",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/?category=Manuscripts#collections"
+  },
+  {
+    "file": "library/symbolic-languages/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/symbolic-languages/index.html",
+    "from": "../../classic/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/classic/"
+  },
+  {
+    "file": "library/symbolic-languages/index.html",
+    "from": "../",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "library/symbolic-languages/index.html",
+    "from": "../?category=Symbolic%20languages#collections",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/?category=Symbolic%20languages#collections"
+  },
+  {
+    "file": "nile-archive/academy.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/ancient-egyptian.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/aramaic.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/attic.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/beja.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/bohairic.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/egyptian-arabic.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/hebrew.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/kenzi.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/koine.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/latin.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/modern-greek.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/msa.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/nobiin.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/old-nubian.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/sahidic.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/saidi.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/sign.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/classrooms/siwi.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/compare.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/historical-map.html",
+    "from": "../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "nile-archive/historical-map.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/index.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/journey.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/manuscripts.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/maps.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/motion.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/resources.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/timeline.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "nile-archive/topics.html",
+    "from": "../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/academy/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/academy/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/academy/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/archaeology/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/archaeology/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/archaeology/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/calendars/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/calendars/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/calendars/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/comparative/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/comparative/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/comparative/index.html",
+    "from": "../../geometry/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/geometry/"
+  },
+  {
+    "file": "northern-archives/comparative/index.html",
+    "from": "../../library/religions-and-deities/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/religions-and-deities/"
+  },
+  {
+    "file": "northern-archives/comparative/index.html",
+    "from": "../../sacred-texts/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/sacred-texts/"
+  },
+  {
+    "file": "northern-archives/comparative/index.html",
+    "from": "../../arcana-archive/museum.html",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/museum.html"
+  },
+  {
+    "file": "northern-archives/comparative/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/cosmology/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/cosmology/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/cosmology/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/folklore/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/folklore/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/folklore/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/genealogy/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/genealogy/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/genealogy/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/historical-magic/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/historical-magic/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/historical-magic/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/index.html",
+    "from": "./../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/index.html",
+    "from": "./../academy.html",
+    "to": "../languages.html"
+  },
+  {
+    "file": "northern-archives/index.html",
+    "from": "./../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/indigenous/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/indigenous/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/indigenous/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/languages/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/languages/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/languages/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/manuscripts/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/manuscripts/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/manuscripts/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/mythology/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/mythology/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/mythology/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/religion/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/religion/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/religion/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/resources/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/resources/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/resources/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/runes/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/runes/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/runes/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/student-scriptorium/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/student-scriptorium/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/student-scriptorium/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "northern-archives/symbols/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "northern-archives/symbols/index.html",
+    "from": "../../academy.html",
+    "to": "../../languages.html"
+  },
+  {
+    "file": "northern-archives/symbols/index.html",
+    "from": "../../arcana-archive/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/arcana-archive/"
+  },
+  {
+    "file": "practice/index.html",
+    "from": "../manifest.json",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/manifest.json"
+  },
+  {
+    "file": "scriptorium/atlas/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "scriptorium/atlas/research-trail.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "scriptorium/index.html",
+    "from": "../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  },
+  {
+    "file": "scriptorium/lexicon/index.html",
+    "from": "../../library/",
+    "to": "https://unbound-library.ashley-m-93124.workers.dev/library/"
+  }
+]

@@ -1,0 +1,671 @@
+{
+  "version": "0.3",
+  "selectedSourceFiles": [
+    {
+      "source": "unbound-language-studio/icons/icon-192.png",
+      "destination": "icons/icon-192.png",
+      "sourceSha256": "389b544bc3d64981ba0319c077068da06ef7ca211d44accc6fe4b46b4ce8002a",
+      "finalSha256": "389b544bc3d64981ba0319c077068da06ef7ca211d44accc6fe4b46b4ce8002a",
+      "unchanged": true
+    },
+    {
+      "source": "unbound-language-studio/icons/icon-512.png",
+      "destination": "icons/icon-512.png",
+      "sourceSha256": "d6bcd6d47a4596ea0574123e514ada163702a8c7fea5ad1a382735e0373d1b20",
+      "finalSha256": "d6bcd6d47a4596ea0574123e514ada163702a8c7fea5ad1a382735e0373d1b20",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-04-Integration/library-repair.css",
+      "destination": "library-repair.css",
+      "sourceSha256": "12276d757496bcee11dcc63ad14f07bd3b007ee14fc95b9d63d5c74b6d4875a7",
+      "finalSha256": "12276d757496bcee11dcc63ad14f07bd3b007ee14fc95b9d63d5c74b6d4875a7",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/library/ancient-languages-scripts-and-ciphers/index.html",
+      "destination": "library/ancient-languages-scripts-and-ciphers/index.html",
+      "sourceSha256": "50e9651e4273ed56192b95b10eeb89c6293967f60bda742aaac7d4f0315f1d06",
+      "finalSha256": "0d1a07100dc46404d7c02291ee52c7a4dd379f190fb79b004d5614f21ac162f7",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/library/languages/index.html",
+      "destination": "library/languages/index.html",
+      "sourceSha256": "424dda5674ce37178e42aae2b9740648c8782d7ff3dbdcb97c1d15555eee47fc",
+      "finalSha256": "49928062fd0775d85b722583add81bbc5215c5eee6c06b4c3801ecdd7abf53d8",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/library/manuscripts/index.html",
+      "destination": "library/manuscripts/index.html",
+      "sourceSha256": "b5c0772ad0a7670a1fe99b57c971581c8045b7a5575c2f91f127094cf0edbd95",
+      "finalSha256": "833188e18db090abc100bf59d904ee47a8d24e7ea838619b5bdc875aa027fc06",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/library/symbolic-languages/index.html",
+      "destination": "library/symbolic-languages/index.html",
+      "sourceSha256": "848df35e8839de4d9dd4e0721843cfd2ead90b753be4388db139ae5bf1b1a383",
+      "finalSha256": "ea33a1946e0d3505f3e389e074155c2c249f01171954742a198f3006740288d7",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/academy.html",
+      "destination": "nile-archive/academy.html",
+      "sourceSha256": "19106b03242484b57af79f64d636479f5bb367b4dfa191d81a897c66b259fc5c",
+      "finalSha256": "6714e6048daf6f5570f4165afce3a466074c15cd0d389c59a38ed96b7b0a810f",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/assets/app.js",
+      "destination": "nile-archive/assets/app.js",
+      "sourceSha256": "2c6985b092695181f952e698683cf25c6ea57823d0a14ea456b2d6b8d3ece62b",
+      "finalSha256": "2c6985b092695181f952e698683cf25c6ea57823d0a14ea456b2d6b8d3ece62b",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/assets/data.js",
+      "destination": "nile-archive/assets/data.js",
+      "sourceSha256": "1a12519ef201b287e07603be61a5eaa231e89a31b01aff130177374986154f2b",
+      "finalSha256": "1a12519ef201b287e07603be61a5eaa231e89a31b01aff130177374986154f2b",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/assets/historical-map-core.js",
+      "destination": "nile-archive/assets/historical-map-core.js",
+      "sourceSha256": "12b0210e27d571306b8c17f663217738d340a9afc75c9bf8dde5c1c5e0884a8c",
+      "finalSha256": "12b0210e27d571306b8c17f663217738d340a9afc75c9bf8dde5c1c5e0884a8c",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/assets/historical-map.css",
+      "destination": "nile-archive/assets/historical-map.css",
+      "sourceSha256": "8faf8948b85369bad6c8958aada6af28416e1f609503e0eb583ffab5603ede49",
+      "finalSha256": "8faf8948b85369bad6c8958aada6af28416e1f609503e0eb583ffab5603ede49",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/assets/historical-map.js",
+      "destination": "nile-archive/assets/historical-map.js",
+      "sourceSha256": "738203a690cff668ed21199af885e01ab7e78ba766a3295b8efec4be2a8e9a83",
+      "finalSha256": "738203a690cff668ed21199af885e01ab7e78ba766a3295b8efec4be2a8e9a83",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/assets/style.css",
+      "destination": "nile-archive/assets/style.css",
+      "sourceSha256": "97a76bc698ac02b0e574a0719e6f49144eff567b1df4482ff607843c800ec5ae",
+      "finalSha256": "97a76bc698ac02b0e574a0719e6f49144eff567b1df4482ff607843c800ec5ae",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/ancient-egyptian.html",
+      "destination": "nile-archive/classrooms/ancient-egyptian.html",
+      "sourceSha256": "fca548bf55d67912c766e19ca684b2fd24e9c29aeaa0fd11ee026c172285b1d8",
+      "finalSha256": "f2adc40c22b307aecd4aaad433471265a67bd731d0cef4441073a567c4d8c9aa",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/aramaic.html",
+      "destination": "nile-archive/classrooms/aramaic.html",
+      "sourceSha256": "d6543744509c370a0a5630ea75f3c2a9852a75751cc25d1d4768148c814e5450",
+      "finalSha256": "e2cb2cc4e42faf2ccc57c2e8ee00abd5772b94fa2d630fd1037a7ea036034bbc",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/attic.html",
+      "destination": "nile-archive/classrooms/attic.html",
+      "sourceSha256": "5fc1ad2d680e9334372990dbee24ab95e207f8646e860445266d4fea25e9fd17",
+      "finalSha256": "0cdcc64fbdd06b69a74bfc95a018556580afab4e0ef63d44ba42824d7843a547",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/beja.html",
+      "destination": "nile-archive/classrooms/beja.html",
+      "sourceSha256": "b2b8e29ed90098fcb3557a25db130b43abb4d84d8f43e7a50d3bd2baeb581e8f",
+      "finalSha256": "a94d2f040cf3f1ce640ec9a59021f81c6d24c26e12ebcef331bf48d7b501d05a",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/bohairic.html",
+      "destination": "nile-archive/classrooms/bohairic.html",
+      "sourceSha256": "7b59a5437ca4faee0f887c3ae74404044ff734a967ae42079481282f92f2bffa",
+      "finalSha256": "c1987cbd541d74d4ef99c29753fa43ced4d7c66adaa6fdf7e9aea3366896a8d0",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/egyptian-arabic.html",
+      "destination": "nile-archive/classrooms/egyptian-arabic.html",
+      "sourceSha256": "6a0a36b3e7a0fbfeee10bf9a8dd7e7474160190ac2d353194f4a41d3087ffc32",
+      "finalSha256": "0e6adf3c84b69801d2895cec1c405de2c0b0dd0fdb057d74bac26efb867e4a5d",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/hebrew.html",
+      "destination": "nile-archive/classrooms/hebrew.html",
+      "sourceSha256": "8667371785bdc5c93656d4a8dbe810f01d22f5714a95f6114bb2c8be40dcd3f0",
+      "finalSha256": "4fac578af492640843e82675882b9e6629a7c4c71bd93b08ca9ea38246ac6a7c",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/kenzi.html",
+      "destination": "nile-archive/classrooms/kenzi.html",
+      "sourceSha256": "ba2bcd6f83297f27a29b73d8ff31fdda24019f631ce7dd948cad6777d0727382",
+      "finalSha256": "8bf1e4c4765f3902bd58bf939cff5b19bab5e26e6a06107d214c41a0104186d8",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/koine.html",
+      "destination": "nile-archive/classrooms/koine.html",
+      "sourceSha256": "74b926b7ff178a91b2d13b6450c103cb1507821b0d71cd5a6ebd4f0cd1363c77",
+      "finalSha256": "7cf561594f4602b54337408de8512e2523a0064839cd9ad1194a41b431d2a2bf",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/latin.html",
+      "destination": "nile-archive/classrooms/latin.html",
+      "sourceSha256": "60f756ec73033fc3c9e8427d9b8f7438648ae624c3edd9abf30fb7ddea783aec",
+      "finalSha256": "3ed235ecdc7c6d22cc782e00f04ba5f8d29bbb1d17c976ff2001018a810af188",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/modern-greek.html",
+      "destination": "nile-archive/classrooms/modern-greek.html",
+      "sourceSha256": "8cfd0c673bf21b71defaa7e5ea112ffcbfe93f9d9540267b566f64a95800ee39",
+      "finalSha256": "cc59c0f11e86d338310807a64b3f2975a175471b7185fe8af8709a522e875af4",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/msa.html",
+      "destination": "nile-archive/classrooms/msa.html",
+      "sourceSha256": "8db06f8e810e0257f43f7229c1a13e950b06dc6ea0864dfb28b1f9aed2b7744c",
+      "finalSha256": "6dc5733d4deb47bb83ac409602b7e50d8f2fbda35da6d1560e41b69f3356aefb",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/nobiin.html",
+      "destination": "nile-archive/classrooms/nobiin.html",
+      "sourceSha256": "14d315a086d1db7f10c2af517f637fdb0441ee33be5066b6fb6b81504e46db0b",
+      "finalSha256": "6b3c0465920352b19f7542536c32819831512a9f67311f43bea535e25b316c15",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/old-nubian.html",
+      "destination": "nile-archive/classrooms/old-nubian.html",
+      "sourceSha256": "c995457d9a8b8b46f6ea4fb6e3d5c4d289c9ca5fdf59f1248cb8f20b6bc360c3",
+      "finalSha256": "ec5222103914461fd2acfe9d7d6561d326d5eb004e050b01ba889623e3cb0308",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/sahidic.html",
+      "destination": "nile-archive/classrooms/sahidic.html",
+      "sourceSha256": "12c0df9e67789d43239531130f7fe02cac20a6628d5d271b3c520b559ecaa982",
+      "finalSha256": "8dc823dd4e7d7433c060eb0a059bd6d0f048460bfbe182e07c39a7d2604e799c",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/saidi.html",
+      "destination": "nile-archive/classrooms/saidi.html",
+      "sourceSha256": "de7878fd3e314d2196f3a33e55d1fc8645ad6bcdd16a9f320f38ca350e9befa0",
+      "finalSha256": "227d19954c9e6f8057b6933b1113122c26ae68abbc6622e49558dd40115a568f",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/sign.html",
+      "destination": "nile-archive/classrooms/sign.html",
+      "sourceSha256": "137e91332198dcbf64ee06fb3b9d93389bfac96cd646cd217f5e8248b74de11f",
+      "finalSha256": "09e53b6f65baab8baa86f660154dad2fabc9a7e082efa40169adc598970bac35",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/classrooms/siwi.html",
+      "destination": "nile-archive/classrooms/siwi.html",
+      "sourceSha256": "12c27ee59148da28efd7072224e25157f673348315eb5ec00f5e5d2b90b4f422",
+      "finalSha256": "4200b8f9a3a9b701b790591b1f1b77be0fd53af90be24236f83f588d830e1e45",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/compare.html",
+      "destination": "nile-archive/compare.html",
+      "sourceSha256": "7f51f34c522f3c2fa2524ff6d5a0440880e52fef0214f99ed29b3eaefb1150f2",
+      "finalSha256": "5e2ef94cda79a99a0503d323e6d92fde3e53344eb53eb18f4cfc78f5cda80bd8",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/historical-map.html",
+      "destination": "nile-archive/historical-map.html",
+      "sourceSha256": "ef73fe6f6f66f27653ce37bd123f4194daa718845830d3e348dc016a0014f2ae",
+      "finalSha256": "be6d9921909f6e3955d6a46998694d8728e06634c335c0768e64ba53d8942193",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/index.html",
+      "destination": "nile-archive/index.html",
+      "sourceSha256": "e244b88f279e31b750e1eb0d86041cf7be285f2483b4297d6bfa0d4fbab7e5ae",
+      "finalSha256": "4b845589ca1b25b027066931e24218f3a429c99dc034cd06dd8a1190eb9154a5",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/journey.html",
+      "destination": "nile-archive/journey.html",
+      "sourceSha256": "c12c6b63b302eeedaf4f99c293ee0c1271304bb50d4a79fb56083265cdd7497c",
+      "finalSha256": "7707c5d45cec5717d6c78e1668d59223e7d8a1315e8d8b001135cf5a1457c903",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/manuscripts.html",
+      "destination": "nile-archive/manuscripts.html",
+      "sourceSha256": "a8984e9d60f7d6dd3492a49b695ffaa6b1c724c6071648e6225354c3cfba40fc",
+      "finalSha256": "08b2f0a629fcac67bbcd222fa08936f0e9f6967b02d8d33e318fbc609ee251ab",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/maps.html",
+      "destination": "nile-archive/maps.html",
+      "sourceSha256": "7e976dff253cf6aebcd4b07d7ea3b7a999c08bbb8e641839e11c2f2906a0d0be",
+      "finalSha256": "7da65963ca3c93fd2b3f9f4ff9215c51e26f0bf5d291607a772fe9d2369696da",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/motion.html",
+      "destination": "nile-archive/motion.html",
+      "sourceSha256": "8255681dc3aee9308cd240c94c8baf8bd9bb58ea9bc1b8a7454bc85f2ca597af",
+      "finalSha256": "fb14cf3ce08eba847cd6295cdd90badb6e1e40659e02285679e0b3c62350ce0f",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/resources.html",
+      "destination": "nile-archive/resources.html",
+      "sourceSha256": "b369308164c842cfd3a81dfee367780842e2d35521a1b6de2de5f66d892ce795",
+      "finalSha256": "d38d959f99f44d53b2c324f92a12d6240688bcca32dc47c28d899f6943a949c5",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/timeline.html",
+      "destination": "nile-archive/timeline.html",
+      "sourceSha256": "8aba545340c856a0aea314bb80ade2d0de69b428b36dfb75c003c3b3de7800e8",
+      "finalSha256": "dd9fc4f6be040d2585e69ebb57c8c02949802cc9f5ba92dcf07379188c74e627",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-02-Arcana-and-Nile/nile-archive/topics.html",
+      "destination": "nile-archive/topics.html",
+      "sourceSha256": "51e82878270e6cb09a5f43fb59fd99d19a7bc4ee5c2588172770877a0c00ce95",
+      "finalSha256": "ba22e74d4175d4eeb9469064d8d97da35fb00a79d876d77038468ad176c33142",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/academy/index.html",
+      "destination": "northern-archives/academy/index.html",
+      "sourceSha256": "a2eb32d5fe25dff80f788c5d1b293876012289e93bd27af8f2ceec8f6505a222",
+      "finalSha256": "cd17d079eb885c411dbfb456056b9acffac20f17ff4a357fedcca8b9d7c48e56",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/archaeology/index.html",
+      "destination": "northern-archives/archaeology/index.html",
+      "sourceSha256": "fa1afb260583f31a24dee801d447c6242e20c754f53d35c1701e583cff63ce63",
+      "finalSha256": "555a3218ff3a6fa0a5351d935c2415dcc4d23cd042c6dd6b8375a1b6fd76af77",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/assets/FONT-LICENSE.txt",
+      "destination": "northern-archives/assets/FONT-LICENSE.txt",
+      "sourceSha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "finalSha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/assets/NotoSansRunic-Regular.ttf",
+      "destination": "northern-archives/assets/NotoSansRunic-Regular.ttf",
+      "sourceSha256": "49e540798dedccf24301437fb5ea5c8a3f42143b1b6c108c1d48c78a41c4ce0f",
+      "finalSha256": "49e540798dedccf24301437fb5ea5c8a3f42143b1b6c108c1d48c78a41c4ce0f",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/assets/north.css",
+      "destination": "northern-archives/assets/north.css",
+      "sourceSha256": "2043fb436267ce636a622789f60c4acd5bb0eaddd6bf6f4ec763c503b2ac6cef",
+      "finalSha256": "2043fb436267ce636a622789f60c4acd5bb0eaddd6bf6f4ec763c503b2ac6cef",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/assets/north.js",
+      "destination": "northern-archives/assets/north.js",
+      "sourceSha256": "0629b2af9349c487b1ac6e52bbc423a746ade095b560ee1734aaf7c2e2b6addb",
+      "finalSha256": "0629b2af9349c487b1ac6e52bbc423a746ade095b560ee1734aaf7c2e2b6addb",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/assets/words.js",
+      "destination": "northern-archives/assets/words.js",
+      "sourceSha256": "dbd589f0376b980698ca41f1a9709d679e0b1078c6a3570ce7e8348f582a65fa",
+      "finalSha256": "dbd589f0376b980698ca41f1a9709d679e0b1078c6a3570ce7e8348f582a65fa",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/calendars/index.html",
+      "destination": "northern-archives/calendars/index.html",
+      "sourceSha256": "bc93a995ce98cd9d515dfbd6c085b9304b1ec7420f8fec008bd11c689aa10af0",
+      "finalSha256": "9de62d2acb0c8857d6807cafc18f5e2bb444eb03ead978b515c7177085dc7396",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/catalogue.json",
+      "destination": "northern-archives/catalogue.json",
+      "sourceSha256": "0d829f7043a2f1893b68566cd14f3a79ed04e10586f2be31abec105426883c61",
+      "finalSha256": "0d829f7043a2f1893b68566cd14f3a79ed04e10586f2be31abec105426883c61",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/comparative/index.html",
+      "destination": "northern-archives/comparative/index.html",
+      "sourceSha256": "16eef1307217004cbaeac9c44fb1b40febf4b8774f2d7b45b881c3dab520b394",
+      "finalSha256": "8cd3a95e8e7cd8342bf0330aa848a83ac24d4aada6e4d43de73f2378c1ea7005",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/cosmology/index.html",
+      "destination": "northern-archives/cosmology/index.html",
+      "sourceSha256": "252325095d60c07ce6d20bd8c2f053b8c6d026b7efba655504fac5e3581f9669",
+      "finalSha256": "52a0002c437ba5b4d534a9459849ecfd11405c9f7e13250848b3bbc229a3be5c",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/folklore/index.html",
+      "destination": "northern-archives/folklore/index.html",
+      "sourceSha256": "f9f9b5dd77a67cef6a87db88ade995413627900ec1e2cb85e8f3f8d89f4cf3d4",
+      "finalSha256": "b434bfeed089f7304ad40f7c0e1b175b3679f804c44216ec20741cd47ef37c60",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/genealogy/index.html",
+      "destination": "northern-archives/genealogy/index.html",
+      "sourceSha256": "7e17dc2581751947eb2b4d1470695d425fde2d707ddcf5cd032cafeec2e8d55e",
+      "finalSha256": "73a730172b5fb6b1b033549e9127ae35bc5114889aeaf7ea4c98bd5944bddd87",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/historical-magic/index.html",
+      "destination": "northern-archives/historical-magic/index.html",
+      "sourceSha256": "20f8398d6a9b4a535ce1444e8bc8be1f5d1a72f5252a684e6b57c8e72fb0b9d1",
+      "finalSha256": "1e0df6402490f7c95faad6a86cb914924da191efa5f702913601cc3c8bcebb51",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/index.html",
+      "destination": "northern-archives/index.html",
+      "sourceSha256": "3850c6bfe292f076b6139ea42ba381cba7bad178a54136df39446166dc6cc39d",
+      "finalSha256": "7f9a764895d7a17a4e8fe8fec90d9b3a4456e3dfd954bb809caca4f30c771f14",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/indigenous/index.html",
+      "destination": "northern-archives/indigenous/index.html",
+      "sourceSha256": "3864e7fbd01809df4b36ffc0dbe0ef42956a0da2208aa22590ba2a9be0f18d91",
+      "finalSha256": "c7f483f99aff022fa4b62ed3c0cba7de663af692182d7d932f7c689e4b6aab6e",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/languages/index.html",
+      "destination": "northern-archives/languages/index.html",
+      "sourceSha256": "062719bc58554fce09c13811cd233edeaa4291d4b827a2d75dfba2a1f1fccc21",
+      "finalSha256": "3eddf319a49a0868f57bdbcc5edb2185f9d149a4eefd3a3f827316ab655be1ac",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/manuscripts/index.html",
+      "destination": "northern-archives/manuscripts/index.html",
+      "sourceSha256": "3f3e15cdca443c0388f652aad0e4d50e8ab5078bcbb97043e69b8861d6cc4f03",
+      "finalSha256": "c9c06f9c693c361674fc0f66c6c9b833ec53abd721478309346a35c8f8d1b0b2",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/mythology/index.html",
+      "destination": "northern-archives/mythology/index.html",
+      "sourceSha256": "ae54e90a9f71a3cf99688171d4b590f316a98322eb38a11d8e9c4270218fd4cc",
+      "finalSha256": "f1ad76710954d1404a6b83885223c9408b72d85865adfbbd8dae1cea3c31a1c5",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/religion/index.html",
+      "destination": "northern-archives/religion/index.html",
+      "sourceSha256": "ff9c6d8813d9093ee6d1c475271ed2e9c1296ce60f733a2f7a21091e7ae91981",
+      "finalSha256": "508b64389e5058b8885b5d8c47979a7387794b8edea4ff28cb05d2c668c47c2d",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/resources/index.html",
+      "destination": "northern-archives/resources/index.html",
+      "sourceSha256": "184b9d56279e27488752f2fb6f9e89a3cf6810aad9df401b6fbf5712cec7277f",
+      "finalSha256": "df57c67e20d5978429be3dfbe737652e13b31fded4c5d04dd763fe638e77fc2c",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/runes/index.html",
+      "destination": "northern-archives/runes/index.html",
+      "sourceSha256": "18cbb86ed911fb7d233a95c5038d8bfd1343ae78f841713d2c49cfddf7206ffc",
+      "finalSha256": "277ac71ad0a7885f0f0e4b8f41eead917834391f267ec092d48a6893200f7847",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/student-scriptorium/index.html",
+      "destination": "northern-archives/student-scriptorium/index.html",
+      "sourceSha256": "8dc341235813ee3aa1442857ca350322f65d1a14ab754bc6ed0aa275cb457e2c",
+      "finalSha256": "87290e794c34dc69229aa4f01260ab520d933517eba8d0c62db2372a52e990dd",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-01-Northern-Archives/northern-archives/symbols/index.html",
+      "destination": "northern-archives/symbols/index.html",
+      "sourceSha256": "f9c0a8cb0b03c6891279bc01fed672da2111d27305073c26edec23b587392db6",
+      "finalSha256": "35825b936635e915a371f2ec2aa622bd54c6cd400ee665b370a134707a1ca8da",
+      "unchanged": false
+    },
+    {
+      "source": "unbound-language-studio/resources.csv",
+      "destination": "resources.csv",
+      "sourceSha256": "8080d6ed26b999c37b8b4216130c8dc636a7d110110ce32c4b4f94c1f759c11c",
+      "finalSha256": "8080d6ed26b999c37b8b4216130c8dc636a7d110110ce32c4b4f94c1f759c11c",
+      "unchanged": true
+    },
+    {
+      "source": "unbound-language-studio/resources.json",
+      "destination": "resources.json",
+      "sourceSha256": "57c80c9989bc857e24bc0a8b3150f737e58fae1a563eaf1b487c17c442070c25",
+      "finalSha256": "57c80c9989bc857e24bc0a8b3150f737e58fae1a563eaf1b487c17c442070c25",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/RESEARCH.md",
+      "destination": "scriptorium/RESEARCH.md",
+      "sourceSha256": "e23baf2e87210354e9ea5588e866541fbdae17d1468cab46b1f399746e99082a",
+      "finalSha256": "e23baf2e87210354e9ea5588e866541fbdae17d1468cab46b1f399746e99082a",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/app.js",
+      "destination": "scriptorium/app.js",
+      "sourceSha256": "f808c3fcf5cc75d2c66b2cebbea6106511318ae503baff024d73f0f0ef944a55",
+      "finalSha256": "f808c3fcf5cc75d2c66b2cebbea6106511318ae503baff024d73f0f0ef944a55",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/atlas/RESEARCH.md",
+      "destination": "scriptorium/atlas/RESEARCH.md",
+      "sourceSha256": "ac4a78282f9aa8403ba595625cffea76ba4d24e5e311a1a9f87502d8f631ef0a",
+      "finalSha256": "ac4a78282f9aa8403ba595625cffea76ba4d24e5e311a1a9f87502d8f631ef0a",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/atlas/atlas.css",
+      "destination": "scriptorium/atlas/atlas.css",
+      "sourceSha256": "6d7adfb445d41d4a3f4ce3e3004e55c558c32ceaaec19db3234257c0e9455161",
+      "finalSha256": "6d7adfb445d41d4a3f4ce3e3004e55c558c32ceaaec19db3234257c0e9455161",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/atlas/atlas.js",
+      "destination": "scriptorium/atlas/atlas.js",
+      "sourceSha256": "020c7548dbb5ca526bbc8e6885019dd5b379e73911f08447c3f7158988028fe1",
+      "finalSha256": "020c7548dbb5ca526bbc8e6885019dd5b379e73911f08447c3f7158988028fe1",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/atlas/atlas.json",
+      "destination": "scriptorium/atlas/atlas.json",
+      "sourceSha256": "62a4e4080c80c6b78326acf3e28f82da0e66dec7fbf3f4bba82b3e83d822327d",
+      "finalSha256": "62a4e4080c80c6b78326acf3e28f82da0e66dec7fbf3f4bba82b3e83d822327d",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/atlas/data.js",
+      "destination": "scriptorium/atlas/data.js",
+      "sourceSha256": "6cb3ea4ddcab6729dcd040481eb673aa8ff40820ad00e7c38b5a48d169fa2f18",
+      "finalSha256": "6cb3ea4ddcab6729dcd040481eb673aa8ff40820ad00e7c38b5a48d169fa2f18",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/atlas/fonts/LICENSE.txt",
+      "destination": "scriptorium/atlas/fonts/LICENSE.txt",
+      "sourceSha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "finalSha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/atlas/fonts/NotoSansCuneiform-Regular.ttf",
+      "destination": "scriptorium/atlas/fonts/NotoSansCuneiform-Regular.ttf",
+      "sourceSha256": "1138815fabc470753e09876c6deeb4a006219b756e6b2d9bfe0e91aa4bcc21e1",
+      "finalSha256": "1138815fabc470753e09876c6deeb4a006219b756e6b2d9bfe0e91aa4bcc21e1",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/scriptorium/atlas/index.html",
+      "destination": "scriptorium/atlas/index.html",
+      "sourceSha256": "278c1d7706863898e3307ba717ec28ee44f037dc3957ddbe87fccb2cc28c9b32",
+      "finalSha256": "b89688d6dfc00b45e38b0dab71be97bee33177b1a1d12d069bf88afed6b6d93f",
+      "unchanged": false
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/scriptorium/atlas/research-trail.html",
+      "destination": "scriptorium/atlas/research-trail.html",
+      "sourceSha256": "1ef6e02a6f65e995be46b2e5c6c1a0ee17732fb4644f933ed8fd095704637cd6",
+      "finalSha256": "c1fc7c692c97072980eba029ab00dacdd789512bcc45a8456b58282480e79a53",
+      "unchanged": false
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/data.js",
+      "destination": "scriptorium/data.js",
+      "sourceSha256": "de938ca0fe8815871c6f6b4b727b41c1fe046ec5253dbf6a3753c97c32165462",
+      "finalSha256": "de938ca0fe8815871c6f6b4b727b41c1fe046ec5253dbf6a3753c97c32165462",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/fonts/LICENSE.txt",
+      "destination": "scriptorium/fonts/LICENSE.txt",
+      "sourceSha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "finalSha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/fonts/NotoSansCoptic-Regular.ttf",
+      "destination": "scriptorium/fonts/NotoSansCoptic-Regular.ttf",
+      "sourceSha256": "9681bb92c70f4ff74a6a004a139719b6778dfabfcad17cec978a9601d9c69d29",
+      "finalSha256": "9681bb92c70f4ff74a6a004a139719b6778dfabfcad17cec978a9601d9c69d29",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/scriptorium/index.html",
+      "destination": "scriptorium/index.html",
+      "sourceSha256": "6f3018d168e8361e179f9e9b10f4d07b8df672a6fac28d04409c65611539f257",
+      "finalSha256": "baec70583338f3b1eae96d67a043188d7334618957d87cb4c6cdfc31935229d6",
+      "unchanged": false
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/lexicon/LICENSE-AND-RESEARCH.md",
+      "destination": "scriptorium/lexicon/LICENSE-AND-RESEARCH.md",
+      "sourceSha256": "9d78c226d55e0b4066f5b2e588e41288f4303e5609ed96278ba4c22231d11157",
+      "finalSha256": "9d78c226d55e0b4066f5b2e588e41288f4303e5609ed96278ba4c22231d11157",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/lexicon/collection.js",
+      "destination": "scriptorium/lexicon/collection.js",
+      "sourceSha256": "8cee60a3c0d5306e7cc8d9d00f8e358f365931bec44b141867daf89a7a1127db",
+      "finalSha256": "8cee60a3c0d5306e7cc8d9d00f8e358f365931bec44b141867daf89a7a1127db",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/lexicon/collection.json",
+      "destination": "scriptorium/lexicon/collection.json",
+      "sourceSha256": "d9d9a45bd2322c1f6739a1864e40cca5e7dc9f08aeb05cc434b7340ba7e66ce1",
+      "finalSha256": "d9d9a45bd2322c1f6739a1864e40cca5e7dc9f08aeb05cc434b7340ba7e66ce1",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-03-Library-and-Classic/scriptorium/lexicon/index.html",
+      "destination": "scriptorium/lexicon/index.html",
+      "sourceSha256": "ac57ec08978ffad1d3f66c7673370d59462fef66ed846a54ba7dc9616c4fb572",
+      "finalSha256": "21861f0e00a8dd0b21fdf58ba90a40d6d56458db8a11e56788e3d6d5da923dda",
+      "unchanged": false
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/lexicon/lexicon.css",
+      "destination": "scriptorium/lexicon/lexicon.css",
+      "sourceSha256": "357ca71bc8fa12f7cbbe31b61e3f723cd2d44b6fd24e507cfb51c6dfe3b698e1",
+      "finalSha256": "357ca71bc8fa12f7cbbe31b61e3f723cd2d44b6fd24e507cfb51c6dfe3b698e1",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/lexicon/lexicon.js",
+      "destination": "scriptorium/lexicon/lexicon.js",
+      "sourceSha256": "a1bffdc45d60a7e703748ff4b83bca0734d58485d69c66a67b002d564d3bd514",
+      "finalSha256": "e1a5907c1dcacf66d73a888ab53fcfc19716977903581489507897783bc17cb5",
+      "unchanged": false
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/lexicon/source-extract.txt",
+      "destination": "scriptorium/lexicon/source-extract.txt",
+      "sourceSha256": "b31acc130026d457292070aef80d8b27c5ddc64b897135def22acf14299211df",
+      "finalSha256": "b31acc130026d457292070aef80d8b27c5ddc64b897135def22acf14299211df",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/research-register.json",
+      "destination": "scriptorium/research-register.json",
+      "sourceSha256": "1211bd19cdc2e83ab087da9ffbfb8dd940c2d8cceaa0d4e5914ab439198bcbc3",
+      "finalSha256": "1211bd19cdc2e83ab087da9ffbfb8dd940c2d8cceaa0d4e5914ab439198bcbc3",
+      "unchanged": true
+    },
+    {
+      "source": "recovered-language-source/v013/scriptorium/style.css",
+      "destination": "scriptorium/style.css",
+      "sourceSha256": "aaa8bae150f77a4871f95bf3da8f1406422d665038286a76357e8fe4588b6884",
+      "finalSha256": "aaa8bae150f77a4871f95bf3da8f1406422d665038286a76357e8fe4588b6884",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-04-Integration/style.css",
+      "destination": "style.css",
+      "sourceSha256": "aa0ea96440a3a6a70d692fc9790266418aa99987efc0e4579fbcc2f8c713ecce",
+      "finalSha256": "aa0ea96440a3a6a70d692fc9790266418aa99987efc0e4579fbcc2f8c713ecce",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-04-Integration/wayfinder.css",
+      "destination": "wayfinder.css",
+      "sourceSha256": "b454929538ba5cbd9664cec024ed44a8b45c53b599c0cc1789a1cb1560031fb1",
+      "finalSha256": "b454929538ba5cbd9664cec024ed44a8b45c53b599c0cc1789a1cb1560031fb1",
+      "unchanged": true
+    },
+    {
+      "source": "unbound015-source/Unbound-v0.15-04-Integration/wayfinder.js",
+      "destination": "wayfinder.js",
+      "sourceSha256": "38ec0aae9844c65e88cedd613172d6796ded6d7b58a278a86865b1c6aaaceed9",
+      "finalSha256": "38ec0aae9844c65e88cedd613172d6796ded6d7b58a278a86865b1c6aaaceed9",
+      "unchanged": true
+    }
+  ],
+  "note": "HTML navigation, the dictionary practice link and site framing changed; core language data, fonts and licenses were preserved. Upload archives themselves were never edited."
+}

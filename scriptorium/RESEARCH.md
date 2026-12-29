@@ -1,0 +1,36 @@
+# The Scriptorium — research and educational design
+Prepared for Ashley May · The Unbound Library · 24 December 2026
+
+## Research scope and evidence
+The portable research-register.json is the canonical register for this room. It includes 28 unique source links, access, rights boundaries, review level, language categories and source notes. "Reviewed indexed source or project statement" means the scholarly site's page/metadata or its indexed description was inspected in this research pass, not that every endpoint, download or file was retrieved. Research leads are explicitly marked. Original source links take priority over this introduction.
+
+The main archive's existing catalogue and IDs remain unchanged. The room reuses links to established resources rather than creating duplicate main-catalogue records. Different editions, manuscript records, downloadable datasets and rights statements are intentionally separate links. The room has its own search and export, with a homepage link.
+
+## Manuscript study 001
+Cross-checks: [Coptic Scriptorium normalized record](https://data.copticscriptorium.org/texts/magicalpapyri/pcm-15-procedure-for-the-healing-of-internal-organs/norm/), [Kyprianos T419](https://www.coptic-magic.phil.uni-wuerzburg.de/index.php/text/kyp-t-419/), [Kyprianos M213](https://www.coptic-magic.phil.uni-wuerzburg.de/index.php/manuscript/kyp-m213/).
+
+- P. Berol. 11918, also Berlin P. 11918; KYP M213 (manuscript), KYP T419 (text), TM 107301. Document URN: urn:cts:copticMag:kyprianos_papyri.tm107301.pcm_I_5.
+- Parchment; dated 501–700 CE (palaeography, approximate); origin recorded as Hermopolis/El-Ashmunein, Egypt. Staatliche Museen zu Berlin. Anonymous author/copyist; unique witness.
+- Sahidic Coptic with Fayumic features. The text is a historical ritual formulary, not a modern treatment.
+- Dosoo, Korshi and Markéta Preininger, Papyri Copticae Magicae I: Formularies (Berlin/Boston: De Gruyter, 2024), no. 5, pp. 77–79. Digital edition v6.3.0, 2026-06-08, annotations Caroline T. Schroeder and Sophie-Charlotte Gissat; translation credited to Edward O. D. Love, Korshi Dosoo, Markéta Preininger.
+- The translation at T419 corroborates the general meaning: an invocation naming beings and requesting aid concerning internal organs. The source has uncertain readings. Names should not be treated as reliably translatable words.
+- The local reader preserves the passage supplied by Ashley May (formatting cleanup only) and adds limited pedagogical segmentation of the first two groups and independent summaries, not a full critical edition or the scholarly translation. The full translation is linked. Manuscript images are deliberately excluded because item-specific image rights have not been established. Coptic Scriptorium document data is marked CC BY 4.0; do not extend that automatically to modern print edition or photos.
+- Cite with the full URN, contributors, date and version; links resolving the URN can change to later releases. Record version before downloading. See the project's [citation guidance](https://copticscriptorium.org/citation-guidelines).
+
+## Data and permissions
+- [Coptic Dictionary Online](https://coptic-dictionary.org/about): KELLIA, Egyptian lexicon and Greek loanword lexicon; TEI dataset DOI [10.17169/refubium-27566](https://doi.org/10.17169/refubium-27566), CC BY-SA 4.0. Its interface code Apache 2.0. The small local glossary is an original teaching aid, not a bulk CDO import; verify its brief glosses in CDO. If adapting their dataset in future, attribute and keep the adaptation share-alike.
+- [Coptic Scriptorium data](https://data.copticscriptorium.org/): TEI, PAULA and ANNIS formats, per-document license. Download official TEI and use the local import tool; full dataset was not fetched. NLP is automatic and may err; respect distinctions between checked segmentation, annotation and automatic parsing.
+- [Digital Syriac Corpus](https://syriaccorpus.org/): TEI CC BY 4.0, base texts public domain according to project statement. [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb/blob/master/LICENSE.md): CC BY 4.0 morphology, source base public domain; use required project attribution.
+- [Oracc](https://oracc.museum.upenn.edu/doc/about/aboutoracc/): default CC BY-SA 3.0; check each project and image; some republications are exceptions. [Reuse guidance](https://oracc.museum.upenn.edu/doc/help/visitingoracc/reusingoracc/index.html).
+- CAL, TLA, DCS, Perseus, Logeion, OpenLearn and free primer links: link only; no general redistribution assumptions. Free access and open licensing are separate.
+- Fonts: bundled Noto Sans Coptic original unmodified binary from the system font package, OFL 1.1; copyright and full license in fonts/LICENSE.txt. Other writing systems rely on device fonts; no glyph corpus included.
+- Original room code and lesson text created for Ashley May; third-party rights retained. No new project-wide open-source license imposed without Ashley's choice.
+
+## Curriculum and roadmap
+Working: eight original beginner Coptic sessions on letters, segmentation, articles, possession, subjects, prepositions, dialect and citation. Each includes a short practice task and self-check. The alphabet includes 30 Sahidic letters with uppercase, lower case and approximate transliteration. No sound reconstruction; use reviewed human recordings once appropriate dialect and permission are confirmed. Drawing practice is not authoritative stroke order. Printable reference tracing rows and keyboard offer alternatives to drawing.
+Working: 26 glossary entries, vocabulary flashcards, local manuscript passage/notes, official edition links, citation copy, browsable language pathways, local notes and export, TEI preview and annotation JSON export.
+Guided research: 17 language/script pathways in total, including Bohairic, hieroglyphic Middle Egyptian, Hieratic, Demotic, Hebrew, Aramaic, Syriac, Greek, Geʽez, Sumerian, Akkadian, Sanskrit, Latin, Phoenician, Ugaritic, Old Norse. Hieratic and Demotic are writing systems rather than separate standalone languages; no claim to teach full language curricula yet.
+Next: verify individual Geʽez and Ugaritic lessons and image rights; source human pronunciation where appropriate, expand vetted morphology and lexical datasets; add dialect-specific lessons; review pedagogical content with philologists; extend Unicode input and right-to-left layout for Hebrew/Syriac/Aramaic; create structured sign dictionary for cuneiform and Egyptian; add IIIF viewer only for licensed images; schema-aware TEI/ANNIS conversion and aligned translation layers. Preserve original XML and source versions; do not pretend a simplified preview reconstructs damage or validates TEI.
+
+## Import security and privacy
+The tool runs locally in the browser and rejects DTD/entity declarations and files above 2 MiB. It uses textContent, not executing markup, no remote requests; only TEI body text, title, license and word attributes are extracted. For choice elements the preview prefers original/sic/abbreviation; it is deliberately lossy. No authentication, server storage, or AI translation. Only notes and completion IDs are persisted under new key unbound-scriptorium-v1. Import preview is temporary. Export notes and progress independently of existing Unbound notes.

@@ -1,1 +1,25 @@
-{"id":"./","name":"Unbound Language Studio","short_name":"Unbound Languages","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f5f2e9","theme_color":"#184d43","lang":"en","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "id": "./",
+  "name": "The Scriptorium & Language Studio",
+  "short_name": "Scriptorium",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17241f",
+  "theme_color": "#17241f",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

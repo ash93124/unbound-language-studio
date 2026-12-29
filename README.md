@@ -1,86 +1,88 @@
-# Unbound Language Studio v0.2
+# The Scriptorium & Language Studio — v0.3
 
-Prepared for Ashley May · 29 December 2026
+Prepared for Ashley May. A separate GitHub-ready language site, using the original Scriptorium design as its main entrance. This package was assembled locally; no repository, Cloudflare project, live Unbound website or original saved archive was modified.
 
-A no-build static learning starter for World Languages & Scriptorium. This is a separate preview package, not an update applied to the live Unbound Library. No deployment, publishing, original saved-file replacement or repository changes were performed.
+## Start here
 
-## Start locally
+Extract **both batches into the same folder**. The folder containing `index.html` is the website root. Read `UPLOAD-GUIDE.md` before uploading. There is no build step, paid API, application account or package install required to use the site.
 
-Extract the ZIP into a new folder. Open `index.html` for local-file practice. All application CSS, JavaScript, sample lessons and resource records are embedded in that file. PWA installation and service-worker caching do not work from a `file:` URL.
+Opening `index.html` directly supports most bundled learning tools. For the PWA, fonts and offline lifecycle, use a local server for desktop review, then an HTTPS preview for phone installation. External maps, source websites and browser speech services are separate online resources.
 
-For a local desktop preview, run this inside the extracted folder:
+## Your preferred design
 
-```sh
-python -m http.server 8000
-```
+The homepage is the actual restored Scriptorium: the dark forest background, gold serif headings and parchment manuscript specimen are retained. Its eight Coptic lessons, 30-letter keyboard, manuscript reading table, glossary, vocabulary practice, TEI XML preview and notebook remain in place. A new room directory connects modern practice, the Atlas, Nile and Northern collections.
 
-Open http://localhost:8000/ . On a phone, `localhost` means the phone itself, not your computer; a normal computer LAN HTTP address is not equivalent to HTTPS for PWA features. Use an HTTPS preview host for phone installation testing.
+The other language rooms use a shared Scriptorium-themed frame, navigation and breadcrumbs. The modern practice page is restyled to match rather than replacing the Scriptorium with the earlier plain starter layout.
 
-The runtime files are `index.html`, `manifest.json`, `sw.js` and the two PNG icons in `icons/`. Keep the directory structure. The JSON and CSV resource tables are editable/exportable source copies; the app uses its embedded copy and has a JSON export button. Updating the standalone JSON alone will not update the embedded app database.
+## Included material
 
-## Included
+| Area | Included |
+| --- | --- |
+| Coptic Scriptorium | Eight starter lessons, 30 letters, 26 glossary words, P. Berol. 11918 study reader, keyboard, freehand pad, TEI preview and notes |
+| Coptic Word Collection | All 212 inherited entry groups with senses, spellings, source status, lexical IDs and reading caveats |
+| Ancient Language Atlas | All 121 inherited language/script pathways, eight Sumerian study signs, six starter lessons, source directory and aligned-text laboratory |
+| Nile Archive | All 18 classroom pages; eleven vocabulary tracks and seven community/regional orientations, plus the supplied comparison, manuscript and context pages |
+| Northern Archives | Nine twelve-word vocabulary tracks, four rune keyboards, language history, normalized parallel reader, student notebook and the supplied context rooms |
+| Shared directory | 155 study entries across collections; these are not 155 unique languages or complete courses |
+| Practice studio | Seven original sample decks plus 28 inherited writing/vocabulary packs: 35 decks and 568 cards total before personal custom cards |
+| Research discovery | 731 search records and a combined directory of 159 distinct source URLs, retaining inherited source notes |
+| Study Desk | New research notebook, progress summaries across rooms, whole-site backup export and validated room-by-room restore |
 
-- Eight stations: writing, flashcards, sentence builder, exit ticket, conversation, resources, custom cards, Save Bank.
-- Seven separate starter language decks: Spanish, French, Japanese, Mandarin Chinese, Korean, Arabic and Hebrew; plus personal custom cards.
-- Writing with pen pressure where supported, finger/mouse input, a pen-only filter, active-pointer ownership, dot strokes, undo, optional guide, normalized draft storage and resize redraw.
-- Guide-overlap feedback and a simple 1–60 day writing review schedule. Attempts below 75% overlap get a one-day interval; higher-overlap attempts increase the interval. This is a practice heuristic, not validated SRS, stroke-order grading, handwriting recognition or a proficiency assessment.
-- Flashcard progress, sentence completion and best quiz scores. XP is derived from unique learned cards, completed builders, best quiz scores and unique writing items with at least 60% best guide overlap. Repeat checks or repeated backup imports do not add duplicate XP.
-- Spanish/French/Japanese example sentence builders, two-question quizzes and three short scripted roleplays each. Other languages explicitly show that these stations have no sample activity yet.
-- Optional browser speech output and opt-in dictation. A transcript is never labelled a pronunciation score. No microphone recording is stored by this app.
-- A custom Unicode card form with direction, language tag, reading hint and voice locale. Exact script coverage depends on installed fonts; this package does not bundle world-script fonts.
-- 36 resource records with language and coverage filters, original descriptions, free-access boundaries, review dates and follow-up status. Thirty appear by default with All languages selected; six leads are hidden until the learner includes resources requiring follow-up. Some providers have more than one record for distinct tracks.
-- Local progress and custom cards, current writing drafts and latest scenario transcripts; JSON backup export; validated, non-destructive merge import; print styles; standalone PWA manifest and scoped caching.
+The original modern directory of 36 records remains inside Practice, with its coverage labels and free-access follow-up filter. Six uncertain free-access leads remain hidden by default. The combined scholarly directory deduplicates by URL, retaining the first source record; the complete original source datasets remain in their rooms.
 
-## Resource classification
+An orientation, dictionary reference, script index or undeciphered script is not presented as a complete teaching course. Inherited scholarly review dates and access caveats have not been replaced with claims of fresh verification. No new external course content was downloaded or copied in this integration.
 
-“Structured course” describes an organized course or a course archive; it is not a promise of fluency, completeness, certification or a particular CEFR level. “Partial / intro / practice” covers short courses or skill practice. “Reference / script / catalogue” covers lookup and discovery resources.
+## Writing connections
 
-Mixed paid/free providers are described as such. Talk To Me In Korean's main curriculum is not treated as a free course. SpanishDictionary's full free-access boundary is marked for follow-up. TV5MONDE is classified as practice rather than a guaranteed complete A1–B2 curriculum. Course counts from pasted descriptions are not treated as permanently reliable facts. Language Transfer's introductions and longer courses are distinguished; its Japanese and BSL work is not represented as completed courses.
+- A Coptic dictionary entry can open its exact headword in the pressure-sensitive writing studio.
+- Selecting a Coptic alphabet letter updates a link to trace that letter.
+- A Nile classroom’s selected vocabulary word can open its matching practice card.
+- Northern language and rune selectors link to their corresponding writing decks.
+- All original room tools remain available; their separate progress records are not silently merged or reset.
 
-Resource links open externally. No external lessons, audio, dictionary content, charts or third-party character datasets are redistributed. “Free to access” does not grant a blanket reuse license. Rights have not been audited item by item. FirstVoices materials remain subject to community-controlled access. Details are in `resources.json` and `resources.csv`.
+Coptic, cuneiform and runic fonts and their original license files are bundled. Unicode glyphs are modern font renderings, not manuscript facsimiles. Historical-language practice packs have no synthesized historical audio. Reading cues and guide-overlap scores are not claims of recovered pronunciation or correct stroke order.
 
-## Backups and privacy
+## Progress and backups
 
-There is no cloud account, telemetry, paid service or AI connection. The app makes no external course requests automatically. Opening a resource contacts that external website. Dictation, if supported and explicitly started, may send audio to the browser vendor's speech provider; read your browser's terms. Speech output uses available device voices, which may depend on network access.
+The existing module keys are preserved:
 
-The storage key is `unbound_language_studio_v2`. Earlier pasted starter keys are untouched. There is no automatic migration from those older formats; unsupported import versions are rejected rather than guessed. Export older apps' data before moving or integrating them. This package has not inspected or migrated production Unbound progress.
+- `unbound-scriptorium-v1`
+- `unbound-atlas-v1`
+- `unbound-coptic-collection-v1`
+- `unbound-nile-archive-v01`
+- `unbound-northern-v015`
+- `unbound_language_studio_v2`
 
-Imports merge cards and completion sets, retain the best quiz/overlap results, and keep existing writing drafts and conversations on conflicts. Import is not a whole-device synchronization service. A conflicting custom-card ID with different content is rejected. Imported XP values are not trusted; XP is recalculated. Files over 8 MB are rejected. Keep backups private if they contain personal conversation or custom-card content.
+The new research notebook uses `unbound-language-desk-v1`. The Study Desk reads these records for summaries. Whole-site export includes the saved raw records for these seven rooms, including the practice app’s custom cards, writing drafts and latest conversations.
 
-Storage failures show a warning while the session remains usable. Unreadable saved data is left untouched and automatic writes are blocked until reset; export the current session before recovery. Reset asks for confirmation and erases only this app's current data, not other applications or earlier starter keys.
+Whole-site import validates the backup, lists the rooms it would replace and requires an explicit Restore action and confirmation. It snapshots the current data under `unbound-language-restore-rollback-v1` before writing. Export that rollback snapshot from the same screen if needed. Rooms absent from an import are kept. This is a **replace-by-listed-room** operation; it is not the practice app’s merge importer. The practice Save Bank retains its own validated version-2 merge import.
 
-## Preview upload and mobile installation
+The whole-site importer accepts whole-site backups from this edition. Existing individual room exports can still be retained as recovery files, but are not guessed into a new room format. Shared-backup size limit: 12 MB; practice-backup limit: 8 MB. Corrupt room data can be exported for manual recovery but is rejected by restore validation.
 
-1. Use a new repository or preview branch. Keep the current Unbound site and repository unchanged.
-2. Upload the extracted files and `icons/` directory, retaining paths. Do not upload the ZIP as the website. No package install or build command is required; a static host should serve this folder directly.
-3. For an existing Cloudflare Workers project, retain its configuration until the actual project is inspected; its assets directory must point to the extracted static site folder. Do not replace production configuration with guessed settings. For Pages, choose the folder containing `index.html` as the static output.
-4. Visit the HTTPS preview on the phone. Wait for “Core practice ready offline.” Close and reopen once, then test in airplane mode. External resources and some voices will still need internet.
-5. Use the browser's install/add-to-home-screen option if available. On Safari this is generally under Share; Android browser menu wording varies. The Install app button appears only when the browser offers an install prompt. `standalone` requests an app window; it is not guaranteed immersive fullscreen and does not remove all operating-system UI.
-6. Verify your device's fonts, pen identification, RTL appearance, voice availability, backups and offline reopen before deploying to a production path.
+Browser storage belongs to the origin. A new domain, GitHub Pages site, Cloudflare preview or different device will not automatically see the old Unbound site’s notes. Existing same-origin data remains under its original keys. Export on the original site before changing domains; there is no cross-origin scraping, account sync or automatic migration from an unavailable browser.
 
-The service worker caches only its shell allowlist, never the full external learning sites. Its cache namespace includes the app path and its cleanup removes only that namespace. It does not call `skipWaiting`, so an update can wait until older controlled windows are closed. Increment the cache version and ship the HTML and worker together for updates.
+## PWA and offline use
 
-## Test status
+The root manifest starts at the Scriptorium homepage. The service worker prepares the bundled rooms, datasets, fonts and practice tools for offline use. Directory navigation and practice links with query strings are mapped to their cached pages. Cache cleanup is limited to this app’s own path namespace, preserving caches from other Unbound applications.
 
-See `TEST-REPORT.md`. Twenty app-logic/cache checks and structural/syntax checks passed. The browser test suite is included but did not run because this environment lacks a working Chromium binary. Physical phone installation, real microphone and stylus behavior, visual layout and real browser offline reopens are unverified. Do not interpret the passing unit checks as browser certification.
+The static cache includes all runtime content, so it needs both upload batches. If any required file is missing, offline preparation can fail. Install/update readiness must still be checked in a real browser. Existing open v0.2 windows can keep the old worker active: close all Language Studio tabs/windows, then reopen while online. Do not clear browser storage as an update step.
 
-## Deferred extensions
+External sources, live maps, map tiles, remote speech recognition and future AI services are not made offline by this package. PWA `standalone` display is not a guarantee that operating-system UI disappears. Dictation is optional and may contact the browser’s speech provider; text entry always remains available. There is no connected AI tutor or cloud service.
 
-Hanzi Writer / KanjiVG stroke-order integration is not included. Those require script-appropriate datasets, licensing/attribution review and offline packaging; Hanzi data must not be assumed to teach Japanese variants or Hangul. The plain canvas does not validate stroke direction. A real AI tutor also needs a backend; `generateAssistantReply` is the adapter seam, with no API keys or unconfigured fetch endpoint. Learner profiles and cloud sync are not included.
+## Source restoration
 
-A worldwide language catalogue, full lessons for every language, source-by-source license auditing and migration into existing Unbound navigation/search remain larger follow-on work.
+The supplied Unbound v0.15 bundle contained the Scriptorium HTML but omitted its application scripts, dictionary/atlas datasets and styles. The complete v0.14 batches restore those dependencies. Their Coptic and Atlas data match the full v0.13 archive byte for byte; the newly supplied v0.11, v0.12 and v0.13 archives were compared as well. Newer v0.15 page/navigation additions and Nile search anchors were retained. The separate Nile v0.2 upload was compared; v0.15 differs mainly by integration links and stable anchors.
 
-## Source notes
+The Arcana-specific uploads were inspected only for context relevant to language navigation. Tarot content was not imported into the language site. Sacred-text study remains linked through Unbound rather than duplicating the whole religious library.
 
-Provider URLs and per-record verification notes are in the resource exports. Main implementation references checked on 29 December 2026:
+`SOURCE-PRESERVATION.json` lists selected source files, their original hashes and the final hashes. Core language datasets and font/license files remain intact. `LINK-MIGRATION.json` lists inherited links changed to local language destinations or back to the main Unbound website. Outbound links have not been proven live by this package.
 
-- https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
-- https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
-- https://hanziwriter.org/docs.html — reviewed for future integration, not bundled
-- https://firstvoices.atlassian.net/wiki/spaces/FIR1/pages/1705033/FirstVoices+Fact+Sheet — community access documentation
-- https://www.languagetransfer.org/courses
-- https://www.howtostudykorean.com/ and its store pages — free lessons versus paid supplements
-- https://madinaharabic.com/free-content and its grammar page
-- https://www.pealim.com/
+Dictionary data keeps its existing CC BY-SA attribution and caveats. Manuscript data keeps the supplied attribution and edition-specific notes. The adapted practice collection points back to those sources; no blanket public-domain license is asserted. Full original licensing and research files remain alongside the data.
 
-The implementation combines the user's supplied activity content with a new app structure, validation and cache handling. Icons are original geometric book symbols. No claim of a blanket license over linked third-party content is made.
+## Validation and limits
+
+See `TEST-REPORT.md`. Thirty-six logic/integration/cache checks passed, plus structural checks on 61 HTML pages and 1,409 local link/asset references. No missing local targets or duplicate HTML IDs were found. Syntax and JSON checks passed.
+
+These are Node fixtures/native-canvas and static checks, not real browser rendering. Actual phone installation, visual layout, assistive technology, hardware stylus pressure, speech, printing and browser offline reopens remain unverified. The workspace’s Chromium launcher was previously missing its executable, and this environment has no verified browser test result. The original successful-XML/TEI rendering paths are preserved but not newly validated against a real browser DOMParser.
+
+Stroke-order animation, an AI grammar tutor, cloud sync and complete curricula for every language are not included. The website is ready for a review upload to the new language repository; review before publishing.
