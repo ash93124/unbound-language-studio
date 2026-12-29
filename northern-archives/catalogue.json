@@ -1,0 +1,1844 @@
+{
+  "languages": [
+    {
+      "id": "proto-norse-c-150700",
+      "title": "Proto-Norse · c. 150–700",
+      "text": "Short Elder Futhark inscriptions preserve endings later lost. Compare the Gallehus horn reading Hlewagastiz with gestr, the Old Norse word for guest. The name contains an earlier form of the same stem.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "old-norse-c-7001100",
+      "title": "Old Norse · c. 700–1100",
+      "text": "Unstressed syllables weakened and vowels changed under the influence of nearby sounds. In the Viking Age a smaller rune inventory carried more sound values. Norse spread to the British Isles, Iceland, Greenland and the Faroes.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "east-and-west-c-10001500",
+      "title": "East and West · c. 1000–1500",
+      "text": "Old West Norse covers Iceland, Norway and the Faroes. East Norse groups early Danish and Swedish. Regional speech crossed those lines. Old Gutnish on Gotland complicates a two-way split.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "trade-c-12501500",
+      "title": "Trade · c. 1250–1500",
+      "text": "Hanseatic connections carried Middle Low German words into mainland towns. Compare Swedish fönster with German Fenster and Icelandic gluggi. Similar meaning alone cannot establish borrowing.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.britannica.com/topic/Old-Scandinavian-language",
+      "label": "Britannica · Old Scandinavian",
+      "related": ""
+    },
+    {
+      "id": "print-sixteenth-century",
+      "title": "Print · sixteenth century",
+      "text": "Bible translations circulated Danish and Swedish spellings well beyond local speech communities. Danish became a major written language in Norway. Compare the dated editions in Religious Texts.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.britannica.com/topic/Old-Scandinavian-language",
+      "label": "Britannica · Old Scandinavian",
+      "related": ""
+    },
+    {
+      "id": "norway-nineteenth-century-onward",
+      "title": "Norway · nineteenth century onward",
+      "text": "Ivar Aasen drew on rural varieties for Landsmål, later Nynorsk. The Danish-influenced written tradition developed into Bokmål. Compare eg and jeg for “I”. Both standards coexist with spoken dialects.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.britannica.com/topic/Old-Scandinavian-language",
+      "label": "Britannica · Old Scandinavian",
+      "related": ""
+    },
+    {
+      "id": "nordic-languages-today",
+      "title": "Nordic languages today",
+      "text": "Danish, Swedish and Norwegian cluster on the mainland. Faroese and Icelandic retain extensive case systems. Finnish and the Sámi languages belong to separate branches of Uralic. Greenlandic belongs to Inuit.",
+      "evidence": "Academic interpretation",
+      "source": "https://giellatekno.uit.no/dicts/index.eng.html",
+      "label": "UiT · Giellatekno",
+      "related": ""
+    }
+  ],
+  "academy": [
+    {
+      "id": "old-norse-case-endings",
+      "title": "Old Norse · case endings",
+      "text": "Compare hestr “horse” as subject, hest as direct object, hesti in the dative and hests in the genitive. Identify the stem before looking up an inflected word. In normalized spelling þ resembles th in thin and ð resembles th in this.",
+      "evidence": "Academic interpretation",
+      "source": "https://onp.ku.dk/",
+      "label": "Dictionary of Old Norse Prose",
+      "related": ""
+    },
+    {
+      "id": "sound-and-spelling",
+      "title": "Sound and spelling",
+      "text": "Say Icelandic þak with an initial voiceless th. Compare Danish tak, Swedish tack and Norwegian takk for thanks. Listen for the vowel and final consonant separately. Modern voices cannot reconstruct Viking Age speech.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "length-in-finnish",
+      "title": "Length in Finnish",
+      "text": "Compare tuli “fire”, tuuli “wind” and tulli “customs”. Hold a doubled sound longer. Repeat kiitos with a long first vowel and stress the first syllable.",
+      "evidence": "Academic interpretation",
+      "source": "https://giellatekno.uit.no/dicts/index.eng.html",
+      "label": "UiT · Giellatekno",
+      "related": ""
+    },
+    {
+      "id": "danish",
+      "title": "Danish",
+      "text": "hello — Hej · thank you — Tak · water — vand · house — hus · sun — sol · moon — måne · book — bog · stone — sten · day — dag · night — nat · sea — hav · fire — ild",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "swedish",
+      "title": "Swedish",
+      "text": "hello — Hej · thank you — Tack · water — vatten · house — hus · sun — sol · moon — måne · book — bok · stone — sten · day — dag · night — natt · sea — hav · fire — eld",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "norwegian-bokmal",
+      "title": "Norwegian Bokmål",
+      "text": "hello — Hei · thank you — Takk · water — vann · house — hus · sun — sol · moon — måne · book — bok · stone — stein · day — dag · night — natt · sea — hav · fire — ild",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "norwegian-nynorsk",
+      "title": "Norwegian Nynorsk",
+      "text": "hello — Hei · thank you — Takk · water — vatn · house — hus · sun — sol · moon — måne · book — bok · stone — stein · day — dag · night — natt · sea — hav · fire — eld",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "icelandic",
+      "title": "Icelandic",
+      "text": "hello — Halló · thank you — Takk · water — vatn · house — hús · sun — sól · moon — tungl · book — bók · stone — steinn · day — dagur · night — nótt · sea — haf · fire — eldur",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "faroese",
+      "title": "Faroese",
+      "text": "hello — Hey · thank you — Takk · water — vatn · house — hús · sun — sól · moon — máni · book — bók · stone — steinur · day — dagur · night — nátt · sea — hav · fire — eldur",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "finnish",
+      "title": "Finnish",
+      "text": "hello — Hei · thank you — Kiitos · water — vesi · house — talo · sun — aurinko · moon — kuu · book — kirja · stone — kivi · day — päivä · night — yö · sea — meri · fire — tuli",
+      "evidence": "Academic interpretation",
+      "source": "https://giellatekno.uit.no/dicts/index.eng.html",
+      "label": "UiT · Giellatekno",
+      "related": ""
+    },
+    {
+      "id": "northern-sami",
+      "title": "Northern Sámi",
+      "text": "hello — Bures · thank you — Giitu · water — čáhci · house — dállu · sun — beaivi · moon — mánnu · book — girji · stone — geađgi · day — beaivi · night — idja · sea — mearra · fire — dolla",
+      "evidence": "Academic interpretation",
+      "source": "https://giellatekno.uit.no/dicts/index.eng.html",
+      "label": "UiT · Giellatekno",
+      "related": ""
+    },
+    {
+      "id": "old-norse",
+      "title": "Old Norse",
+      "text": "hello — Heill · thank you — Þǫkk · water — vatn · house — hús · sun — sól · moon — máni · book — bók · stone — steinn · day — dagr · night — nótt · sea — haf · fire — eldr",
+      "evidence": "Academic interpretation",
+      "source": "https://onp.ku.dk/",
+      "label": "Dictionary of Old Norse Prose",
+      "related": ""
+    }
+  ],
+  "runes": [
+    {
+      "id": "gallehus-dr-12",
+      "title": "Gallehus · DR 12",
+      "text": "A lost gold horn from Denmark, c. 400 CE, survives through copies of its inscription. The opening ek hlewagastiz identifies a speaker. Try ᛖᚲ for ek and distinguish a modern Unicode rendering from the copied marks.",
+      "evidence": "Archaeological discovery",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "jelling-dr-42",
+      "title": "Jelling · DR 42",
+      "text": "Harald’s large stone names his parents and claims the Christianization of the Danes. Compare the transliteration haraltr with normalized Haraldr. One rune can stand for more than one consonant.",
+      "evidence": "Archaeological discovery",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "rok-og-136",
+      "title": "Rök · Ög 136",
+      "text": "A memorial for Vémóðr uses several writing systems and cryptic passages. Record a proposed reading and its editor before interpreting allusions. Competing interpretations survive.",
+      "evidence": "Archaeological discovery",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "reading-damaged-signs",
+      "title": "Reading damaged signs",
+      "text": "Here ? marks an uncertain preceding sign, – one unreadable position and brackets supplied text. Editorial conventions vary. Keep a drawing beside the transliteration and record the convention used.",
+      "evidence": "Modern reconstruction",
+      "source": "https://www.unicode.org/charts/PDF/U16A0.pdf",
+      "label": "Unicode · Runic",
+      "related": ""
+    }
+  ],
+  "mythology": [
+    {
+      "id": "odinn-odin",
+      "title": "Óðinn (Odin)",
+      "text": "Seeks knowledge from a seer in Völuspá and sacrifices himself in Hávamál.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "thorr-thor",
+      "title": "Þórr (Thor)",
+      "text": "Travels with a hammer and encounters giants. In Þrymskviða he must recover the stolen weapon.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "tyr",
+      "title": "Týr",
+      "text": "Loses a hand as surety when the gods bind Fenrir. Compare Hymiskviða’s account of his father with Snorri’s.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "heimdallr",
+      "title": "Heimdallr",
+      "text": "Guards the bridge and sounds Gjallarhorn. Rígsþula’s prose introduction associates him with Rígr.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "baldr",
+      "title": "Baldr",
+      "text": "His dreams precede his death. The poems and Saxo distribute agency differently.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "hodr",
+      "title": "Höðr",
+      "text": "Blind in Snorri’s narrative. Saxo’s Høtherus is a warrior.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "bragi",
+      "title": "Bragi",
+      "text": "Speaks about poetry in Skáldskaparmál and exchanges insults with Loki.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "hnir",
+      "title": "Hœnir",
+      "text": "Takes part in human creation in Völuspá and a hostage exchange in Ynglinga saga.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "ullr",
+      "title": "Ullr",
+      "text": "Snorri emphasizes skill with skis and bow. Grímnismál names his home Ýdalir.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "vidarr",
+      "title": "Víðarr",
+      "text": "Avenges Óðinn against the wolf. Compare the shoe in Snorri with the weapon in Völuspá.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "vali",
+      "title": "Váli",
+      "text": "Óðinn’s son grows quickly to avenge Baldr. Distinguish another Váli in accounts of Loki’s punishment.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "forseti",
+      "title": "Forseti",
+      "text": "Associated with reconciliation in the hall Glitnir.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "hermodr",
+      "title": "Hermóðr",
+      "text": "Rides to Hel to seek Baldr’s release in Gylfaginning.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "loki",
+      "title": "Loki",
+      "text": "Crosses social and bodily boundaries. His role ranges from ingenious helper to instigator of disaster.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "frigg",
+      "title": "Frigg",
+      "text": "Seeks pledges to protect Baldr. Her knowledge of fate does not prevent loss.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "freyja",
+      "title": "Freyja",
+      "text": "Receives a share of the slain in Fólkvangr. Ynglinga saga connects her with seiðr.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "sif",
+      "title": "Sif",
+      "text": "Loki cuts her hair, setting in motion a contest of craftsmanship.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "idunn",
+      "title": "Iðunn",
+      "text": "Keeps rejuvenating apples. Her absence makes the gods age.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "skadi",
+      "title": "Skaði",
+      "text": "Comes armed to seek compensation for Þjazi. Her mountain home contrasts with Njörðr’s sea.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "nanna",
+      "title": "Nanna",
+      "text": "Snorri describes her death at Baldr’s funeral. Saxo gives her a role in a rivalry.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "saga",
+      "title": "Sága",
+      "text": "Drinks with Óðinn at Sökkvabekkr. Assigning her a fixed office over storytelling is speculative.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "eir",
+      "title": "Eir",
+      "text": "Named for medical skill in Gylfaginning. Other lists complicate her classification.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "gefjon",
+      "title": "Gefjon",
+      "text": "Ploughs land out of Sweden in a narrative explaining Zealand.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "fulla",
+      "title": "Fulla",
+      "text": "Guards Frigg’s possessions and shares her counsel.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "sjofn",
+      "title": "Sjöfn",
+      "text": "Snorri associates her with turning minds toward love.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "lofn",
+      "title": "Lofn",
+      "text": "Obtains permission for otherwise forbidden unions in Snorri’s list.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "var",
+      "title": "Vár",
+      "text": "Hears vows and agreements. Her name appears during the wedding in Þrymskviða.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "vor",
+      "title": "Vör",
+      "text": "Described as perceptive and inquisitive in Gylfaginning.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "syn",
+      "title": "Syn",
+      "text": "Guards access and is associated with denial in legal disputes.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "hlin",
+      "title": "Hlín",
+      "text": "Connected with protection by Frigg. Interpreters debate her identity in Völuspá.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "snotra",
+      "title": "Snotra",
+      "text": "Associated with prudent conduct in a brief catalogue.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "gna",
+      "title": "Gná",
+      "text": "Travels on Frigg’s errands on a horse that crosses air and water.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "sol",
+      "title": "Sól",
+      "text": "Personifies the sun and drives its chariot in Snorri.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "bil",
+      "title": "Bil",
+      "text": "A child taken by the moon alongside Hjúki and also named among female figures.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "njordr",
+      "title": "Njörðr",
+      "text": "Vanir figure associated with ships, wind and wealth. Lives at Nóatún.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "freyr",
+      "title": "Freyr",
+      "text": "Sends Skírnir to woo Gerðr. Read her refusal alongside the threats that follow.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "kvasir",
+      "title": "Kvasir",
+      "text": "His blood becomes the mead of poetry in one account. Compare the hostage tradition.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "hel",
+      "title": "Hel",
+      "text": "Loki’s daughter presides over a realm that bears her name.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "ymir",
+      "title": "Ymir",
+      "text": "Primordial being whose body supplies the material of the cosmos.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "buri",
+      "title": "Búri",
+      "text": "Emerges from salty ice licked by the cow Auðhumla.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "borr",
+      "title": "Borr",
+      "text": "Father of Óðinn, Vili and Vé in Snorri’s creation account.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "norns-urdr-verdandi-and-skuld",
+      "title": "Norns · Urðr, Verðandi and Skuld",
+      "text": "Shape lives near the tree. Other texts imagine more than three norns.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "valkyries",
+      "title": "Valkyries",
+      "text": "Choose the slain and appear as named speakers in heroic poems.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "aegir-and-ran",
+      "title": "Ægir and Rán",
+      "text": "Sea figures connected to feasting and a net that takes the drowned.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "jord",
+      "title": "Jörð",
+      "text": "Personified earth and mother of Þórr in Snorri.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "nerthus",
+      "title": "Nerthus",
+      "text": "Tacitus, Germania 40, describes a procession in a much earlier setting. Identification with later figures remains uncertain.",
+      "evidence": "Historical testimony",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "genealogy"
+    },
+    {
+      "id": "fenrir",
+      "title": "Fenrir",
+      "text": "Bound with Gleipnir, the wolf breaks free at Ragnarök.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "jormungandr",
+      "title": "Jörmungandr",
+      "text": "The encircling serpent meets Þórr on a fishing trip and in the final battle.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "sleipnir",
+      "title": "Sleipnir",
+      "text": "Óðinn’s eight-legged horse. Compare the builder tale with the Tjängvide stone.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "disir",
+      "title": "Dísir",
+      "text": "Female powers linked to families, fate and cult. Individual passages differ about ancestry.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "alfar",
+      "title": "Álfar",
+      "text": "Often paired with the gods in poetry. Later categories of elves vary considerably.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "jotnar",
+      "title": "Jötnar",
+      "text": "Rivals, spouses and sources of knowledge. Translating the term as giants can obscure kinship.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "dwarfs",
+      "title": "Dwarfs",
+      "text": "Craft treasures and appear in catalogues of names. Alvíss is tested on the vocabulary of many worlds.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    },
+    {
+      "id": "landvaettir",
+      "title": "Landvættir",
+      "text": "Protective beings associated with places in Icelandic settlement literature.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": "genealogy"
+    }
+  ],
+  "genealogy": [
+    {
+      "id": "baldr-and-hodr",
+      "title": "Baldr and Höðr",
+      "text": "In Gylfaginning Loki directs blind Höðr’s throw. In Saxo’s Gesta Danorum, Book III, Høtherus and Balderus are rivals for Nanna. Saxo gives the killer independent motives.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "two-origins-for-kvasir",
+      "title": "Two origins for Kvasir",
+      "text": "In Skáldskaparmál the peace between two divine groups produces a wise being from mingled spittle. Ynglinga saga presents Kvasir as a wise Vanir hostage. Keep both accounts attached to their texts.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "odinn-and-loki",
+      "title": "Óðinn and Loki",
+      "text": "Lokasenna 9 invokes mingled blood and a drinking pledge. This gives a different kind of relationship from descent. Gylfaginning names Fárbauti and Laufey as Loki’s parents.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    }
+  ],
+  "cosmology": [
+    {
+      "id": "yggdrasill",
+      "title": "Yggdrasill",
+      "text": "Grímnismál 31 places Hel, frost giants and humans beneath three roots. In Gylfaginning the roots reach different groups and wells. Draw each passage separately before connecting them.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "ragnarok",
+      "title": "Ragnarök",
+      "text": "Völuspá places social collapse alongside the breaking of bonds, destruction by fire and a green earth rising again. Compare the return of Baldr with the survivors named in Vafþrúðnismál.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "nine-worlds",
+      "title": "Nine Worlds",
+      "text": "Völuspá 2 recalls nine worlds without listing their names. The following nine labels are a study exercise. Their boundaries, especially Hel and Niflheimr, overlap across texts.",
+      "evidence": "Unverified or disputed claim",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "asgardr",
+      "title": "Ásgarðr",
+      "text": "Stronghold of the Æsir. Look for references to individual halls.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "midgardr",
+      "title": "Miðgarðr",
+      "text": "Enclosure made for humans from Ymir’s brows in Grímnismál.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "jotunheimr",
+      "title": "Jötunheimr",
+      "text": "Territory of the jötnar. Journeys there can lead to marriages as well as battles.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "vanaheimr",
+      "title": "Vanaheimr",
+      "text": "Vafþrúðnismál places Njörðr among the Vanir here.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "alfheimr",
+      "title": "Álfheimr",
+      "text": "Grímnismál names this as Freyr’s tooth gift.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "svartalfaheimr",
+      "title": "Svartálfaheimr",
+      "text": "Snorri connects this place with makers of precious objects. Its relationship to Niðavellir is uncertain.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "niflheimr",
+      "title": "Niflheimr",
+      "text": "A cold region in Snorri’s creation story, associated with the spring Hvergelmir.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "muspellsheimr",
+      "title": "Múspellsheimr",
+      "text": "A fiery region guarded by Surtr in Gylfaginning.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "hel",
+      "title": "Hel",
+      "text": "Both a ruler and a destination. Compare Hermóðr’s road with the roots in Grímnismál.",
+      "evidence": "Modern reconstruction",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    }
+  ],
+  "manuscripts": [
+    {
+      "id": "codex-regius-gks-2365-4to",
+      "title": "Codex Regius · GKS 2365 4to",
+      "text": "Iceland, c. 1270. This main witness to the Poetic Edda has a major gap in the heroic sequence. Compare a photograph with the diplomatic line before consulting normalized spellings.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "flateyjarbok-gks-1005-fol",
+      "title": "Flateyjarbók · GKS 1005 fol",
+      "text": "Late fourteenth century. Royal sagas enclose shorter tales and annals. Locate Grœnlendinga saga within the longer history of Óláfr Tryggvason and ask how its position shapes the voyage story.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "huld-ib-383-4to",
+      "title": "Huld · ÍB 383 4to",
+      "text": "Geir Vigfússon compiled this Icelandic collection of magical staves and writing systems in 1860. Search the shelfmark for Vegvísir and record the manuscript date separately from claims about origins.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "poetic-edda",
+      "title": "Poetic Edda",
+      "text": "A modern collection title for anonymous mythic and heroic poems. The poem index below follows the main Regius sequence, including prose transitions. Editions divide some sections differently.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "prose-edda",
+      "title": "Prose Edda",
+      "text": "Attributed to Snorri Sturluson, c. 1220. Gylfaginning frames myth as dialogue. Skáldskaparmál explains poetic diction. Háttatal demonstrates verse metres. Compare a quoted stanza with the prose surrounding it.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "heimskringla",
+      "title": "Heimskringla",
+      "text": "A thirteenth-century compilation of kings’ sagas. Separate the voice of a quoted skald from the later narrative explaining the verse.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "ynglinga-saga",
+      "title": "Ynglinga saga",
+      "text": "The opening saga of Heimskringla casts gods as rulers and migrants. Treat its account of descent as a medieval argument about royal authority.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "gesta-danorum",
+      "title": "Gesta Danorum",
+      "text": "Saxo Grammaticus composed this Latin history around 1200. Book III recasts Baldr’s death in a story of martial rivalry. Compare how names change in Latin.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": ""
+    },
+    {
+      "id": "volsunga-saga",
+      "title": "Völsunga saga",
+      "text": "A legendary saga retelling the heroic cycle in prose. Compare Sigurðr’s conversation with the dying dragon to Fáfnismál. Prose can preserve material absent from the surviving poetic manuscript.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.sagadb.org/about",
+      "label": "Icelandic Saga Database",
+      "related": ""
+    },
+    {
+      "id": "landnamabok",
+      "title": "Landnámabók",
+      "text": "Several redactions recount Icelandic settlement through places and family lines. Compare the ordering of farms in Sturlubók and Hauksbók before using a genealogy as evidence.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "codex-runicus-am-28-8vo",
+      "title": "Codex Runicus · AM 28 8vo",
+      "text": "Around 1300. A parchment book of Scanian law written in medieval runes. Its medium challenges the assumption that all runic writing was cut into stone.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "codex-wormianus-am-242-fol",
+      "title": "Codex Wormianus · AM 242 fol",
+      "text": "A fourteenth-century witness of the Prose Edda with grammatical treatises. Look for connections between discussion of speech sounds and teaching poetry.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "galdrabok",
+      "title": "Galdrabók",
+      "text": "An Icelandic compilation with several hands, commonly dated to the late sixteenth and seventeenth centuries. Christian invocations coexist with other names. Distinguish hands and additions.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://galdrasyning.is/en/",
+      "label": "Museum of Icelandic Sorcery and Witchcraft",
+      "related": ""
+    },
+    {
+      "id": "galdrakver-lbs-143-8vo",
+      "title": "Galdrakver · Lbs 143 8vo",
+      "text": "A small Icelandic book of magic. The generic title can refer to several manuscripts. Use the shelfmark when comparing diagrams or attributing a date.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "jonsbok",
+      "title": "Jónsbók",
+      "text": "Accepted in Iceland in 1281, this law code survives in many copies. Compare the text of a rule with additions in a manuscript margin. The date of the law and the date of the copy may differ.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "voluspa",
+      "title": "Völuspá",
+      "text": "Poetic Edda · A seer addresses Óðinn. Follow shifts between memory and prophecy.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "havamal",
+      "title": "Hávamál",
+      "text": "Poetic Edda · Hospitality, caution and knowledge. Where does the speaker change?",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "vafthrudnismal",
+      "title": "Vafþrúðnismál",
+      "text": "Poetic Edda · A wisdom contest ends with a question only the asker can answer.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "grimnismal",
+      "title": "Grímnismál",
+      "text": "Poetic Edda · A disguised guest maps divine halls under torture.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "skirnismal",
+      "title": "Skírnismál",
+      "text": "Poetic Edda · A messenger courts Gerðr. Trace the shift from gifts to threats.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "harbardsljod",
+      "title": "Hárbarðsljóð",
+      "text": "Poetic Edda · A ferryman refuses passage. Compare the competing boasts.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "hymiskvida",
+      "title": "Hymiskviða",
+      "text": "Poetic Edda · A cauldron quest frames a fishing trip with the serpent.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "lokasenna",
+      "title": "Lokasenna",
+      "text": "Poetic Edda · A feast turns into accusations. Treat insults as contested testimony.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "thrymskvida",
+      "title": "Þrymskviða",
+      "text": "Poetic Edda · A disguised bride recovers a hammer. Who supplies the explanations?",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "volundarkvida",
+      "title": "Völundarkviða",
+      "text": "Poetic Edda · A captive smith turns technical skill into revenge.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "alvissmal",
+      "title": "Alvíssmál",
+      "text": "Poetic Edda · A catalogue of names delays a dwarf until sunrise.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "helgakvida-hundingsbana-i",
+      "title": "Helgakviða Hundingsbana I",
+      "text": "Poetic Edda · Birth, battle and Sigrún’s intervention shape heroic identity.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "helgakvida-hjorvardssonar",
+      "title": "Helgakviða Hjörvarðssonar",
+      "text": "Poetic Edda · Prose bridges verse about naming and competing loyalties.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "helgakvida-hundingsbana-ii",
+      "title": "Helgakviða Hundingsbana II",
+      "text": "Poetic Edda · A meeting in a burial mound unsettles the boundary of death.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "fra-dauda-sinfjotla",
+      "title": "Frá dauða Sinfjötla",
+      "text": "Poetic Edda · A prose transition follows a poisoned cup through a family.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "gripisspa",
+      "title": "Grípisspá",
+      "text": "Poetic Edda · A prophecy anticipates Sigurðr’s career.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "reginsmal",
+      "title": "Reginsmál",
+      "text": "Poetic Edda · A foster father recounts the dangerous history of treasure.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "fafnismal",
+      "title": "Fáfnismál",
+      "text": "Poetic Edda · The dying dragon advises his killer. Compare the birds’ advice.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "sigrdrifumal",
+      "title": "Sigrdrífumál",
+      "text": "Poetic Edda · An awakened woman teaches runes and counsel. The manuscript breaks off.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "brot-af-sigurdarkvidu",
+      "title": "Brot af Sigurðarkviðu",
+      "text": "Poetic Edda · The surviving fragment follows the great gap. Mark what an editor supplies.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "gudrunarkvida-i",
+      "title": "Guðrúnarkviða I",
+      "text": "Poetic Edda · Other mourners try to draw tears from Guðrún.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "sigurdarkvida-in-skamma",
+      "title": "Sigurðarkviða in skamma",
+      "text": "Poetic Edda · Brynhildr recounts choices around Sigurðr’s death.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "helreid-brynhildar",
+      "title": "Helreið Brynhildar",
+      "text": "Poetic Edda · Brynhildr defends her life on the road to Hel.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "drap-niflunga",
+      "title": "Dráp Niflunga",
+      "text": "Poetic Edda · A prose bridge links the deaths to Atli’s court.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "gudrunarkvida-ii",
+      "title": "Guðrúnarkviða II",
+      "text": "Poetic Edda · Guðrún remembers the past from the perspective of later loss.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "gudrunarkvida-iii",
+      "title": "Guðrúnarkviða III",
+      "text": "Poetic Edda · An ordeal tests an accusation at court.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "oddrunargratr",
+      "title": "Oddrúnargrátr",
+      "text": "Poetic Edda · Assistance in childbirth opens a lament for forbidden love.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "atlakvida",
+      "title": "Atlakviða",
+      "text": "Poetic Edda · A warning fails to prevent a fatal invitation.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "atlamal",
+      "title": "Atlamál",
+      "text": "Poetic Edda · Dreams and altered runes expand the story of Atli’s invitation.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "gudrunarhvot",
+      "title": "Guðrúnarhvöt",
+      "text": "Poetic Edda · A mother urges revenge and recalls her marriages.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "hamdismal",
+      "title": "Hamðismál",
+      "text": "Poetic Edda · The brothers’ revenge ends in a failure of counsel.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    }
+  ],
+  "folklore": [
+    {
+      "id": "nacken-sweden",
+      "title": "Näcken · Sweden",
+      "text": "Water musicians appear in accounts of dangerous crossings and exceptional fiddle playing. Compare a warning addressed to children with a musician’s initiation story. Which details depend on the audience?",
+      "evidence": "Later folklore",
+      "source": "https://www.isof.se/",
+      "label": "Swedish Institute for Language and Folklore",
+      "related": ""
+    },
+    {
+      "id": "huldra-norway",
+      "title": "Huldra · Norway",
+      "text": "A forest woman may reveal a tail or a hollow back. In a herding story, ask which rules of hospitality or pasture use the encounter tests. Record local forms of the name.",
+      "evidence": "Later folklore",
+      "source": "https://www.isof.se/",
+      "label": "Swedish Institute for Language and Folklore",
+      "related": ""
+    },
+    {
+      "id": "huldufolk-iceland",
+      "title": "Huldufólk · Iceland",
+      "text": "Accounts locate hidden people in particular rocks and hills. Compare two tellings before generalizing about belief. A place name alone cannot date a legend.",
+      "evidence": "Oral tradition",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": ""
+    },
+    {
+      "id": "kopakonan-faroe-islands",
+      "title": "Kópakonan · Faroe Islands",
+      "text": "The seal woman of Mikladalur loses access to her sealskin. Compare the forced marriage motif with Scottish selkie tales and distinguish the oral account from modern public sculpture.",
+      "evidence": "Oral tradition",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": ""
+    },
+    {
+      "id": "tomte-and-nisse",
+      "title": "Tomte and nisse",
+      "text": "A farm guardian may demand a share of food for protecting livestock. Compare the working household figure with later Christmas imagery and record when each version appeared.",
+      "evidence": "Later folklore",
+      "source": "https://www.isof.se/",
+      "label": "Swedish Institute for Language and Folklore",
+      "related": ""
+    }
+  ],
+  "historical-magic": [
+    {
+      "id": "seidr-and-the-volur",
+      "title": "Seiðr and the völur",
+      "text": "Eiríks saga rauða describes the seer Þorbjörg in Greenland. Track the seat, clothing, audience and Guðríðr’s song. This crafted conversion-era episode cannot establish a universal ritual.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.sagadb.org/about",
+      "label": "Icelandic Saga Database",
+      "related": ""
+    },
+    {
+      "id": "galdr",
+      "title": "Galdr",
+      "text": "In Hávamál the speaker enumerates knowledge of charms. Ask which effects are claimed and which words are actually supplied. A boast about expertise can withhold technique.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "egill-and-carved-signs",
+      "title": "Egill and carved signs",
+      "text": "Egils saga tells of a sick woman and incorrectly cut runes. The narrator gives the expert poet authority over a failed reader. Compare the episode with a documented amulet.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.sagadb.org/about",
+      "label": "Icelandic Saga Database",
+      "related": ""
+    },
+    {
+      "id": "trials-and-magical-books",
+      "title": "Trials and magical books",
+      "text": "Seventeenth-century Icelandic court records filter testimony through accusations and legal categories. Distinguish a seized book from a claim made about its owner.",
+      "evidence": "Historical testimony",
+      "source": "https://galdrasyning.is/en/",
+      "label": "Museum of Icelandic Sorcery and Witchcraft",
+      "related": ""
+    }
+  ],
+  "symbols": [
+    {
+      "id": "mjolnir-kobelev",
+      "title": "Mjölnir · Købelev",
+      "text": "A tenth-century Lolland pendant bears an inscription identifying a hammer. Compare suspension loop, silhouette and wording. The inscription supports identification without revealing every wearer’s intentions.",
+      "evidence": "Archaeological discovery",
+      "source": "https://en.natmus.dk/",
+      "label": "National Museum of Denmark",
+      "related": ""
+    },
+    {
+      "id": "vegvisir",
+      "title": "Vegvísir",
+      "text": "The stave appears in Huld, dated 1860. This witness cannot establish Viking Age use. Distinguish the documented Icelandic diagram from contemporary compass designs.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "valknut",
+      "title": "Valknut",
+      "text": "Three interlocked triangles occur in early imagery. The modern label and a single fixed meaning cannot be read directly from the motif. Record adjacent figures before proposing an interpretation.",
+      "evidence": "Unverified or disputed claim",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "aegishjalmur",
+      "title": "Ægishjálmur",
+      "text": "A helm of terror occurs in heroic literature. Later radial staves bear a related name. A shared name does not establish that the earlier text describes the later drawing.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://galdrasyning.is/en/",
+      "label": "Museum of Icelandic Sorcery and Witchcraft",
+      "related": ""
+    }
+  ],
+  "calendars": [
+    {
+      "id": "runic-calendar-staff-primstav",
+      "title": "Runic calendar staff · primstav",
+      "text": "Look for a repeating sequence of seven signs, a second sequence marking lunar reckoning and feast-day images. Some Norwegian primstaves use pictures without runes. Identify the region and century first.",
+      "evidence": "Archaeological discovery",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "golden-numbers-and-astronomy",
+      "title": "Golden numbers and astronomy",
+      "text": "Nineteen solar years approximate 235 synodic months. The golden number gives a year’s position in that cycle. Tables accumulate error over time. A predicted new moon can differ from observation.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": ""
+    },
+    {
+      "id": "icelandic-week-counting",
+      "title": "Icelandic week counting",
+      "text": "Medieval Icelandic reckoning divided the year into summer and winter. A 52-week year falls short of the solar year. An extra summer week kept seasons aligned. Compare this correction with a leap day.",
+      "evidence": "Historical testimony",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    }
+  ],
+  "archaeology": [
+    {
+      "id": "kylver-stone-g-88",
+      "title": "Kylver stone · G 88",
+      "text": "Gotland, around 400. A grave slab bears a near-complete Elder Futhark row. Ask whether its position was visible after burial. Alphabet order alone cannot establish a ritual purpose.",
+      "evidence": "Archaeological discovery",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "tjangvide-picture-stone-g-110",
+      "title": "Tjängvide picture stone · G 110",
+      "text": "Gotland. An eight-legged horse and rider appear above a ship. Identifying the rider as Óðinn depends on comparison with literary accounts. Start by counting the visible legs.",
+      "evidence": "Archaeological discovery",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "kvinneby-amulet-ol-sas1989-43",
+      "title": "Kvinneby amulet · Öl SAS1989;43",
+      "text": "A copper plate from Öland carries a long protective inscription. Readings of individual sequences differ. Compare the proposed invocation of Þórr with the small fish-like engraving.",
+      "evidence": "Archaeological discovery",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "jelling-monuments",
+      "title": "Jelling monuments",
+      "text": "Two stones, mounds and a church share a changing royal site. Compare the smaller memorial to Thyra with Harald’s larger claim about Denmark and Norway.",
+      "evidence": "Archaeological discovery",
+      "source": "https://en.natmus.dk/",
+      "label": "National Museum of Denmark",
+      "related": ""
+    }
+  ],
+  "indigenous": [
+    {
+      "id": "sapmi-northern-sami",
+      "title": "Sápmi · Northern Sámi",
+      "text": "Sápmi extends across Norway, Sweden, Finland and Russia. Davvisámegiella is one Sámi language. Compare buorre beaivi, “good day”, and giitu, “thank you”, in a Northern Sámi dictionary.",
+      "evidence": "Academic interpretation",
+      "source": "https://siida.fi/en/",
+      "label": "Siida · Sámi Museum and Nature Centre",
+      "related": ""
+    },
+    {
+      "id": "inari-sami-and-skolt-sami",
+      "title": "Inari Sámi and Skolt Sámi",
+      "text": "Anarâškielâ and sääʹmǩiõll have distinct spelling traditions. Choose the correct dictionary before searching. Record diacritics, language and speaker context separately.",
+      "evidence": "Academic interpretation",
+      "source": "https://giellatekno.uit.no/dicts/index.eng.html",
+      "label": "UiT · Giellatekno",
+      "related": ""
+    },
+    {
+      "id": "greenland-kalaallisut",
+      "title": "Greenland · Kalaallisut",
+      "text": "West Greenlandic belongs to Inuit within Eskimo-Aleut, also called Inuit–Yupik–Unangan. Look at how a word can include several meaningful suffixes. Consult Greenland’s language authority Oqaasileriffik.",
+      "evidence": "Academic interpretation",
+      "source": "https://siida.fi/en/",
+      "label": "Siida · Sámi Museum and Nature Centre",
+      "related": ""
+    },
+    {
+      "id": "finnish-and-kven",
+      "title": "Finnish and Kven",
+      "text": "These Finnic languages have distinct standards and histories. Kven is a national minority language in Norway. Regional inclusion here does not imply identical legal or Indigenous status.",
+      "evidence": "Academic interpretation",
+      "source": "https://giellatekno.uit.no/dicts/index.eng.html",
+      "label": "UiT · Giellatekno",
+      "related": ""
+    }
+  ],
+  "comparative": [
+    {
+      "id": "sahidic-coptic-magical-papyri",
+      "title": "Sahidic Coptic magical papyri",
+      "text": "Compare the language, physical support and intended reader of P. Berol. 11918 with an Icelandic charm book.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../nile-archive/manuscripts.html"
+    },
+    {
+      "id": "egyptian-religious-manuscripts",
+      "title": "Egyptian religious manuscripts",
+      "text": "Compare the placement of writing and images in funerary material with a Gotland stone. What can each medium show?",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../nile-archive/topics.html"
+    },
+    {
+      "id": "hermeticism",
+      "title": "Hermeticism",
+      "text": "Compare how a teacher establishes authority in a dialogue with the questioner in Gylfaginning.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../search.html?q=Hermetic"
+    },
+    {
+      "id": "ancient-astrology-and-astronomy",
+      "title": "Ancient astrology and astronomy",
+      "text": "Separate observational cycles from claims about destiny. Compare a decan with a calendar mark.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../nile-archive/timeline.html"
+    },
+    {
+      "id": "sacred-geometry",
+      "title": "Sacred geometry",
+      "text": "Compare rotational symmetry and construction lines in two designs before assigning a religious meaning.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../geometry/"
+    },
+    {
+      "id": "greek-and-roman-mythology",
+      "title": "Greek and Roman mythology",
+      "text": "Track what a Roman author changes by naming a foreign deity after a Roman god.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../library/religions-and-deities/"
+    },
+    {
+      "id": "celtic-traditions",
+      "title": "Celtic traditions",
+      "text": "Compare a sea journey with an Irish voyage tale. What evidence would demonstrate transmission?",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../search.html?q=Celtic"
+    },
+    {
+      "id": "anglo-saxon-traditions",
+      "title": "Anglo-Saxon traditions",
+      "text": "Compare the expanded English futhorc with the reduced Younger Futhark. Which vowels needed distinct signs?",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../search.html?q=English"
+    },
+    {
+      "id": "ancient-calendars",
+      "title": "Ancient calendars",
+      "text": "Compare an Egyptian 365-day civil year with a week-based Icelandic year. Estimate the seasonal drift.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../nile-archive/topics.html"
+    },
+    {
+      "id": "biblical-manuscripts",
+      "title": "Biblical manuscripts",
+      "text": "Trace one Genesis passage through Stjórn and a printed Bible. Identify a gloss.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../sacred-texts/"
+    },
+    {
+      "id": "comparative-folklore",
+      "title": "Comparative folklore",
+      "text": "Compare collecting histories of illustrated cards and recorded tales. Who chose the title or category?",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": "../../arcana-archive/museum.html"
+    }
+  ],
+  "religion": [
+    {
+      "id": "christianization-iceland",
+      "title": "Christianization · Iceland",
+      "text": "Ari’s Íslendingabók describes a legal settlement around 999 or 1000. Compare the law speaker’s role with Harald’s royal claim at Jelling. A public decision need not capture private practice.",
+      "evidence": "Historical testimony",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "stjorn",
+      "title": "Stjórn",
+      "text": "A group of medieval Old Norse renderings and commentaries on Old Testament material. Compare the boundaries of translation and explanatory additions in a Genesis passage.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "gustav-vasa-bible-1541",
+      "title": "Gustav Vasa Bible · 1541",
+      "text": "A complete Swedish printed Bible followed the 1526 New Testament. Compare spellings on its title page with later Swedish editions.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.nb.no/",
+      "label": "Norwegian National Library",
+      "related": ""
+    },
+    {
+      "id": "christian-iii-bible-1550",
+      "title": "Christian III Bible · 1550",
+      "text": "The Danish Bible printed in Copenhagen drew heavily on Luther’s German translation. Check word order before assuming a construction reflects ordinary speech.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.nb.no/",
+      "label": "Norwegian National Library",
+      "related": ""
+    },
+    {
+      "id": "gudbrandsbiblia-1584",
+      "title": "Guðbrandsbiblía · 1584",
+      "text": "Printed at Hólar under Guðbrandur Þorláksson, this first complete printed Icelandic Bible followed Oddur Gottskálksson’s 1540 New Testament. Compare the two renderings of the same verse.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "finnish-new-testament-1548",
+      "title": "Finnish New Testament · 1548",
+      "text": "Mikael Agricola’s Se Wsi Testamenti helped establish printed Finnish. Compare its title with modern Uusi testamentti and note the changing conventions for vowels.",
+      "evidence": "Primary historical manuscript",
+      "source": "https://www.nb.no/",
+      "label": "Norwegian National Library",
+      "related": ""
+    }
+  ],
+  "student-scriptorium": [],
+  "resources": [
+    {
+      "id": "cambridge-old-norse-resources",
+      "title": "Cambridge · Old Norse resources",
+      "text": "Teaching links. Check each edition.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.asnc.cam.ac.uk/resources/research/old-norse.htm",
+      "label": "Cambridge · Old Norse resources",
+      "related": ""
+    },
+    {
+      "id": "icelandic-saga-database",
+      "title": "Icelandic Saga Database",
+      "text": "Public domain by default per provider. Check exceptions and translations.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.sagadb.org/about",
+      "label": "Icelandic Saga Database",
+      "related": ""
+    },
+    {
+      "id": "clarin-saga-corpus",
+      "title": "CLARIN · Saga Corpus",
+      "text": "CC BY 4.0 per repository metadata. 41 texts, about 1.51 million words. Modernized spelling, tagged and lemmatized TEI XML. Cite corpus creators and version if reused.",
+      "evidence": "Academic interpretation",
+      "source": "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/32",
+      "label": "CLARIN · Saga Corpus",
+      "related": ""
+    },
+    {
+      "id": "arni-magnusson-institute-codex-regius",
+      "title": "Árni Magnússon Institute · Codex Regius",
+      "text": "Electronic edition with images, diplomatic text and concordance. CC BY-SA 4.0 reported for edition. Check image rights separately.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.arnastofnun.is/en/news/new-electronic-edition-codex-regius-poetic-edda",
+      "label": "Árni Magnússon Institute · Codex Regius",
+      "related": ""
+    },
+    {
+      "id": "menota-medieval-nordic-text-archive",
+      "title": "Menota · Medieval Nordic Text Archive",
+      "text": "Check the licence of each encoded edition.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.menota.org/",
+      "label": "Menota · Medieval Nordic Text Archive",
+      "related": ""
+    },
+    {
+      "id": "swedish-national-heritage-board-runor",
+      "title": "Swedish National Heritage Board · Runor",
+      "text": "Search inscriptions by place and identifier. Data and photograph terms differ.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.raa.se/in-english/digital-services/about-runor/",
+      "label": "Swedish National Heritage Board · Runor",
+      "related": ""
+    },
+    {
+      "id": "uit-giellatekno",
+      "title": "UiT · Giellatekno",
+      "text": "Check the language pair and dictionary licence.",
+      "evidence": "Academic interpretation",
+      "source": "https://giellatekno.uit.no/dicts/index.eng.html",
+      "label": "UiT · Giellatekno",
+      "related": ""
+    },
+    {
+      "id": "unicode-runic",
+      "title": "Unicode · Runic",
+      "text": "Character reference. Glyphs here use the locally bundled Noto Sans Runic font.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.unicode.org/charts/PDF/U16A0.pdf",
+      "label": "Unicode · Runic",
+      "related": ""
+    },
+    {
+      "id": "university-of-illinois-nordic-studies",
+      "title": "University of Illinois · Nordic Studies",
+      "text": "Research guide. Some publications may require institutional access.",
+      "evidence": "Academic interpretation",
+      "source": "https://guides.library.illinois.edu/c.php?g=694890&p=4925948",
+      "label": "University of Illinois · Nordic Studies",
+      "related": ""
+    },
+    {
+      "id": "museum-of-icelandic-sorcery-and-witchcraft",
+      "title": "Museum of Icelandic Sorcery and Witchcraft",
+      "text": "Museum interpretation. Check permissions for images.",
+      "evidence": "Academic interpretation",
+      "source": "https://galdrasyning.is/en/",
+      "label": "Museum of Icelandic Sorcery and Witchcraft",
+      "related": ""
+    },
+    {
+      "id": "handrit-is-manuscript-catalogue",
+      "title": "Handrit.is · Manuscript catalogue",
+      "text": "Search by shelfmark. Check holding institution and image terms.",
+      "evidence": "Academic interpretation",
+      "source": "https://handrit.is/",
+      "label": "Handrit.is · Manuscript catalogue",
+      "related": ""
+    },
+    {
+      "id": "national-museum-of-denmark",
+      "title": "National Museum of Denmark",
+      "text": "Consult object records and exhibition context separately.",
+      "evidence": "Academic interpretation",
+      "source": "https://en.natmus.dk/",
+      "label": "National Museum of Denmark",
+      "related": ""
+    },
+    {
+      "id": "dictionary-of-old-norse-prose",
+      "title": "Dictionary of Old Norse Prose",
+      "text": "Search headwords and dated citations. Prose usage differs from poetry.",
+      "evidence": "Academic interpretation",
+      "source": "https://onp.ku.dk/",
+      "label": "Dictionary of Old Norse Prose",
+      "related": ""
+    },
+    {
+      "id": "swedish-institute-for-language-and-folklore",
+      "title": "Swedish Institute for Language and Folklore",
+      "text": "Check archival restrictions, place and collector.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.isof.se/",
+      "label": "Swedish Institute for Language and Folklore",
+      "related": ""
+    },
+    {
+      "id": "norwegian-national-library",
+      "title": "Norwegian National Library",
+      "text": "Access to scans may depend on location.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.nb.no/",
+      "label": "Norwegian National Library",
+      "related": ""
+    },
+    {
+      "id": "siida-sami-museum-and-nature-centre",
+      "title": "Siida · Sámi Museum and Nature Centre",
+      "text": "Use community context. Do not infer permission to reproduce cultural material.",
+      "evidence": "Academic interpretation",
+      "source": "https://siida.fi/en/",
+      "label": "Siida · Sámi Museum and Nature Centre",
+      "related": ""
+    },
+    {
+      "id": "viking-society-for-northern-research",
+      "title": "Viking Society for Northern Research",
+      "text": "Consult editions, introductions and variant readings. Check each publication.",
+      "evidence": "Academic interpretation",
+      "source": "https://vsnr.org/",
+      "label": "Viking Society for Northern Research",
+      "related": ""
+    },
+    {
+      "id": "oldnorse-org",
+      "title": "OldNorse.org",
+      "text": "Beginner pronunciation and culture. Check individual access.",
+      "evidence": "Academic interpretation",
+      "source": "https://oldnorse.org/",
+      "label": "OldNorse.org",
+      "related": ""
+    },
+    {
+      "id": "britannica-old-scandinavian",
+      "title": "Britannica · Old Scandinavian",
+      "text": "Secondary overview. Access may be limited.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.britannica.com/topic/Old-Scandinavian-language",
+      "label": "Britannica · Old Scandinavian",
+      "related": ""
+    },
+    {
+      "id": "bokastadir",
+      "title": "Bókastaðir",
+      "text": "Compare glosses and translations with an edition.",
+      "evidence": "Academic interpretation",
+      "source": "https://bokastadir.org/",
+      "label": "Bókastaðir",
+      "related": ""
+    },
+    {
+      "id": "colorado-boulder-old-norse-mythology-in-the-sources",
+      "title": "Colorado Boulder · Old Norse Mythology in the Sources",
+      "text": "Course access and certification may cost extra.",
+      "evidence": "Academic interpretation",
+      "source": "https://www.coursera.org/learn/old-norse-mythology-sources",
+      "label": "Colorado Boulder · Old Norse Mythology in the Sources",
+      "related": ""
+    },
+    {
+      "id": "university-of-manitoba-norse-mythology",
+      "title": "University of Manitoba · Norse mythology",
+      "text": "Library reading list. Some resources require sign-in.",
+      "evidence": "Academic interpretation",
+      "source": "https://libguides.lib.umanitoba.ca/c.php?g=723161&p=5448965",
+      "label": "University of Manitoba · Norse mythology",
+      "related": ""
+    }
+  ]
+}

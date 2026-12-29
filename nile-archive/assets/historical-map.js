@@ -1,0 +1,48 @@
+(()=>{"use strict";
+const $=id=>document.getElementById(id);
+const text=(el,s)=>{el.textContent=s;return el};
+const make=(tag,s)=>text(document.createElement(tag),s);
+function link(url,label){const a=make("a",label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
+const sources=[
+{period:"ancient",title:"Turin mine map",date:"c. 1150 BCE (approximate)",creator:"Ancient Egyptian scribe; Museo Egizio collection",note:"Regional depiction of Wadi Hammamat, including quarry and mining geography. Schematic ancient evidence, not a national map.",rights:"Museum record: consult item-specific reproduction terms. No scan copied here.",certainty:"Not georeferenced · source record only",url:"https://collezionepapiri.museoegizio.it/en-gb/document/9/"},
+{period:"1800",title:"Egypt, with part of Arabia and Palestine",date:"1800 (Library of Congress catalogue)",creator:"Library of Congress, Geography and Map Division (holding institution)",note:"Historical cartographic source for comparing naming and geography; alignment and individual physical features require careful review.",rights:"Consult the item rights and access statements; no scan copied here.",certainty:"Not georeferenced · candidate for QGIS",url:"https://www.loc.gov/item/99446219/"},
+{period:"modern",title:"OpenStreetMap modern reference",date:"Continuously updated",creator:"OpenStreetMap contributors",note:"Present-day geographic reference, not a reconstruction of historical boundaries or climate.",rights:"ODbL data; tile usage policy applies.",certainty:"Modern reference · not historical evidence",url:"https://www.openstreetmap.org/copyright"}
+];
+function renderSources(){const selected=$("period").value;const cards=sources.filter(x=>selected==="all"||x.period===selected).map(x=>{const a=document.createElement("article");a.className="source-card";const state=make("p",x.certainty);state.className="state";a.append(state,make("h3",x.title),make("p",x.date+" · "+x.creator),make("p",x.note),make("p","Reuse: "+x.rights),make("p","Source reviewed via retrieval: 27 Dec 2026"),link(x.url,"View source ↗"));return a});$("source-cards").replaceChildren(...cards)}
+$("period").addEventListener("change",renderSources);renderSources();
+$("review").value=new Date().toISOString().slice(0,10);
+function typeChanged(){const img=$("kind").value==="image";$("bounds").hidden=!img;for(const id of ["south","west","north","east","aligned"])$(id).required=img;$("file").accept=img?"image/png,image/jpeg,image/webp":".geojson,.json,application/json,application/geo+json";$("file").value=""}
+$("kind").addEventListener("change",typeChanged);typeChanged();
+if(!window.L||!window.MapLab){$("map-loading").textContent="The map library could not load. The source cards and text links are still available; reconnect to the internet and reload."; $("status").textContent="Interactive comparison unavailable.";return}
+const map=L.map("map",{keyboard:true,scrollWheelZoom:false}).setView([26.8,30.8],6);
+$("map-loading").remove();
+const base=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(map);
+base.on("tileerror",()=>{$("status").textContent="Some modern map tiles could not load. Use the text links or retry with an internet connection."});
+const ref=[["Giza",29.9792,31.1342],["Luxor",25.6872,32.6396],["Alexandria",31.2001,29.9187]];
+const locations=L.featureGroup(ref.map(([name,lat,lon])=>{const p=document.createElement("div");p.append(make("strong",name),make("p","Approximate modern reference location; not an ancient border."),link("https://www.openstreetmap.org/?mlat="+lat+"&mlon="+lon+"#map=13/"+lat+"/"+lon,"Open source map"));return L.circleMarker([lat,lon],{radius:6,color:"#154c42",fillColor:"#c9944f",fillOpacity:1,weight:2}).bindPopup(p)})).addTo(map);
+for(const id of ["base","references","reset-view","import"])$(id).disabled=false;
+$("base").addEventListener("change",()=>{$("base").checked?base.addTo(map):base.remove()});
+$("references").addEventListener("change",()=>{$("references").checked?locations.addTo(map):locations.remove()});
+$("reset-view").addEventListener("click",()=>map.setView([26.8,30.8],6));
+const layers=new Map();let nextId=0,active=null,busy=false;
+function modernInfo(){const div=$("map-info");div.replaceChildren(make("h3","Modern reference map"),make("p","Modern data, not historical coastlines or borders."),make("p","OpenStreetMap contributors · continuously updated · ODbL data."),link("https://www.openstreetmap.org/copyright","Source & terms"))}
+function activeInfo(item){const d=item.meta;const div=$("map-info");div.replaceChildren(make("h3",d.title),make("p",d.date+" · "+d.creator),make("p",d.description),make("p","Evidence: "+d.certainty),make("p","Reuse: "+d.license+" · Reviewed by uploader: "+d.review),link(d.source,"Source record ↗"),make("p","Imported locally; alignment, rights and claims not verified by Unbound Library."))}
+function applyOpacity(){const n=Number($("opacity").value);$("opacity-value").value=Math.round(n*100)+"%";if(!active)return;const k=layers.get(active);if(k.kind==="image")k.layer.setOpacity(n);else k.layer.setStyle({opacity:n,fillOpacity:n*.35})}
+function switchLayer(id){if(active&&layers.has(active))layers.get(active).layer.remove();active=id||null;const item=active&&layers.get(active);for(const control of ["opacity","fit","remove","download"])$(control).disabled=!item;if(!item){modernInfo();return}item.layer.addTo(map);activeInfo(item);applyOpacity()}
+$("layer").addEventListener("change",()=>switchLayer($("layer").value));$("opacity").addEventListener("input",applyOpacity);
+$("fit").addEventListener("click",()=>{const item=layers.get(active);if(item&&item.layer.getBounds().isValid())map.fitBounds(item.layer.getBounds(),{padding:[25,25],maxZoom:14})});
+$("remove").addEventListener("click",()=>{const item=layers.get(active);if(!item)return;item.layer.remove();if(item.objectUrl)URL.revokeObjectURL(item.objectUrl);layers.delete(active);$("layer").querySelector("option[value='"+active+"']").remove();$("layer").value="";switchLayer("");$("status").textContent="Layer removed."});
+$("download").addEventListener("click",()=>{const item=layers.get(active);if(!item)return;const data={...item.meta,kind:item.kind,filename:item.filename,bounds:item.bounds??null,featureCount:item.featureCount??null,opacity:Number($("opacity").value),note:"Metadata only; original local asset not included."};const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));const a=document.createElement("a");a.href=url;a.download="nile-layer-metadata.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+async function verifiedImage(url){const img=new Image();img.src=url;await img.decode();if(!img.naturalWidth||!img.naturalHeight)throw Error("Image could not be decoded.");if(img.naturalWidth*img.naturalHeight>30000000)throw Error("Image is too large for a small overlay. Downsample or generate map tiles.")}
+$("import-form").addEventListener("submit",async ev=>{ev.preventDefault();if(busy)return;busy=true;$("import").disabled=true;let objectUrl;
+ try{const kind=$("kind").value,file=$("file").files[0];if(!file)throw Error("Choose a file.");if(file.size>(kind==="image"?25:5)*1024*1024)throw Error("File exceeds the interactive lab size limit (25 MB raster / 5 MB GeoJSON).");
+ const vals={};for(const k of ["title","date","creator","source","license","review","certainty","description"])vals[k]=$(k).value;vals.rights=$("rights").checked;
+ const meta=MapLab.metadata(vals);let layer,bounds,featureCount;
+ if(kind==="image"){if(!$("aligned").checked)throw Error("Confirm checked georeferencing first.");bounds=MapLab.bounds(["south","west","north","east"].map(k=>$(k).value));if(!/\.(png|jpe?g|webp)$/i.test(file.name))throw Error("Choose a PNG, JPEG or WebP raster.");objectUrl=URL.createObjectURL(file);await verifiedImage(objectUrl);layer=L.imageOverlay(objectUrl,bounds,{opacity:Number($("opacity").value),alt:meta.title+" — "+meta.date});}
+ else{let geo;try{geo=JSON.parse(await file.text())}catch{throw Error("File is not valid JSON.")}const report=MapLab.checkGeoJSON(geo);featureCount=report.count;layer=L.geoJSON(geo,{style:{color:"#a56b2a",weight:3,fillOpacity:.24},pointToLayer:(f,latlng)=>L.circleMarker(latlng,{radius:6,color:"#a56b2a",fillOpacity:.65,weight:2}),onEachFeature:(f,l)=>{const p=document.createElement("div");p.append(make("strong",String(f.properties?.name??"Imported feature").slice(0,200)),make("p",String(f.properties?.description??"No description supplied.").slice(0,1500)),make("p",meta.date+" · "+meta.creator),link(meta.source,"Layer source"));l.bindPopup(p)}})}
+ const id=String(++nextId);layers.set(id,{kind,layer,meta,filename:file.name,objectUrl,bounds,featureCount});objectUrl=null;const option=make("option",meta.title+" · "+meta.date);option.value=id;$("layer").append(option);$("layer").value=id;switchLayer(id);$("fit").click();$("form-status").textContent="Layer added. Adjust opacity and compare its position; this is not independent validation.";$("status").textContent="Imported "+(kind==="image"?"raster":featureCount+" feature(s)")+".";
+ }catch(e){if(objectUrl)URL.revokeObjectURL(objectUrl);$("form-status").textContent=e.message||"Layer could not be loaded."}finally{busy=false;$("import").disabled=false}
+});
+window.addEventListener("pagehide",()=>{for(const item of layers.values())if(item.objectUrl)URL.revokeObjectURL(item.objectUrl)});
+$("status").textContent="Ready. No historical layer enabled.";
+})();
