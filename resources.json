@@ -1,0 +1,480 @@
+[
+  {
+    "title": "Glottolog",
+    "languages": [
+      "*"
+    ],
+    "type": "ref",
+    "url": "https://glottolog.org/",
+    "description": "Languages, dialects, families and bibliography. Discovery source; not a language course.",
+    "access": "Catalogue checked; dataset reuse license still to verify",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Language Transfer",
+    "languages": [
+      "es",
+      "fr",
+      "it",
+      "de",
+      "ar",
+      "tr",
+      "sw"
+    ],
+    "type": "partial",
+    "url": "https://www.languagetransfer.org/courses",
+    "description": "Free audio introductions and longer courses; depth varies. Greek, Spanish and Swahili are labelled Complete by the provider; Japanese and BSL are still in development.",
+    "access": "Free learning access; link only",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Live Lingua Project",
+    "languages": [
+      "*"
+    ],
+    "type": "full",
+    "url": "https://www.livelingua.com/project",
+    "description": "Free archive of FSI, DLI and Peace Corps materials. Historical language and cultural usage needs context. Paid tutoring is separate.",
+    "access": "Provider describes archive as public domain; item-level reuse not audited",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "COERLL",
+    "languages": [
+      "*"
+    ],
+    "type": "full",
+    "url": "https://coerll.utexas.edu/coerll/materials/",
+    "description": "University open textbooks, curricula and practice. Licenses vary by project.",
+    "access": "Open licenses listed per resource; inspect exact license before adaptation",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "TV5MONDE",
+    "languages": [
+      "fr"
+    ],
+    "type": "partial",
+    "url": "https://apprendre.tv5monde.com/fr",
+    "description": "Free video-based comprehension exercises across levels.",
+    "access": "Free learning access; link only",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "ASL University",
+    "languages": [
+      "ase"
+    ],
+    "type": "full",
+    "url": "https://www.lifeprint.com/",
+    "description": "Free ordered lessons and video dictionary by Bill Vicars.",
+    "access": "Free self-study; redistribution not audited",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "British Sign dictionary",
+    "languages": [
+      "bfi"
+    ],
+    "type": "ref",
+    "url": "https://www.british-sign.co.uk/bsl-dictionary",
+    "description": "Free dictionary and practice tools; the separately offered course has payment terms.",
+    "access": "Free dictionary; do not label entire provider free",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "ASL Signbank",
+    "languages": [
+      "ase"
+    ],
+    "type": "ref",
+    "url": "https://aslsignbank.com/",
+    "description": "Research annotation resource for fluent signers; not a beginner dictionary course.",
+    "access": "Public research access; item-level reuse not audited",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "UT Austin EIEOL",
+    "languages": [
+      "grc",
+      "la",
+      "world"
+    ],
+    "type": "partial",
+    "url": "https://cola.utexas.edu/lrc/resources/",
+    "description": "Free introductory text-based lessons, grammatical explanations and glossaries.",
+    "access": "Free reading; exact resource reuse license not audited",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "OpenLearn Greek and Latin",
+    "languages": [
+      "grc",
+      "la"
+    ],
+    "type": "partial",
+    "url": "https://www.open.edu/openlearn/history-the-arts/discovering-ancient-greek-and-latin",
+    "description": "Free introductory course; not a complete proficiency program.",
+    "access": "Creative Commons indicated; check detailed terms and exceptions",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Coptic Dictionary Online",
+    "languages": [
+      "cop"
+    ],
+    "type": "ref",
+    "url": "https://coptic-dictionary.org/",
+    "description": "Search Coptic forms and definitions; English, French and German translations.",
+    "access": "Free lookup; underlying lexicon and interface rights require separate checks",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Digital Dictionaries of South Asia",
+    "languages": [
+      "hi",
+      "world"
+    ],
+    "type": "ref",
+    "url": "https://dsal.uchicago.edu/dictionaries/about.html",
+    "description": "Free scholarly dictionary discovery across South Asia. Historical dictionaries need dates and variety labels.",
+    "access": "Free public service; edition-specific reuse not audited",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "SEAlang Library",
+    "languages": [
+      "world"
+    ],
+    "type": "ref",
+    "url": "https://www.sealang.net/library/",
+    "description": "Dictionary and corpus discovery. Search index found the library; direct page fetch failed in this review.",
+    "access": "Discovery lead; access and rights require follow-up",
+    "checked": "2026-12-29",
+    "verification": "Discovery lead; direct page extraction failed",
+    "followUp": true
+  },
+  {
+    "title": "Endangered Languages Project",
+    "languages": [
+      "world"
+    ],
+    "type": "ref",
+    "url": "https://endangeredlanguages.com/about-us",
+    "description": "Free resources, training and language revitalization support; not universal full courses.",
+    "access": "Free programs; follow individual resource permissions",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "FirstVoices",
+    "languages": [
+      "world"
+    ],
+    "type": "ref",
+    "url": "https://www.firstvoices.com/",
+    "description": "Community-managed words, recordings and stories. Public and community-only access coexist.",
+    "access": "Official fact sheet reviewed; community and item permissions apply",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "LearnGaelic",
+    "languages": [
+      "gd"
+    ],
+    "type": "full",
+    "url": "https://learngaelic.scot/lg-beginners/",
+    "description": "Free progressive beginners course.",
+    "access": "Free learning access; link only",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Learn Welsh tasters",
+    "languages": [
+      "cy"
+    ],
+    "type": "partial",
+    "url": "https://www.learnwelsh.cymru/workforces/work-welsh-courses/taster-courses/",
+    "description": "Free short courses. Account required for the checked Welcome course. Other offerings may charge.",
+    "access": "Free selected courses; registration applies",
+    "checked": "2026-12-29",
+    "verification": "Provider or official documentation reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Live Lingua FSI archive",
+    "languages": [
+      "*"
+    ],
+    "type": "full",
+    "url": "https://www.livelingua.com/fsi/",
+    "description": "Historical FSI language courses with textbooks and recordings. Coverage and course completeness vary.",
+    "access": "Free archive; paid services are separate. Rights still need item-level review.",
+    "checked": "2026-12-29",
+    "verification": "Provider archive reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Live Lingua DLI archive",
+    "languages": [
+      "*"
+    ],
+    "type": "full",
+    "url": "https://www.livelingua.com/dli/",
+    "description": "Historical DLI language courses and drills; some content has military contexts.",
+    "access": "Free archive; verify exact course files and rights before rehosting.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed",
+    "followUp": false
+  },
+  {
+    "title": "FSI Language Courses portal",
+    "languages": [
+      "*"
+    ],
+    "type": "full",
+    "url": "https://www.fsi-language-courses.org/",
+    "description": "Alternative archive for historical FSI courses. Exact course completeness has not been audited.",
+    "access": "Provider describes free public-domain courses; account and download-store boundaries need checking.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed; individual course files not audited",
+    "followUp": true
+  },
+  {
+    "title": "Language Transfer: Complete Spanish",
+    "languages": [
+      "es"
+    ],
+    "type": "full",
+    "url": "https://www.languagetransfer.org/spanish",
+    "description": "Structured Spanish audio learning using guided reasoning.",
+    "access": "Free audio; link rather than redistribute.",
+    "checked": "2026-12-29",
+    "verification": "Official course index reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Language Transfer: Introduction to French",
+    "languages": [
+      "fr"
+    ],
+    "type": "partial",
+    "url": "https://www.languagetransfer.org/french",
+    "description": "Introductory French audio course.",
+    "access": "Free audio; not a complete curriculum.",
+    "checked": "2026-12-29",
+    "verification": "Official course index reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Language Transfer: Introduction to Arabic",
+    "languages": [
+      "ar"
+    ],
+    "type": "partial",
+    "url": "https://www.languagetransfer.org/arabic",
+    "description": "Introductory Arabic audio and links to Egyptian Arabic vocabulary material.",
+    "access": "Free audio; do not conflate Arabic varieties.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed",
+    "followUp": false
+  },
+  {
+    "title": "NHK Easy Japanese",
+    "languages": [
+      "ja"
+    ],
+    "type": "partial",
+    "url": "https://www.nhk.or.jp/lesson/en/",
+    "description": "Beginner Japanese conversation and grammar learning.",
+    "access": "Free learning lead; audio availability and current lesson count not fully audited.",
+    "checked": "2026-12-29",
+    "verification": "Japan Foundation resource portal reviewed; direct NHK extraction unavailable",
+    "followUp": false
+  },
+  {
+    "title": "Tofugu Hiragana guide",
+    "languages": [
+      "ja"
+    ],
+    "type": "ref",
+    "url": "https://www.tofugu.com/japanese/learn-hiragana/",
+    "description": "Hiragana reading and mnemonic reference.",
+    "access": "Free article; illustrations and text are not bundled.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Tofugu Katakana guide",
+    "languages": [
+      "ja"
+    ],
+    "type": "ref",
+    "url": "https://www.tofugu.com/japanese/learn-katakana/",
+    "description": "Companion katakana learning guide.",
+    "access": "Free-access lead; specific page requires follow-up.",
+    "checked": "2026-12-29",
+    "verification": "User-supplied lead; companion page not separately reviewed",
+    "followUp": true
+  },
+  {
+    "title": "Jisho dictionary",
+    "languages": [
+      "ja"
+    ],
+    "type": "ref",
+    "url": "https://jisho.org/",
+    "description": "Japanese dictionary and character lookup lead.",
+    "access": "Do not copy dictionary contents or diagrams without checking rights.",
+    "checked": "2026-12-29",
+    "verification": "User-supplied lead; direct extraction unavailable",
+    "followUp": true
+  },
+  {
+    "title": "MDBG Chinese dictionary",
+    "languages": [
+      "zh"
+    ],
+    "type": "ref",
+    "url": "https://www.mdbg.net/chinese/dictionary",
+    "description": "Free Chinese-English lookup, character tools and study aids.",
+    "access": "Free web tools; offline or desktop offerings have separate terms.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed",
+    "followUp": false
+  },
+  {
+    "title": "How to Study Korean",
+    "languages": [
+      "ko"
+    ],
+    "type": "full",
+    "url": "https://www.howtostudykorean.com/",
+    "description": "Progressive text lessons from reading foundations to advanced grammar.",
+    "access": "Lessons are free; optional workbooks and packages may cost money.",
+    "checked": "2026-12-29",
+    "verification": "Provider lesson and store pages reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Talk To Me In Korean",
+    "languages": [
+      "ko"
+    ],
+    "type": "partial",
+    "url": "https://talktomeinkorean.com/",
+    "description": "Lead for selected free public videos or previews. Main course access is separate.",
+    "access": "Mixed paid and free offerings. Do not treat trial access as a free curriculum.",
+    "checked": "2026-12-29",
+    "verification": "Provider pricing page reviewed; selected free segment not audited",
+    "followUp": true
+  },
+  {
+    "title": "Madinah Arabic reading and grammar",
+    "languages": [
+      "ar"
+    ],
+    "type": "full",
+    "url": "https://madinaharabic.com/free-content",
+    "description": "Free reading and grammar tracks with vocabulary and quizzes.",
+    "access": "Linked self-paced content is free; paid teaching and AI services are separate.",
+    "checked": "2026-12-29",
+    "verification": "Provider free-content and grammar pages reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Pealim Hebrew verb tables",
+    "languages": [
+      "he"
+    ],
+    "type": "ref",
+    "url": "https://www.pealim.com/",
+    "description": "Hebrew word lookup and conjugation tables.",
+    "access": "Free web reference; offline mobile app is a separate purchase.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed",
+    "followUp": false
+  },
+  {
+    "title": "SpanishDictionary learning",
+    "languages": [
+      "es"
+    ],
+    "type": "partial",
+    "url": "https://www.spanishdict.com/learn",
+    "description": "Spanish lessons and language practice. Full free-access boundary has not been audited.",
+    "access": "Commercial site with ads and premium options; verify the chosen activity is free.",
+    "checked": "2026-12-29",
+    "verification": "Provider landing page reviewed; access boundary requires follow-up",
+    "followUp": true
+  },
+  {
+    "title": "DW Learn German",
+    "languages": [
+      "de"
+    ],
+    "type": "full",
+    "url": "https://learngerman.dw.com/",
+    "description": "German course and practice portal; official DW report describes free Nicos Weg learning.",
+    "access": "Free-learning source; exact current course levels and individual access not audited.",
+    "checked": "2026-12-29",
+    "verification": "Official DW report reviewed; direct portal extraction unavailable",
+    "followUp": false
+  },
+  {
+    "title": "Omniglot writing systems",
+    "languages": [
+      "*"
+    ],
+    "type": "ref",
+    "url": "https://www.omniglot.com/writing/",
+    "description": "Alphabetical discovery index for writing systems.",
+    "access": "Free web reference; do not assume charts or sample texts may be copied wholesale.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed",
+    "followUp": false
+  },
+  {
+    "title": "Lexilogos keyboards",
+    "languages": [
+      "*"
+    ],
+    "type": "ref",
+    "url": "https://www.lexilogos.com/keyboard/",
+    "description": "Virtual keyboards across modern and historical scripts.",
+    "access": "Free keyboard portal; linked dictionaries have their own terms.",
+    "checked": "2026-12-29",
+    "verification": "Provider page reviewed",
+    "followUp": false
+  }
+]

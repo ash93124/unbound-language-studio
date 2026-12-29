@@ -1,0 +1,74 @@
+{
+  "name": "Unbound Language Studio",
+  "version": "0.2",
+  "date": "2026-12-29",
+  "deployed": false,
+  "resourceRecords": 36,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1255,
+      "sha256": "7f1c839bb27904f6d7c0948466751a1c10e854ea97f24ec853a046d9b2ef121c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9917,
+      "sha256": "3e6aa0290f9c7c94726bd21b1c5049a67796413f1a88bbe3f6fcad5dbc72f54d"
+    },
+    {
+      "path": "TEST-REPORT.md",
+      "bytes": 3867,
+      "sha256": "e116d96d88a8e1a766981f882d23b55f99d7baba1e4e5e94516f19aab1108345"
+    },
+    {
+      "path": "checks/cache-check.cjs",
+      "bytes": 2219,
+      "sha256": "8683f2aa306220ee03ecd8ecf99e69bfb8e2e8736f74635dea63ff07860d7a56"
+    },
+    {
+      "path": "checks/logic-check.cjs",
+      "bytes": 9212,
+      "sha256": "3fdc13c5f7670cc4db35bd28ddda7362af2515e61071b2389e36aad3a61f7410"
+    },
+    {
+      "path": "checks/studio-check.cjs",
+      "bytes": 9068,
+      "sha256": "178918ffeeacdf631e2770605ea92ae4bc9700a6fa98347646c2d72dbdac39c0"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 678,
+      "sha256": "389b544bc3d64981ba0319c077068da06ef7ca211d44accc6fe4b46b4ce8002a"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 2108,
+      "sha256": "d6bcd6d47a4596ea0574123e514ada163702a8c7fea5ad1a382735e0373d1b20"
+    },
+    {
+      "path": "index.html",
+      "bytes": 58672,
+      "sha256": "70e7fd9e4ebdd1197d5c8ab1dca76b03e0f4819a316313d1b283a70eb082ac33"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 389,
+      "sha256": "551eac66eb41f2b4bad637865658dbbb53776182570bd840c11d78807acbe32e"
+    },
+    {
+      "path": "resources.csv",
+      "bytes": 9715,
+      "sha256": "8080d6ed26b999c37b8b4216130c8dc636a7d110110ce32c4b4f94c1f759c11c"
+    },
+    {
+      "path": "resources.json",
+      "bytes": 16302,
+      "sha256": "57c80c9989bc857e24bc0a8b3150f737e58fae1a563eaf1b487c17c442070c25"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 1016,
+      "sha256": "73b5557f2c914e0c5a853fb999e7a7b078154fa929d293dae14df759409249ec"
+    }
+  ]
+}

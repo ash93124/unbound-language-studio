@@ -1,0 +1,11 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+(async()=>{const handlers={},stores=new Map(),scope='https://example.test/unbound/languages/';
+const cacheObject={async addAll(paths){this.paths=paths;},async match(req){return this.saved?.[req.url];}};
+const caches={async open(k){if(!stores.has(k))stores.set(k,Object.create(cacheObject));return stores.get(k);},async keys(){return [...stores.keys()];},async delete(k){return stores.delete(k);}};
+let claimed=false,network=0;const self={registration:{scope},clients:{async claim(){claimed=true;}},addEventListener:(n,f)=>handlers[n]=f};
+const ctx=vm.createContext({self,caches,URL,Set,Promise,fetch:async()=>{network++;return 'network';}});vm.runInContext(fs.readFileSync(require('path').join(__dirname,'../sw.js'),'utf8'),ctx);
+let pending;handlers.install({waitUntil:p=>pending=p});await pending;const key=vm.runInContext('CACHE',ctx),prefix=vm.runInContext('PREFIX',ctx);assert.equal(stores.get(key).paths.length,5);console.log('PASS install caches app shell, manifest and two real icons');
+stores.set('unbound-main-site',{});stores.set('unbound-language-studio-another-path-v1',{});stores.set(prefix+'old',{});handlers.activate({waitUntil:p=>pending=p});await pending;assert.ok(stores.has('unbound-main-site'));assert.ok(stores.has('unbound-language-studio-another-path-v1'));assert.ok(!stores.has(prefix+'old'));assert.ok(claimed);console.log('PASS activation removes only this path’s old studio caches');
+let handled=false;handlers.fetch({request:{method:'GET',url:'https://external.test/course.pdf'},respondWith(){handled=true}});assert.equal(handled,false);handlers.fetch({request:{method:'GET',url:'https://example.test/unbound/other.html'},respondWith(){handled=true}});assert.equal(handled,false);console.log('PASS unrelated and third-party requests are not intercepted');
+stores.get(key).saved={[scope+'index.html']:'cached app'};let response;handlers.fetch({request:{method:'GET',url:scope+'index.html'},respondWith:p=>response=p});assert.equal(await response,'cached app');assert.equal(network,0);console.log('PASS cached app shell returns without a network request');
+})().catch(e=>{console.error(e);process.exitCode=1;});
